@@ -6,7 +6,7 @@ Read README.md for what each script does. Work from the repo root.
 
 ## 1. Run the pipeline
 ```bash
-pip install -q feedparser requests
+python -m pip install -q feedparser requests   # plain `pip` installs into another interpreter here
 python fetch_chart.py          # retries Apple's flaky chart endpoint by itself
 python fetch_feeds.py --weeks 1
 python classify.py
@@ -45,14 +45,17 @@ Check `data/report/run_log.csv`'s new row: the week range should end with last w
 Upload `data/report/episodes.json`, `episode_brands.json`, `shows.json` to the dashboard artifact as assets
 (Artifact publish with `url` = the dashboard, `asset: true`). Then with ArtifactData read `datasets/episodes`,
 `datasets/episode_brands`, `datasets/shows` and `update` each (pinned to the version read) with the new
-`source.url` (`/_blob/<id>` from the upload) and `updated: {at: <now ISO UTC>, by: "Weekly routine, <week>"}`.
+`source.url` (`/_blob/<id>` from the upload) and `updated: {at: <output of `date -u +%Y-%m-%dT%H:%M:%SZ`>, by: "Weekly routine, <week>"}` (real UTC, not Turkey time).
 Only after all three point at the new files, delete the three old assets (their ids are in the old `source.url`s).
+If a delete is refused, do not retry or work around it: list the leftover asset ids in the summary (they are
+unreferenced and harmless; the owner removes them later).
 Do not change `files/index.html`, `dash/meta` or `dash/params`.
 If the Artifact tools are not available in this session, skip step 5 and say so in the summary.
 
 ## 6. Commit
 Commit everything changed (data/, review_labels.csv, brands.csv) with message
-`weekly: <week> — <n> sponsored episodes, <k> brands` and push to the default branch
+`weekly: <week> — <n> sponsored episodes, <k> brands`, where n and k are that week's own counts (not the
+all-weeks totals in run_log.csv), and push to the default branch
 (if pushing there is refused, push a branch `weekly/<week>` instead and say so).
 
 ## 7. Summary (final message)

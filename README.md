@@ -2,7 +2,13 @@
 
 PoC built 2026-11-18. Dashboard: https://claude.ai/artifact/HmAj1BtcKnz5t8XNMttuzz
 
-## Weekly run (Monday, Turkey time)
+## Weekly run — automated
+
+A cloud routine runs every Monday 09:00 Turkey time (06:00 UTC) and follows `ROUTINE.md`: pipeline,
+review queue, new brands, report, dashboard upload, commit to GitHub. Manage it at
+https://claude.ai/code/routines/trig_01JH3YfC5KywcxWz6r6VDu63. After a run, `git pull` before working locally.
+
+## Manual run (Monday, Turkey time)
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File run_weekly.ps1          # adds last complete ISO week
