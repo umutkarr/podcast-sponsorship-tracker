@@ -1,0 +1,6 @@
+# raw feed archive: ~18 MB per run, kept locally only
+data/raw/
+# local dump of the dashboard's stored page
+dashboard/files/
+__pycache__/
+*.pyc

@@ -1,0 +1,836 @@
+<meta name="dash-one-writer">
+<style>
+.tk { font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+.tk-title { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-sm); }
+.tk-lede { font-size: var(--cds-font-size-body); margin: 0 0 var(--cds-gap-md); max-width: 70ch; }
+.tk-lede b { font-variant-numeric: tabular-nums; }
+.tk-note { border: 1px solid var(--color-border-line); border-left: 3px solid var(--color-warn); border-radius: var(--cds-radius); background: var(--color-panel); padding: var(--cds-pad-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-lg); max-width: 90ch; }
+.tk-note strong { color: var(--color-fg); }
+.tk-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: end; margin-bottom: var(--cds-gap-md); }
+.tk-controls label { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.tk-tabs { display: flex; flex-wrap: wrap; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); margin-bottom: var(--cds-gap-lg); }
+.tk-tab { font: inherit; font-size: var(--cds-font-size-body); background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-sm) var(--cds-pad-md); color: var(--color-fg-muted); cursor: pointer; }
+.tk-tab[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
+.tk-h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: var(--cds-gap-lg) 0 var(--cds-gap-xs); }
+.tk-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-md); }
+.tk-insight { background: var(--color-panel); border: 1px solid var(--color-border-line); border-left: 3px solid var(--color-fg); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); margin: var(--cds-gap-sm) 0 var(--cds-gap-lg); max-width: 80ch; }
+.tk-insight-text { font-size: var(--cds-font-size-heading); line-height: 1.45; margin: var(--cds-gap-xs) 0 0; }
+.tk-insight-text b { font-variant-numeric: tabular-nums; }
+.tk-top-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--cds-gap-lg); margin: var(--cds-gap-sm) 0 var(--cds-gap-md); }
+.tk-top-head { margin: 0 0 var(--cds-gap-sm); line-height: 1.15; }
+.tk-top-brand { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2rem; }
+.tk-top-n { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); white-space: nowrap; }
+.tk-top-metric { font-size: var(--cds-font-size-body); margin: var(--cds-gap-xs) 0 0; font-variant-numeric: tabular-nums; }
+.tk-top-metric b { font-weight: var(--cds-font-weight-medium); }
+.tk-top-frac { color: var(--color-fg-muted); }
+.tk-insight-ctx { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-sm); }
+.tk-insight-ctx b { color: var(--color-fg); font-variant-numeric: tabular-nums; }
+.tk-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+.tk-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); }
+.tk-tile-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.tk-num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 2rem; line-height: 1.15; font-variant-numeric: tabular-nums; margin-top: var(--cds-gap-xs); }
+.tk-delta { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; min-height: 1.2em; }
+.tk-chart { position: relative; min-height: 240px; }
+.tk-chart svg text { font-family: var(--font-anthropic-sans); }
+.tk-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); font-size: var(--cds-font-size-caption); white-space: nowrap; z-index: 2; }
+.tk-tip .tk-tip-k { color: var(--cds-text-secondary); }
+.tk-tablewrap { overflow-x: auto; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); }
+.tk-table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.tk-table th { text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); padding: var(--cds-pad-sm) var(--cds-pad-md); border-bottom: 1px solid var(--color-border-line); white-space: nowrap; background: var(--color-panel); }
+.tk-table td { padding: var(--cds-pad-sm) var(--cds-pad-md); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.tk-table td.tk-n, .tk-table th.tk-n { text-align: right; font-variant-numeric: tabular-nums; }
+.tk-table tr:last-child td { border-bottom: 0; }
+.tk-wide { min-width: 22ch; }
+.tk-evid { color: var(--color-fg-muted); max-width: 48ch; }
+.tk-tag { display: inline-block; font-size: 0.75em; border: 1px solid var(--color-border-line); border-radius: 999px; padding: 0 0.5em; color: var(--color-fg-muted); white-space: nowrap; }
+.tk-check { display: flex; gap: var(--cds-gap-xs); align-items: center; font-size: var(--cds-font-size-caption); margin-bottom: var(--cds-gap-sm); }
+.tk-foot { margin-top: var(--cds-gap-xl); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.tk-foot summary { cursor: pointer; }
+.tk-foot li { margin-bottom: var(--cds-gap-xs); }
+@media print {
+  .tk-tabs, .tk-controls { display: none; }
+  .tk-section { break-before: page; }
+}
+</style>
+
+<div class="tk">
+  <header id="top">
+    <h1 class="tk-title">TR Podcast Sponsorship Tracker</h1>
+    <div class="tk-note" id="scope-note">
+      <strong>What this counts:</strong> sponsorships that are <strong>disclosed in each episode’s RSS show notes</strong>, such as “Bu bölüm X hakkında reklam içerir”, sponsor phrases, promo codes and links to advertisers. Dynamically inserted ads and host-read ads that the notes don’t mention are not visible here. That is why Karnaval’s own shows and others that sell ads through ad insertion show zero. Treat the numbers as a floor, not total ad volume.
+    </div>
+  </header>
+
+  <div class="tk-controls" id="controls">
+    <label>Month
+      <select class="dash-select" data-draw="month-select" data-source="weeks" aria-label="Month"></select>
+    </label>
+    <label>Week (Mon–Sun, Turkey time)
+      <select class="dash-select" data-draw="week-select" data-source="weeks" aria-label="Week"></select>
+    </label>
+  </div>
+
+  <nav class="tk-tabs" role="tablist" id="tabs">
+    <button class="tk-tab" role="tab" data-tab="week" aria-selected="true">Week</button>
+    <button class="tk-tab" role="tab" data-tab="month" aria-selected="false">Month</button>
+    <button class="tk-tab" role="tab" data-tab="brands" aria-selected="false">Brands</button>
+    <button class="tk-tab" role="tab" data-tab="shows" aria-selected="false">Shows</button>
+    <button class="tk-tab" role="tab" data-tab="episodes" aria-selected="false">Episodes</button>
+  </nav>
+
+  <!-- WEEK -->
+  <section class="tk-section" id="week" role="tabpanel">
+    <h2 class="tk-h2">Week <span data-draw="week-label">—</span></h2>
+    <div class="tk-insight" id="week-insight">
+      <div class="tk-tile-label">Top <span data-draw="lede-top-noun">—</span> · week <span data-draw="insight-week">—</span></div>
+      <div data-insight="full">
+        <div class="tk-top-grid" data-draw="top-brands" data-source="week_top_brands" id="top-brands"></div>
+        <p class="tk-insight-ctx"><b data-draw="lede-sp" data-source="week_kpi" data-field="sponsored" data-row="0">—</b> of <b data-draw="lede-eps" data-source="week_kpi" data-field="episodes" data-row="0">—</b> new episodes from Turkish shows on the Apple Podcasts Türkiye Top 100 disclosed a sponsor, across <b data-draw="lede-brands" data-source="week_kpi" data-field="brands" data-row="0">—</b> brands.</p>
+      </div>
+      <p class="tk-insight-text" data-insight="none" hidden>No disclosed sponsorships this week.</p>
+      <span data-draw="insight-switch"></span>
+    </div>
+    <p class="tk-sub">Tiles: change is against the week before.</p>
+    <div class="tk-tiles" id="week-tiles">
+      <div class="tk-tile" id="tile-episodes"><div class="tk-tile-label">Episodes published</div>
+        <div class="tk-num" data-draw="kpi-episodes" data-source="week_kpi" data-field="episodes" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-episodes-d" data-source="week_kpi" data-field="episodes_change" data-row="0"></div></div>
+      <div class="tk-tile" id="tile-sponsored"><div class="tk-tile-label">Episodes with a sponsor</div>
+        <div class="tk-num" data-draw="kpi-sponsored" data-source="week_kpi" data-field="sponsored" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-sponsored-d" data-source="week_kpi" data-field="sponsored_change" data-row="0"></div></div>
+      <div class="tk-tile" id="tile-share"><div class="tk-tile-label">Share of episodes sponsored</div>
+        <div class="tk-num" data-draw="kpi-share" data-source="week_kpi" data-field="share" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-share-d" data-source="week_kpi" data-field="share_change" data-row="0"></div></div>
+      <div class="tk-tile" id="tile-brands"><div class="tk-tile-label">Brands advertising</div>
+        <div class="tk-num" data-draw="kpi-brands" data-source="week_kpi" data-field="brands" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-brands-d" data-source="week_kpi" data-field="brands_change" data-row="0"></div></div>
+      <div class="tk-tile" id="tile-new"><div class="tk-tile-label">New brands (first time seen)</div>
+        <div class="tk-num" data-draw="kpi-new" data-source="week_kpi" data-field="new_brands" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-new-d"></div></div>
+      <div class="tk-tile" id="tile-shows"><div class="tk-tile-label">Shows with a sponsor</div>
+        <div class="tk-num" data-draw="kpi-shows" data-source="week_kpi" data-field="shows_sponsored" data-row="0">—</div>
+        <div class="tk-delta" data-draw="kpi-shows-d" data-source="week_kpi" data-field="shows_sponsored_change" data-row="0"></div></div>
+    </div>
+
+    <h3 class="tk-h2" id="week-brands-h">Brands this week</h3>
+    <div class="tk-tablewrap">
+      <table class="tk-table" data-source="week_brands" data-row-key="brand" id="week-brands">
+        <thead><tr><th data-field="brand">Brand</th><th data-field="sector">Sector</th><th class="tk-n" data-field="episodes">Episodes</th><th data-field="shows">Shows</th><th data-field="status">Status</th></tr></thead>
+        <tbody data-draw="week-brands"></tbody>
+      </table>
+    </div>
+
+    <h3 class="tk-h2" id="week-eps-h">Sponsored episodes this week</h3>
+    <div class="tk-tablewrap">
+      <table class="tk-table" data-source="week_eps" data-row-key="guid" id="week-eps">
+        <thead><tr><th data-field="pub_date_tr">Published</th><th data-field="show">Show</th><th data-field="ep_title" class="tk-wide">Episode</th><th data-field="brands">Brands</th><th data-field="codes">Codes</th><th data-field="evidence">Evidence in show notes</th></tr></thead>
+        <tbody data-draw="week-eps"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- MONTH -->
+  <section class="tk-section" id="month" role="tabpanel" hidden>
+    <h2 class="tk-h2">Month <span data-draw="month-label">—</span></h2>
+    <p class="tk-sub"><span data-draw="m-sp" data-source="month_kpi" data-field="sponsored" data-row="0">—</span> sponsored episodes from <span data-draw="m-shows" data-source="month_kpi" data-field="shows_sponsored" data-row="0">—</span> shows and <span data-draw="m-brands" data-source="month_kpi" data-field="brands" data-row="0">—</span> brands over <span data-draw="m-weeks" data-source="month_kpi" data-field="weeks" data-row="0">—</span> weeks. A week counts in the month its Thursday falls in.</p>
+
+    <h3 class="tk-h2" id="weekly-h">Sponsored episodes per week, all tracked weeks</h3>
+    <p class="tk-sub">Click a bar to open that week.</p>
+    <div class="tk-chart" data-draw="weekly-chart" data-source="weeks" id="weekly-chart"></div>
+
+    <h3 class="tk-h2" id="grid-h">Which brands ran in which week</h3>
+    <p class="tk-sub">Number of sponsored episodes per brand and week in the selected month.</p>
+    <div class="tk-chart" data-draw="month-grid" data-source="month_grid" id="month-grid"></div>
+  </section>
+
+  <!-- BRANDS -->
+  <section class="tk-section" id="brands" role="tabpanel" hidden>
+    <h2 class="tk-h2">Brands, all tracked weeks</h2>
+    <p class="tk-sub">An episode with two sponsors counts once for each brand.</p>
+    <h3 class="tk-h2" id="sectors-h">Brand appearances by sector</h3>
+    <div class="tk-chart" data-draw="sector-chart" data-source="sectors" id="sector-chart"></div>
+    <h3 class="tk-h2" id="brand-table-h">Every brand</h3>
+    <div class="tk-tablewrap">
+      <table class="tk-table" data-source="brand_summary" data-row-key="brand" id="brand-table">
+        <thead><tr><th data-field="brand">Brand</th><th data-field="sector">Sector</th><th data-field="parent">Parent</th><th class="tk-n" data-field="episodes">Episodes</th><th class="tk-n" data-field="weeks_active">Weeks active</th><th data-field="first_week">First seen</th><th data-field="last_week">Last seen</th><th data-field="show_names" class="tk-wide">Shows</th></tr></thead>
+        <tbody data-draw="brand-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section class="tk-section" id="shows" role="tabpanel" hidden>
+    <h2 class="tk-h2">Shows tracked</h2>
+    <p class="tk-sub">Turkish-language shows on the latest chart snapshot, with their totals over all tracked weeks. Rank is the latest Apple Podcasts Türkiye position.</p>
+    <div class="tk-tablewrap">
+      <table class="tk-table" data-source="shows_view" data-row-key="apple_id" id="shows-table">
+        <thead><tr><th class="tk-n" data-field="rank">Rank</th><th data-field="show" class="tk-wide">Show</th><th data-field="publisher">Publisher</th><th data-field="host_platform">Hosting</th><th class="tk-n" data-field="episodes">Episodes</th><th class="tk-n" data-field="sponsored_episodes">Sponsored</th><th class="tk-n" data-field="sponsored_share">Share</th><th data-field="top_brands" class="tk-wide">Top brands</th></tr></thead>
+        <tbody data-draw="shows-table"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- EPISODES -->
+  <section class="tk-section" id="episodes" role="tabpanel" hidden>
+    <h2 class="tk-h2">Episodes, week <span data-draw="eps-week-label">—</span></h2>
+    <label class="tk-check"><input type="checkbox" id="only-sp" checked> Only episodes with a sponsor</label>
+    <div class="tk-tablewrap">
+      <table class="tk-table" data-source="week_all" data-row-key="guid" id="all-eps">
+        <thead><tr><th data-field="pub_date_tr">Published</th><th class="tk-n" data-field="chart_rank">Rank</th><th data-field="show">Show</th><th data-field="ep_title" class="tk-wide">Episode</th><th data-field="collab_type">Label</th><th data-field="brands">Brands</th><th data-field="evidence">Evidence in show notes</th></tr></thead>
+        <tbody data-draw="all-eps"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details class="tk-foot" id="method">
+    <summary>How the tracker works</summary>
+    <ul>
+      <li><strong>Shows:</strong> the Apple Podcasts Türkiye Top 100 (Apple’s own chart feed, the same data Podchaser shows), kept to Turkish-language feeds. Each show’s RSS feed comes from Apple’s lookup service.</li>
+      <li><strong>Weeks:</strong> Monday to Sunday in Turkey time (UTC+3). A week belongs to the month its Thursday falls in, so each week is in exactly one month.</li>
+      <li><strong>Sponsored:</strong> the show notes disclose a paid placement: a “hakkında reklam içerir” line, a sponsor phrase (iş birliğiyle, katkılarıyla, sponsoru, destekçisi), a promo code with a brand or discount, or a link to a known advertiser. Network-wide lines such as “Bu bölüm reklam ve sponsorluk içerebilir” do not count. Unclear cases were checked by hand (“review” in the Episodes table).</li>
+      <li><strong>Weeks before the first weekly run</strong> were backfilled from each feed’s history and use the latest chart’s show list.</li>
+      <li><strong>Accuracy check:</strong> on 4,950 hand-labelled episodes from earlier teardowns the rules agreed with the labels 98–100% of the time. Those labels were also used to write the rules, so expect lower accuracy on shows that word their sponsor lines differently.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+/* ---------- calculations ---------- */
+dash.calc('sel_week', {
+  title: 'Selected week',
+  description: 'The week picked on the page (the latest tracked week unless another is picked), with its dates and the week before.',
+  inputs: ['episodes'],
+  fn: (episodes) => {
+    const weeks = Array.from(new Set(episodes.map((r) => r.week))).sort();
+    if (!weeks.length) return [];
+    const p = dash.params();
+    const week = weeks.includes(p.week) ? p.week : weeks[weeks.length - 1];
+    const i = weeks.indexOf(week);
+    const r = episodes.find((e) => e.week === week);
+    const start = new Date(r.week_start + 'T00:00:00Z');
+    const end = new Date(start.getTime() + 6 * 864e5).toISOString().slice(0, 10);
+    return [{ week, month: r.month, week_start: r.week_start, week_end: end,
+              prev_week: i > 0 ? weeks[i - 1] : null, first_week: weeks[0], is_first: i === 0 }];
+  },
+});
+
+dash.calc('weeks', {
+  title: 'Weekly totals',
+  description: 'Per week: episodes, sponsored episodes, their share, shows with a sponsor, brands, and brands seen for the first time since tracking began.',
+  inputs: ['episodes', 'episode_brands'],
+  fn: (episodes, brandRows) => {
+    const named = brandRows.filter((b) => b.brand !== '(unnamed)');
+    const first = new Map();
+    [...named].sort((a, b) => (a.week < b.week ? -1 : a.week > b.week ? 1 : 0))
+      .forEach((b) => { if (!first.has(b.brand)) first.set(b.brand, b.week); });
+    const byWeek = new Map();
+    episodes.forEach((e) => { if (!byWeek.has(e.week)) byWeek.set(e.week, []); byWeek.get(e.week).push(e); });
+    return Array.from(byWeek, ([week, rows]) => {
+      const sp = rows.filter((r) => r.sponsored === 'yes');
+      const br = new Set(named.filter((b) => b.week === week).map((b) => b.brand));
+      return { week, month: rows[0].month, week_start: rows[0].week_start, episodes: rows.length,
+               sponsored: sp.length, share: rows.length ? sp.length / rows.length : 0,
+               shows_sponsored: new Set(sp.map((r) => r.show)).size, brands: br.size,
+               new_brands: [...br].filter((b) => first.get(b) === week).length };
+    }).sort((a, b) => (a.week < b.week ? -1 : 1));
+  },
+});
+
+dash.calc('week_kpi', {
+  title: 'Selected week vs the week before',
+  description: 'Totals for the selected week, their change from the previous week, and the brand with the most sponsored episodes.',
+  inputs: ['weeks', 'sel_week', 'episode_brands'],
+  fn: (weeks, sel, brandRows) => {
+    if (!sel.length || !weeks.length) return [];
+    const s = sel[0];
+    const cur = weeks.find((w) => w.week === s.week);
+    const prev = weeks.find((w) => w.week === s.prev_week);
+    const d = (k) => (prev ? cur[k] - prev[k] : null);
+    const counts = new Map();
+    brandRows.filter((b) => b.week === s.week && b.brand !== '(unnamed)')
+      .forEach((b) => counts.set(b.brand, (counts.get(b.brand) || 0) + 1));
+    // every brand tied at the highest count, joined as "A, B and C"
+    const maxN = counts.size ? Math.max(...counts.values()) : 0;
+    const tops = [...counts].filter(([, n]) => n === maxN && maxN > 0).map(([b]) => b).sort();
+    const joined = tops.length <= 1 ? (tops[0] || '') : tops.slice(0, -1).join(', ') + ' and ' + tops[tops.length - 1];
+    return [{ ...cur, episodes_change: d('episodes'), sponsored_change: d('sponsored'), share_change: d('share'),
+              brands_change: d('brands'), shows_sponsored_change: d('shows_sponsored'),
+              top_brand: joined, top_brand_episodes: maxN, top_brand_ties: tops.length, is_first: s.is_first }];
+  },
+});
+
+dash.calc('week_top_brands', {
+  title: 'Top brand of the selected week',
+  description: 'The brand(s) with the most sponsored episodes in the selected week, with their share of the week’s sponsored episodes and of all episodes published that week.',
+  inputs: ['episode_brands', 'week_kpi'],
+  fn: (brandRows, kpi) => {
+    if (!kpi.length || !kpi[0].sponsored) return [];
+    const k = kpi[0];
+    const by = new Map();
+    brandRows.filter((b) => b.week === k.week && b.brand !== '(unnamed)').forEach((b) => {
+      if (!by.has(b.brand)) by.set(b.brand, { brand: b.brand, sector: b.sector, episodes: 0 });
+      by.get(b.brand).episodes += 1;   // one row per episode x brand, so this counts episodes
+    });
+    const max = Math.max(0, ...[...by.values()].map((o) => o.episodes));
+    return [...by.values()].filter((o) => o.episodes === max && max > 0)
+      .sort((a, b) => (a.brand < b.brand ? -1 : 1))
+      .map((o) => ({ ...o, sponsored: k.sponsored, total: k.episodes,
+                     share_sponsored: o.episodes / k.sponsored, share_all: o.episodes / k.episodes }));
+  },
+});
+
+dash.calc('week_brands', {
+  title: 'Brands in the selected week',
+  description: 'Each brand in the selected week: sponsored episodes, the shows that carried it, and whether it is new or returning.',
+  inputs: ['episode_brands', 'sel_week'],
+  fn: (brandRows, sel) => {
+    if (!sel.length) return [];
+    const wk = sel[0].week;
+    const seenBefore = new Set(brandRows.filter((b) => b.week < wk).map((b) => b.brand));
+    const by = new Map();
+    brandRows.filter((b) => b.week === wk).forEach((b) => {
+      if (!by.has(b.brand)) by.set(b.brand, { brand: b.brand, sector: b.sector, episodes: 0, showSet: new Set() });
+      const o = by.get(b.brand); o.episodes += 1; o.showSet.add(b.show);
+    });
+    return [...by.values()].map((o) => ({ brand: o.brand, sector: o.sector, episodes: o.episodes,
+      shows: [...o.showSet].sort().join(', '),
+      status: sel[0].is_first ? 'first tracked week' : (seenBefore.has(o.brand) ? 'returning' : 'new') }))
+      .sort((a, b) => b.episodes - a.episodes || (a.brand < b.brand ? -1 : 1));
+  },
+});
+
+dash.calc('week_eps', {
+  title: 'Sponsored episodes in the selected week',
+  description: 'Sponsored episodes of the selected week, newest first.',
+  inputs: ['episodes', 'sel_week'],
+  fn: (episodes, sel) => {
+    if (!sel.length) return [];
+    return episodes.filter((e) => e.week === sel[0].week && e.sponsored === 'yes')
+      .sort((a, b) => (a.pub_date_tr < b.pub_date_tr ? 1 : -1));
+  },
+});
+
+dash.calc('week_all', {
+  title: 'Episodes in the selected week',
+  description: 'All episodes of the selected week, or only sponsored ones when that box is ticked.',
+  inputs: ['episodes', 'sel_week'],
+  fn: (episodes, sel) => {
+    if (!sel.length) return [];
+    const only = dash.params().only_sp !== false;
+    return episodes.filter((e) => e.week === sel[0].week && (!only || e.sponsored === 'yes'))
+      .sort((a, b) => (a.pub_date_tr < b.pub_date_tr ? 1 : -1));
+  },
+});
+
+dash.calc('month_kpi', {
+  title: 'Selected month totals',
+  description: 'For the month of the selected week: weeks, sponsored episodes, shows with a sponsor and distinct brands.',
+  inputs: ['episodes', 'episode_brands', 'sel_week'],
+  fn: (episodes, brandRows, sel) => {
+    if (!sel.length) return [];
+    const m = sel[0].month;
+    const eps = episodes.filter((e) => e.month === m);
+    const sp = eps.filter((e) => e.sponsored === 'yes');
+    return [{ month: m, weeks: new Set(eps.map((e) => e.week)).size, episodes: eps.length, sponsored: sp.length,
+              shows_sponsored: new Set(sp.map((e) => e.show)).size,
+              brands: new Set(brandRows.filter((b) => b.month === m && b.brand !== '(unnamed)').map((b) => b.brand)).size }];
+  },
+});
+
+dash.calc('month_grid', {
+  title: 'Brand by week, selected month',
+  description: 'Sponsored episodes per brand and week for the month of the selected week; brands with the most episodes first.',
+  inputs: ['episodes', 'episode_brands', 'sel_week'],
+  fn: (episodes, brandRows, sel) => {
+    if (!sel.length) return [];
+    const m = sel[0].month;
+    const weeks = Array.from(new Set(episodes.filter((e) => e.month === m).map((e) => e.week))).sort();
+    const rows = brandRows.filter((b) => b.month === m);
+    const tot = new Map();
+    rows.forEach((b) => tot.set(b.brand, (tot.get(b.brand) || 0) + 1));
+    const brands = [...tot].sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1)).map((x) => x[0]);
+    const out = [];
+    brands.forEach((brand, i) => weeks.forEach((week) => {
+      const hits = rows.filter((b) => b.brand === brand && b.week === week);
+      out.push({ brand, week, order: i, total: tot.get(brand), episodes: hits.length,
+                 shows: Array.from(new Set(hits.map((h) => h.show))).join(', ') });
+    }));
+    return out;
+  },
+});
+
+dash.calc('sectors', {
+  title: 'Brand appearances by sector',
+  description: 'Sponsored-episode brand appearances per sector over all tracked weeks.',
+  inputs: ['episode_brands'],
+  fn: (brandRows) => {
+    const by = new Map();
+    brandRows.forEach((b) => {
+      if (!by.has(b.sector)) by.set(b.sector, { sector: b.sector, appearances: 0, brandSet: new Set() });
+      const o = by.get(b.sector); o.appearances += 1; o.brandSet.add(b.brand);
+    });
+    return [...by.values()].map((o) => ({ sector: o.sector, appearances: o.appearances, brands: o.brandSet.size }))
+      .sort((a, b) => b.appearances - a.appearances);
+  },
+});
+
+dash.calc('brand_summary', {
+  title: 'Brands over all tracked weeks',
+  description: 'Each brand: sector, parent, sponsored episodes, weeks active, first and last week seen, and its shows.',
+  inputs: ['episode_brands'],
+  fn: (brandRows) => {
+    const by = new Map();
+    brandRows.forEach((b) => {
+      if (!by.has(b.brand)) by.set(b.brand, { brand: b.brand, sector: b.sector, parent: b.parent, episodes: 0, weeks: new Set(), showSet: new Set() });
+      const o = by.get(b.brand); o.episodes += 1; o.weeks.add(b.week); o.showSet.add(b.show);
+    });
+    return [...by.values()].map((o) => {
+      const w = [...o.weeks].sort();
+      return { brand: o.brand, sector: o.sector, parent: o.parent === o.brand ? '' : o.parent, episodes: o.episodes,
+               weeks_active: w.length, first_week: w[0], last_week: w[w.length - 1],
+               show_names: [...o.showSet].sort().join(', ') };
+    }).sort((a, b) => b.episodes - a.episodes || (a.brand < b.brand ? -1 : 1));
+  },
+});
+
+dash.calc('shows_view', {
+  title: 'Tracked shows',
+  description: 'Turkish-language shows on the latest chart, by rank, with episodes and sponsored episodes over all tracked weeks.',
+  inputs: ['shows'],
+  fn: (shows) => shows.filter((s) => s.included).sort((a, b) => a.rank - b.rank),
+});
+
+/* ---------- shared helpers ---------- */
+window.tk = {
+  status(...ids) {
+    const st = ids.map((id) => dash.data(id).status);
+    if (st.every((s) => s === 'ok')) return 'ok';
+    if (st.some((s) => s === 'error')) return 'error';
+    return 'loading';
+  },
+  int: d3.format(','),
+  pct: d3.format('.0%'),
+  day: d3.utcFormat('%-d %b'),
+  dayYear: d3.utcFormat('%-d %b %Y'),
+  monthName: (m) => d3.utcFormat('%B %Y')(new Date(m + '-01T00:00:00Z')),
+  weekLabel(w) {
+    if (!w) return '—';
+    const s = new Date(w.week_start + 'T00:00:00Z');
+    const e = new Date(s.getTime() + 6 * 864e5);
+    return `${w.week.slice(-3)} · ${tk.day(s)} – ${tk.dayYear(e)}`;
+  },
+  signed(v, fmt) {
+    if (v === null || v === undefined) return '';
+    if (v === 0) return 'no change';
+    return (v > 0 ? '+' : '−') + fmt(Math.abs(v)) + ' vs week before';
+  },
+  tip(el) {
+    let t = el.querySelector(':scope > .tk-tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tk-tip'; t.hidden = true; el.appendChild(t); }
+    return {
+      show(lines, x, y) {
+        t.replaceChildren(...lines.map(([k, v]) => {
+          const d = document.createElement('div');
+          if (k) { const s = document.createElement('span'); s.className = 'tk-tip-k'; s.textContent = k + ' '; d.appendChild(s); }
+          d.appendChild(document.createTextNode(v));
+          return d;
+        }));
+        t.hidden = false;
+        const w = el.clientWidth, tw = t.offsetWidth;
+        t.style.left = Math.max(0, Math.min(w - tw, x + 12)) + 'px';
+        t.style.top = Math.max(0, y - t.offsetHeight - 8) + 'px';
+      },
+      hide() { t.hidden = true; },
+    };
+  },
+  cell(tr, text, cls) {
+    const td = document.createElement('td');
+    if (cls) td.className = cls;
+    td.textContent = text === null || text === undefined ? '' : String(text);
+    tr.appendChild(td);
+    return td;
+  },
+  linkCell(tr, text, url) {
+    const td = document.createElement('td');
+    if (url && /^https?:\/\//i.test(url)) {
+      const a = document.createElement('a'); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = text;
+      td.appendChild(a);
+    } else td.textContent = text;
+    tr.appendChild(td);
+    return td;
+  },
+  emptyRow(tbody, cols, msg) {
+    const tr = document.createElement('tr');
+    const td = document.createElement('td'); td.colSpan = cols; td.textContent = msg; td.className = 'tk-evid';
+    tr.appendChild(td); tbody.replaceChildren(tr);
+  },
+};
+</script>
+
+<script>
+/* ---------- tabs, links and printing ---------- */
+(function () {
+  const open = (id) => {
+    const tabs = document.querySelectorAll('.tk-tab');
+    if (![...tabs].some((t) => t.dataset.tab === id)) return;
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.dataset.tab === id)));
+    document.querySelectorAll('.tk-section').forEach((s) => { s.hidden = s.id !== id; });
+    dash.setLink(id);
+  };
+  document.querySelectorAll('.tk-tab').forEach((t) => t.addEventListener('click', () => open(t.dataset.tab)));
+  const h = (location.hash || '').slice(1);
+  if (h) open(h);
+  let before = null;
+  window.addEventListener('beforeprint', () => {
+    if (before) return;
+    before = [...document.querySelectorAll('.tk-section')].map((s) => [s, s.hidden]);
+    before.forEach(([s]) => { s.hidden = false; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (!before) return;
+    before.forEach(([s, was]) => { s.hidden = was; });
+    before = null;
+  });
+  document.querySelectorAll('#only-sp').forEach((cb) => {
+    cb.checked = dash.params().only_sp !== false;
+    cb.addEventListener('change', () => dash.setParams({ only_sp: cb.checked }));
+  });
+})();
+</script>
+
+<script>
+/* ---------- controls and text ---------- */
+dash.draw('week-select', (sel) => {
+  const W = dash.data('weeks'), S = dash.data('sel_week');
+  if (W.status !== 'ok' || S.status !== 'ok' || !S.data.length) return;
+  const cur = S.data[0];
+  const opts = W.data.filter((w) => w.month === cur.month).map((w) => new Option(tk.weekLabel(w), w.week));
+  sel.replaceChildren(...opts);
+  sel.value = cur.week;
+  sel.onchange = () => dash.setParams({ week: sel.value });
+});
+dash.draw('month-select', (sel) => {
+  const W = dash.data('weeks'), S = dash.data('sel_week');
+  if (W.status !== 'ok' || S.status !== 'ok' || !S.data.length) return;
+  const months = Array.from(new Set(W.data.map((w) => w.month))).sort().reverse();
+  sel.replaceChildren(...months.map((m) => new Option(tk.monthName(m), m)));
+  sel.value = S.data[0].month;
+  sel.onchange = () => {
+    const last = W.data.filter((w) => w.month === sel.value).map((w) => w.week).sort().pop();
+    dash.setParams({ week: last });
+  };
+});
+
+const tkSelText = (fn) => (el) => {
+  const S = dash.data('sel_week');
+  el.textContent = S.status === 'ok' && S.data.length ? fn(S.data[0]) : '—';
+};
+dash.draw('lede-week', tkSelText((s) => tk.weekLabel(s)));
+dash.draw('week-label', tkSelText((s) => tk.weekLabel(s)));
+dash.draw('eps-week-label', tkSelText((s) => tk.weekLabel(s)));
+dash.draw('month-label', tkSelText((s) => tk.monthName(s.month)));
+
+const tkKpi = (field, fmt) => (el) => {
+  const K = dash.data('week_kpi');
+  el.textContent = K.status === 'ok' && K.data.length && K.data[0][field] !== null && K.data[0][field] !== '' ? fmt(K.data[0][field]) : '—';
+};
+dash.draw('lede-sp', tkKpi('sponsored', tk.int));
+dash.draw('lede-eps', tkKpi('episodes', tk.int));
+dash.draw('lede-brands', tkKpi('brands', tk.int));
+dash.draw('insight-week', tkSelText((s) => tk.weekLabel(s)));
+dash.draw('lede-top-noun', (el) => {
+  const K = dash.data('week_kpi');
+  el.textContent = K.status === 'ok' && K.data.length && K.data[0].top_brand_ties > 1 ? 'brands' : 'brand';
+});
+// one block per top brand: name (n episodes), then its two shares
+dash.draw('top-brands', (el) => {
+  const D = dash.data('week_top_brands');
+  if (D.status !== 'ok') { el.textContent = D.status === 'error' ? 'Failed to load' : '—'; return; }
+  const p1 = d3.format('.1%');
+  const mk = (tag, cls, text, field, brand) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    n.textContent = text;
+    if (field) {
+      n.dataset.source = 'week_top_brands';
+      n.dataset.field = field;
+      n.dataset.where = 'brand=' + encodeURIComponent(brand);
+    }
+    return n;
+  };
+  el.replaceChildren(...D.data.map((r) => {
+    const box = document.createElement('div');
+    box.className = 'tk-top-item';
+    const head = document.createElement('p');
+    head.className = 'tk-top-head';
+    const n = document.createElement('span');
+    n.className = 'tk-top-n';
+    n.append(' (', mk('span', null, tk.int(r.episodes), 'episodes', r.brand), r.episodes === 1 ? ' episode)' : ' episodes)');
+    head.append(mk('span', 'tk-top-brand', r.brand, 'brand', r.brand), n);
+    const metric = (field, pct, label, total, totalField) => {
+      const p = document.createElement('p');
+      p.className = 'tk-top-metric';
+      const frac = document.createElement('span');
+      frac.className = 'tk-top-frac';
+      frac.append(' (', mk('span', null, tk.int(r.episodes), 'episodes', r.brand), '/',
+                  mk('span', null, tk.int(total), totalField, r.brand), ')');
+      p.append(mk('b', null, p1(pct), field, r.brand), ' ' + label, frac);
+      return p;
+    };
+    box.append(head,
+      metric('share_sponsored', r.share_sponsored, 'of sponsored episodes', r.sponsored, 'sponsored'),
+      metric('share_all', r.share_all, 'of all weekly episodes', r.total, 'total'));
+    return box;
+  }));
+});
+// empty week: swap the sentence for "No disclosed sponsorships this week."
+dash.draw('insight-switch', (el) => {
+  const K = dash.data('week_kpi');
+  const none = K.status === 'ok' && K.data.length && !K.data[0].sponsored;
+  document.querySelectorAll('#week-insight [data-insight="full"]').forEach((p) => { p.hidden = !!none; });
+  document.querySelectorAll('#week-insight [data-insight="none"]').forEach((p) => { p.hidden = !none; });
+});
+dash.draw('kpi-episodes', tkKpi('episodes', tk.int));
+dash.draw('kpi-sponsored', tkKpi('sponsored', tk.int));
+dash.draw('kpi-share', tkKpi('share', tk.pct));
+dash.draw('kpi-brands', tkKpi('brands', tk.int));
+dash.draw('kpi-new', tkKpi('new_brands', tk.int));
+dash.draw('kpi-shows', tkKpi('shows_sponsored', tk.int));
+const tkDelta = (field, fmt) => (el) => {
+  const K = dash.data('week_kpi');
+  el.textContent = K.status === 'ok' && K.data.length ? tk.signed(K.data[0][field], fmt) || 'first tracked week' : '';
+};
+dash.draw('kpi-episodes-d', tkDelta('episodes_change', tk.int));
+dash.draw('kpi-sponsored-d', tkDelta('sponsored_change', tk.int));
+dash.draw('kpi-share-d', tkDelta('share_change', (v) => d3.format('.1f')(v * 100) + ' pts'));
+dash.draw('kpi-brands-d', tkDelta('brands_change', tk.int));
+dash.draw('kpi-shows-d', tkDelta('shows_sponsored_change', tk.int));
+dash.draw('kpi-new-d', (el) => {
+  const K = dash.data('week_kpi');
+  el.textContent = K.status === 'ok' && K.data.length && K.data[0].is_first ? 'all brands are new in the first tracked week' : 'not seen in any earlier tracked week';
+});
+
+const tkMonth = (field) => (el) => {
+  const M = dash.data('month_kpi');
+  el.textContent = M.status === 'ok' && M.data.length ? tk.int(M.data[0][field]) : '—';
+};
+dash.draw('m-sp', tkMonth('sponsored'));
+dash.draw('m-shows', tkMonth('shows_sponsored'));
+dash.draw('m-brands', tkMonth('brands'));
+dash.draw('m-weeks', tkMonth('weeks'));
+</script>
+
+<script>
+/* ---------- tables ---------- */
+dash.draw('week-brands', (tb) => {
+  const D = dash.data('week_brands');
+  if (D.status !== 'ok') { tk.emptyRow(tb, 5, D.status === 'error' ? 'Failed to load' : 'Loading…'); return; }
+  if (!D.data.length) { tk.emptyRow(tb, 5, 'No disclosed sponsorships this week.'); return; }
+  tb.replaceChildren(...D.data.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = encodeURIComponent(r.brand);
+    tk.cell(tr, r.brand); tk.cell(tr, r.sector); tk.cell(tr, tk.int(r.episodes), 'tk-n'); tk.cell(tr, r.shows);
+    const td = tk.cell(tr, ''); const s = document.createElement('span'); s.className = 'tk-tag'; s.textContent = r.status; td.appendChild(s);
+    return tr;
+  }));
+});
+
+dash.draw('week-eps', (tb) => {
+  const D = dash.data('week_eps');
+  if (D.status !== 'ok') { tk.emptyRow(tb, 6, D.status === 'error' ? 'Failed to load' : 'Loading…'); return; }
+  if (!D.data.length) { tk.emptyRow(tb, 6, 'No disclosed sponsorships this week.'); return; }
+  tb.replaceChildren(...D.data.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = encodeURIComponent(r.guid);
+    tk.cell(tr, r.pub_date_tr);
+    const sh = tk.cell(tr, r.show);
+    if (r.is_karnaval) { const t = document.createElement('span'); t.className = 'tk-tag'; t.textContent = 'Karnaval'; sh.append(' ', t); }
+    tk.linkCell(tr, r.ep_title, r.ep_url);
+    tk.cell(tr, r.brands); tk.cell(tr, r.codes); tk.cell(tr, r.evidence, 'tk-evid');
+    return tr;
+  }));
+});
+
+dash.draw('all-eps', (tb) => {
+  const D = dash.data('week_all');
+  if (D.status !== 'ok') { tk.emptyRow(tb, 7, D.status === 'error' ? 'Failed to load' : 'Loading…'); return; }
+  if (!D.data.length) { tk.emptyRow(tb, 7, 'No episodes match.'); return; }
+  tb.replaceChildren(...D.data.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = encodeURIComponent(r.guid);
+    tk.cell(tr, r.pub_date_tr); tk.cell(tr, r.chart_rank, 'tk-n');
+    const sh = tk.cell(tr, r.show);
+    if (r.is_karnaval) { const t = document.createElement('span'); t.className = 'tk-tag'; t.textContent = 'Karnaval'; sh.append(' ', t); }
+    tk.linkCell(tr, r.ep_title, r.ep_url);
+    const lab = r.collab_type.replace('_', ' ') + (r.detection === 'review' ? ' (reviewed)' : '');
+    tk.cell(tr, lab); tk.cell(tr, r.brands); tk.cell(tr, r.evidence, 'tk-evid');
+    return tr;
+  }));
+});
+
+dash.draw('brand-table', (tb) => {
+  const D = dash.data('brand_summary');
+  if (D.status !== 'ok') { tk.emptyRow(tb, 8, D.status === 'error' ? 'Failed to load' : 'Loading…'); return; }
+  tb.replaceChildren(...D.data.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = encodeURIComponent(r.brand);
+    tk.cell(tr, r.brand); tk.cell(tr, r.sector); tk.cell(tr, r.parent);
+    tk.cell(tr, tk.int(r.episodes), 'tk-n'); tk.cell(tr, tk.int(r.weeks_active), 'tk-n');
+    tk.cell(tr, r.first_week); tk.cell(tr, r.last_week); tk.cell(tr, r.show_names);
+    return tr;
+  }));
+});
+
+dash.draw('shows-table', (tb) => {
+  const D = dash.data('shows_view');
+  if (D.status !== 'ok') { tk.emptyRow(tb, 8, D.status === 'error' ? 'Failed to load' : 'Loading…'); return; }
+  tb.replaceChildren(...D.data.map((r) => {
+    const tr = document.createElement('tr');
+    tr.dataset.key = encodeURIComponent(r.apple_id);
+    tk.cell(tr, r.rank, 'tk-n');
+    const sh = tk.cell(tr, r.show);
+    if (r.is_karnaval) { const t = document.createElement('span'); t.className = 'tk-tag'; t.textContent = 'Karnaval'; sh.append(' ', t); }
+    if (r.fetch_status && !String(r.fetch_status).startsWith('ok')) { const t = document.createElement('span'); t.className = 'tk-tag'; t.textContent = 'feed failed'; sh.append(' ', t); }
+    tk.cell(tr, r.publisher); tk.cell(tr, r.host_platform);
+    tk.cell(tr, tk.int(r.episodes), 'tk-n'); tk.cell(tr, tk.int(r.sponsored_episodes), 'tk-n');
+    tk.cell(tr, r.sponsored_share === null ? '' : tk.pct(r.sponsored_share), 'tk-n');
+    tk.cell(tr, r.top_brands);
+    return tr;
+  }));
+});
+</script>
+
+<script>
+/* ---------- charts ---------- */
+const tkFail = (el, st) => { el.replaceChildren(); el.textContent = st === 'error' ? 'Failed to load' : '—'; };
+
+dash.draw('weekly-chart', (el) => {
+  const st = tk.status('weeks', 'sel_week');
+  if (st !== 'ok') { tkFail(el, st); return; }
+  const data = dash.data('weeks').data;
+  const sel = dash.data('sel_week').data[0]?.week;
+  el.replaceChildren();
+  const tip = tk.tip(el);
+  const width = Math.max(280, el.clientWidth), height = 250, m = { t: 22, r: 4, b: 46, l: 4 };
+  const x = d3.scaleBand().domain(data.map((d) => d.week)).range([m.l, width - m.r]).paddingInner(0.3).paddingOuter(0.1);
+  const y = d3.scaleLinear().domain([0, d3.max(data, (d) => d.sponsored) || 1]).nice().range([height - m.b, m.t]);
+  const svg = d3.select(el).insert('svg', ':first-child').attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`)
+    .attr('role', 'img').attr('aria-label', `Sponsored episodes per week from ${data[0].week} to ${data[data.length - 1].week}`);
+  svg.append('line').attr('x1', m.l).attr('x2', width - m.r).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
+  const bw = x.bandwidth(), r = Math.min(4, bw / 2);
+  const g = svg.append('g').selectAll('g').data(data).join('g');
+  g.append('path')
+    .attr('d', (d) => {
+      const x0 = x(d.week), y0 = y(0), y1 = y(d.sponsored), h = y0 - y1;
+      if (h <= 0) return '';
+      const rr = Math.min(r, h);
+      return `M${x0},${y0}V${y1 + rr}Q${x0},${y1} ${x0 + rr},${y1}H${x0 + bw - rr}Q${x0 + bw},${y1} ${x0 + bw},${y1 + rr}V${y0}Z`;
+    })
+    .style('fill', dash.colors[0]).style('opacity', (d) => (d.week === sel ? 1 : 0.5));
+  g.append('text').attr('x', (d) => x(d.week) + bw / 2).attr('y', (d) => y(d.sponsored) - 6).attr('text-anchor', 'middle')
+    .style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--color-fg)').style('font-variant-numeric', 'tabular-nums')
+    .text((d) => d.sponsored);
+  g.append('text').attr('x', (d) => x(d.week) + bw / 2).attr('y', height - m.b + 16).attr('text-anchor', 'middle')
+    .style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--cds-text-secondary)')
+    .style('font-weight', (d) => (d.week === sel ? 'var(--cds-font-weight-medium)' : null))
+    .text((d) => d.week.slice(-3));
+  // month label under the first week of each month
+  const firsts = data.filter((d, i) => i === 0 || data[i - 1].month !== d.month);
+  svg.append('g').selectAll('text').data(firsts).join('text').attr('x', (d) => x(d.week)).attr('y', height - m.b + 34)
+    .style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--cds-text-secondary)')
+    .text((d) => d3.utcFormat('%b')(new Date(d.month + '-01T00:00:00Z')));
+  g.append('rect').attr('x', (d) => x(d.week) - (x.step() - bw) / 2).attr('width', x.step()).attr('y', m.t - 10)
+    .attr('height', height - m.t - m.b + 30).style('fill', 'transparent').style('cursor', 'pointer')
+    .on('mousemove', (ev, d) => {
+      const [px, py] = d3.pointer(ev, el);
+      tip.show([[null, tk.weekLabel(d)], ['Sponsored episodes', tk.int(d.sponsored)], ['All episodes', tk.int(d.episodes)],
+                ['Share', tk.pct(d.share)], ['Brands', tk.int(d.brands)], ['Shows with a sponsor', tk.int(d.shows_sponsored)]], px, py);
+    })
+    .on('mouseleave', () => tip.hide())
+    .on('click', (ev, d) => dash.setParams({ week: d.week }));
+});
+
+dash.draw('month-grid', (el) => {
+  const st = tk.status('month_grid');
+  if (st !== 'ok') { tkFail(el, st); return; }
+  const rows = dash.data('month_grid').data;
+  el.replaceChildren();
+  if (!rows.length) { el.textContent = 'No disclosed sponsorships in this month.'; return; }
+  const tip = tk.tip(el);
+  const weeks = Array.from(new Set(rows.map((r) => r.week))).sort();
+  const brands = Array.from(new Set(rows.map((r) => r.brand)));
+  const width = Math.max(280, el.clientWidth);
+  const svg = d3.select(el).insert('svg', ':first-child').attr('role', 'img')
+    .attr('aria-label', `Sponsored episodes per brand and week, ${brands.length} brands over ${weeks.length} weeks`);
+  // label column sized from the widest brand name as drawn
+  const probe = svg.append('text').style('font-size', 'var(--cds-font-size-caption)');
+  let lw = 0;
+  brands.forEach((b) => { probe.text(b); lw = Math.max(lw, probe.node().getComputedTextLength()); });
+  probe.remove();
+  lw = Math.min(lw + 12, width * 0.45);
+  const cellH = 26, top = 22, colW = Math.max(36, (width - lw) / weeks.length);
+  const height = top + brands.length * cellH + 4;
+  svg.attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`);
+  const x = (w) => lw + weeks.indexOf(w) * colW;
+  const yy = (b) => top + brands.indexOf(b) * cellH;
+  const max = d3.max(rows, (r) => r.episodes) || 1;
+  svg.append('g').selectAll('text').data(weeks).join('text').attr('x', (w) => x(w) + colW / 2).attr('y', 14)
+    .attr('text-anchor', 'middle').style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--cds-text-secondary)')
+    .text((w) => w.slice(-3));
+  svg.append('g').selectAll('text').data(brands).join('text').attr('x', lw - 8).attr('y', (b) => yy(b) + cellH / 2 + 4)
+    .attr('text-anchor', 'end').style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--color-fg)')
+    .text((b) => b);
+  const c = svg.append('g').selectAll('g').data(rows).join('g');
+  c.append('rect').attr('x', (r) => x(r.week) + 1).attr('y', (r) => yy(r.brand) + 1).attr('width', colW - 2).attr('height', cellH - 2)
+    .attr('rx', 3)
+    .style('fill', (r) => (r.episodes ? dash.colors[0] : 'var(--cds-chart-grid)'))
+    .style('fill-opacity', (r) => (r.episodes ? 0.25 + 0.75 * (r.episodes / max) : 0.35));
+  c.append('text').attr('x', (r) => x(r.week) + colW / 2).attr('y', (r) => yy(r.brand) + cellH / 2 + 4).attr('text-anchor', 'middle')
+    .style('font-size', 'var(--cds-font-size-caption)').style('font-variant-numeric', 'tabular-nums')
+    .style('fill', (r) => (r.episodes / max > 0.6 ? 'var(--color-bg)' : 'var(--color-fg)'))
+    .text((r) => (r.episodes ? r.episodes : ''));
+  c.append('rect').attr('x', (r) => x(r.week)).attr('y', (r) => yy(r.brand)).attr('width', colW).attr('height', cellH)
+    .style('fill', 'transparent')
+    .on('mousemove', (ev, r) => {
+      const [px, py] = d3.pointer(ev, el);
+      tip.show([[null, `${r.brand} · ${r.week.slice(-3)}`], ['Sponsored episodes', tk.int(r.episodes)], ['Shows', r.shows || '—']], px, py);
+    })
+    .on('mouseleave', () => tip.hide());
+});
+
+dash.draw('sector-chart', (el) => {
+  const st = tk.status('sectors');
+  if (st !== 'ok') { tkFail(el, st); return; }
+  const data = dash.data('sectors').data;
+  el.replaceChildren();
+  const tip = tk.tip(el);
+  const width = Math.max(280, el.clientWidth);
+  const svg = d3.select(el).insert('svg', ':first-child').attr('role', 'img').attr('aria-label', 'Brand appearances by sector');
+  const probe = svg.append('text').style('font-size', 'var(--cds-font-size-caption)');
+  let lw = 0;
+  data.forEach((d) => { probe.text(d.sector); lw = Math.max(lw, probe.node().getComputedTextLength()); });
+  probe.text(String(d3.max(data, (d) => d.appearances)));
+  const vw = probe.node().getComputedTextLength() + 10;
+  probe.remove();
+  lw = Math.min(lw + 12, width * 0.5);
+  const barH = 18, gap = 8, height = data.length * (barH + gap) + 4;
+  svg.attr('width', '100%').attr('viewBox', `0 0 ${width} ${height}`);
+  const x = d3.scaleLinear().domain([0, d3.max(data, (d) => d.appearances) || 1]).range([lw, width - vw]);
+  const g = svg.selectAll('g').data(data).join('g').attr('transform', (d, i) => `translate(0,${i * (barH + gap)})`);
+  g.append('text').attr('x', lw - 8).attr('y', barH / 2 + 4).attr('text-anchor', 'end')
+    .style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--color-fg)').text((d) => d.sector);
+  g.append('path').attr('d', (d) => {
+    const w = Math.max(0, x(d.appearances) - lw), rr = Math.min(4, w);
+    return `M${lw},0H${lw + w - rr}Q${lw + w},0 ${lw + w},${rr}V${barH - rr}Q${lw + w},${barH} ${lw + w - rr},${barH}H${lw}Z`;
+  }).style('fill', dash.colors[0]);
+  g.append('text').attr('x', (d) => x(d.appearances) + 6).attr('y', barH / 2 + 4)
+    .style('font-size', 'var(--cds-font-size-caption)').style('fill', 'var(--cds-text-secondary)').style('font-variant-numeric', 'tabular-nums')
+    .text((d) => d.appearances);
+  g.append('rect').attr('x', 0).attr('width', width).attr('height', barH + gap).attr('y', -gap / 2).style('fill', 'transparent')
+    .on('mousemove', (ev, d) => {
+      const [px, py] = d3.pointer(ev, el);
+      tip.show([[null, d.sector], ['Brand appearances', tk.int(d.appearances)], ['Distinct brands', tk.int(d.brands)]], px, py);
+    })
+    .on('mouseleave', () => tip.hide());
+});
+</script>
