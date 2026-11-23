@@ -4,3 +4,5 @@ apple_id,guid,show,collab_type,brands,codes,note,reviewed_by,reviewed_on
 1471554610,db710a5c-c9f3-11f1-9635-070b4c28cc6a,Fularsız Entellik,sponsorship,(unnamed),,"Episode-level 'Bu bölüm reklam içermektedir' with no brand named; the show names sponsors when it has a named one (Zürich Sigorta Grubu on another episode)",claude,2026-11-18
 1471554610,f3595b10-b616-11f1-9870-276b28825a0d,Fularsız Entellik,sponsorship,(unnamed),,"Episode-level 'Bu bölüm reklam içermektedir' with no brand named",claude,2026-11-18
 1488399831,a7bd3b02-e016-11f1-95ce-7f674e5d8b94,Aposto Altı Otuz,none,,,"Aposto Kiosk COP31 interview series (also Greenpeace, academics): editorial guest, no ad disclosure",claude,2026-11-18
+1756482382,6f199ad0-6e98-4a33-981a-f0daa859577f,Bilinç Akışı Podcast,none,,,"Leading '#reklam' tag but no brand/code/link; the mentions list (incl. 'marka: ladan wellness') is explicitly marked '#reklam değil #gönüldentavsiye'. Ambiguous - kept none",routine,2026-11-23
+1688381218,9dd9d339-77f8-4bcb-a4b3-ea8954e57e41,Terapist Koltuğu,self_promo,,,"#reklam tag on the host's own academy course (Yapıver Challenge) and books, not a third-party brand",routine,2026-11-23
