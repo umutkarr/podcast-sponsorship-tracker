@@ -1,79 +1,289 @@
 ﻿week,month,show,apple_id,chart_rank,is_karnaval,host_platform,pub_date_tr,ep_title,ep_type,duration_min,collab_type,brands,codes,promo_domains,evidence,confidence,detection,signals,ep_url,guid,description
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-22 21:22,Radyodaki Adam (22 Kasım 2026),,109.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/radyodaki-adam-22-kas-m-2026,"tag:soundcloud,2010:tracks/2442782421",Radyodaki Adam (22 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Aklımda Kalanlar,1680144770,13,False,Spotify for Creators,2026-11-22 16:39,70 | Mitoloji Serisi-3: Orpheus ve Eurydice,full,34.6,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/aklimda-kalanlar/episodes/70--Mitoloji-Serisi-3-Orpheus-ve-Eurydice-e3sqmr9,cedbf4b5-ab3e-4ca6-b53f-1edd829efb4d,"Bugün Yunan mitolojisinin en trajik aşk hikayelerinden birini, Orpheus ve Eurydice'nin hikâyesini konuşacağız. Bu binlerce yıllık hikaye acaba okuduğumuz hangi kitaplarda, baktığımız hangi tabloda, izlediğimiz hangi filmde karşımıza çıkıyor? Ve aslında bize ne anlatıyor? Bunları konuşacağız. İyi dinlemeler 🎧 
-Instagram: ⁠https://www.instagram.com/aklimdakalanlarpodcast/⁠
-Sorularınız için: ⁠aklimdakalanlarpodcast@gmail.com⁠"
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-22 12:57,"Evde Tek Başına, vizesiz seyahat | 22 Kasım 2026",full,6.0,sponsorship,QNB GO,,,Bu bölüm QNB GO hakkında reklam içermektedir,high,rule,disclosure,,1a7f46c2-e65b-11f1-b66f-03be7e18e67e,"Disney, 1990 yapımı Evde Tek Başına filminin yeni bir devam filmi üzerinde çalışmaya başladı. Türk vatandaşlarının Schengen Bölgesi’ne vizesiz seyahat edebilmesi için düzenlenen taslakta son aşamaya gelindi. Bu bölüm QNB GO hakkında reklam içermektedir. QNB GO Kredi Kartı ile Kasım ayı boyunca seçili e-ticaret sitelerinde 3.500 TL’ye varan ParaPuan, Trendyol ve Hepsiburada’da ise peşin fiyatına 9'a varan taksit fırsatı sunuluyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,Yakın İlişkiler,1536928728,41,False,Podbean,2026-11-22 12:16,Kendimle Sevgili Olur muydum?,full,31.5,none,,,,,high,rule,,https://yakiniliskiler.podbean.com/e/kendimle-sevgili-olur-muydum/,yakiniliskiler.podbean.com/7db69329-c9a9-38de-b5cc-43416af31814,"Hep karşımızdaki insanda kırmızı ve yeşil bayraklar arıyoruz. Peki biz gerçekten iyi bir partner miyiz ve bir ilişkiye hazır mıyız?
-Yakın İlişkiler’in bu bölümünde aynayı kendimize çeviriyor, kusurlarımızla görülmeye cesaret etmeyi, geri bildirime açık olmayı, duygusal zekayı ve alternatifler dünyasında her gün aynı insanı yeniden seçebilmeyi konuşuyoruz.
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-29 22:45,Radyodaki Adam (29 Kasım 2026),,103.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/radyodaki-adam-29-kas-m-2026,"tag:soundcloud,2010:tracks/2446995837",Radyodaki Adam (29 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Fularsız Entellik,1471554610,14,False,Megaphone,2026-11-29 20:00,İmkansız,full,18.2,sponsorship,Mercedes-AMG GT,,,reklam içermektedir | Bölümün destekçisi Mercedes-AMG GT 4-Kapı Coupé 55,high,rule,disclosure_loose;sponsor_phrase,,544f3d56-ec16-11f1-ac77-cf5d2d8f5039,"İnsanlık tarihi, bir dönem ""imkansız"" etiketi yapıştırılmış şeylerin zamanla sıradanlaşmasının hikayesi. Bugün, tarihi mitlerden Starship’in tarihi inişine uzanan bir süreçte, yerçekimi ve sınırlarla olan imtihanımızı konuşuyoruz. 
+Bölümün destekçisi Mercedes-AMG GT 4-Kapı Coupé 55, pistlerdeki Formula 1 tecrübesini yollara taşıyarak, 0'dan 100 km/s hıza 2.5 saniyede ulaşan bir yarış otomobilinin heyecanını ilgililerle buluşturuyor. Önümüzdeki yıl 60. yaşını kutlayacak olan AMG'nin mantığa meydan okuyan bu otomobili hakkında detaylı bilgiye buradan ulaşabilirsiniz
+Bölümler
+(00:00) Havacılık tarihinin en kötü tahmini
+(02:25) İmkansızlıklar hiyerarşisi
+(05:33) Uçmanın kibri
+(07:27) Hezarfen ve uçan keşişler
+(10:54) Dünyanın sihrini kaybetmesi
+(12:39) Yeryüzündeki sınırlar
+(14:18) Starship inişi niye önemliydi
+Bu bölüm, reklam içermektedir.
+https://www.mercedes-benz.com.tr/passengercars/models/coupe/amg-gt-4-door-coupe/overview.html"
+2026-W48,2026-11,Terapist Koltuğu,1688381218,17,False,Spotify for Creators,2026-11-29 13:00,Eleştiriyorsun Çünkü Kıskanıyorsun,full,25.4,self_promo,,,,"#reklam tag on host's own academy/challenge and courses, not a third-party brand | #reklam",reviewed,review,disclosure_loose,https://podcasters.spotify.com/pod/show/merve-baibyk1/episodes/Eletiriyorsun-nk-Kskanyorsun-e3t6idr,90746856-7dad-40dc-9724-9cd75ad4381a,"#reklam Aralık ayında yeni bir grupla başlayacak olan Yapıver Challenge hakkında bilgi almak için aşağıdaki linke email adresinizi yazabilirsiniz
+https://merve-basibuyuk-akademi.kit.com/ae1d00946c
+İlk kitabım ""Hayatla Bir Anlaşma"" çevrimiçin ve fiziksel tüm kitapçılarda!
+İlişkilerde Kaygıyla Başa Çıkmak için:https://bit.ly/4pc3oXG
+Sağlıklı Sınırlar Eğitimi için:https://bit.ly/43jRqBX
+Manipülasyon ve Eleştiriyle Başa Çıkmak Eğitimi için:https://bit.ly/3YObMBZ
+Diğer tüm kayıtlı kurslar ve dahası için:https://bit.ly/3XdOowB
+Takip etmeyi, beğenmeyi ve sevdiklerinizle paylaşmayı unutmayın!
+Önemli: Bu video bilgilendirme ve farkındalık amaçlıdır, hiçbir şekilde tanı ve tedavi amaçlı kullanılamaz. Bahsettiklerim kimilerinin tecrübe ve yaşantılarına uyacağı gibi, kimilerininkine uymayabilir. Lütfen bu video üzerinden kendinize teşhis koymayın ve ihtiyaç duyuyorsanız bir profesyonelden destek almayı ihmal etmeyin🌱
+Sosyal Medya Hesaplarım⬇Instagram - https://www.instagram.com/psk.mervebasibuyukTikTok - https://www.tiktok.com/@pskmervebasibuyukPodcast - Terapist Koltuğu#mervebaşıbüyük #kendinolmak"
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-29 12:30,"Venedik Bienali'nde ilk, adaylık açıklaması | 29 Kasım 2026",full,5.8,sponsorship,Allianz,,,"Bu bölüm Allianz Türkiye hakkında reklam içermektedir | Türkiye hakkında reklam içermektedir. Allianz Türkiye, HEPAD işbirliğiyle",high,rule,disclosure;sponsor_phrase,,d24d3b0c-eb8c-11f1-8748-1762b82fa01a,"Hoor Al Qasimi, Venedik Bienali çağdaş sanat sergisini yönetecek ilk Arap ve yedinci kadın oldu. Özgür Özel, cumhurbaşkanı adaylığı tartışmalarına ilişkin 4 Aralık Cuma günü açıklama yapacağını söyledi.
+Bu bölüm Allianz Türkiye hakkında reklam içermektedir. Allianz Türkiye, HEPAD işbirliğiyle Bursa’daki Pati Bahçesi’nde yuvasını bekleyen kedi ve köpeklerin bakım ve tedavi ihtiyaçlarına destek oluyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-29 12:00,Melek Ergüden’in yazdığı ‘Acı Bal’ adlı radyo tiyatrosu sizlerle. İyi dinlemeler.,full,45.7,none,,,,,high,rule,,https://www.spreaker.com/episode/melek-erguden-in-yazdigi-aci-bal-adli-radyo-tiyatrosu-sizlerle-iyi-dinlemeler--69991848,https://api.spreaker.com/episode/69991848,"Melek Ergüden’in yazdığı ‘Acı Bal’ adlı radyo tiyatrosu sizlerle. İyi dinlemeler.
+Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-29 12:00,Dilek İle Kendine Çok İyi Bak (29 Kasım 2026),,36.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/dilek-le-kendine-ok-264139871,"tag:soundcloud,2010:tracks/2445744366",Dilek İle Kendine Çok İyi Bak (29 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Yakın İlişkiler,1536928728,33,False,Podbean,2026-11-29 09:00,Terk Edilme Korkusu,full,26.4,none,,,,,high,rule,,https://yakiniliskiler.podbean.com/e/terk-edilme-korkusu/,yakiniliskiler.podbean.com/f71a3408-3af0-3983-93df-8d3e2909486e,"Hiç bir ilişkin içerisinde sürekli terk edilme korkusu ile yaşadınız mı? Yani böyle karşınızdaki insan her an gidecekmiş gibi, her an bu ilişkini devam etmeyecekmiş gibi hissettiğiniz mi? Veya tam tersi, o insan sizi terk edecek diye korkunuzdan kendinizi ondan uzaklaştırdığınız oldu mu?
+Tüm bunlar aslında ""terk edilme korkusu"" ile ilişkilendiriliyor ve maalesef bir çoğumuz ilişkilerde bu kaygıyla yaşıyoruz. Bu bölümde bu kaygımızı tanımaya ve onunla nasıl başa çıkacağımızı öğrenmeye çalışıyoruz.
 Bu bölümde:
-(00:00) Aynayı Kendimize Çevirmek
-(02:52) Flört Krizi, Alternatifler Dünyası ve Yeşil Bayraklar
-(11:38) Olduğumuz Halimizle Görülmeye Hazır mıyız?
-(15:39) İlişkide Gelişmeye Açık mıyız?
-(17:25) Duygusal Zeka, Empati ve Şefkat Kapasitesi
-(23:37) Sınırlara ve İlişki Hızına Saygı
-(28:29) Her Gün Aynı İnsanı Yeniden Seçebilmek
+(00:00) Terk Edilme Korkusu Nedir ve Nasıl Ortaya Çıkar?
+(02:09) Partneri İdealize Etmek ve Kendinden Vazgeçmek
+(04:56) Kaygılı vs. Kaçıngan Bağlanma
+(11:26) Korkunun Kökeni
+(11:33) Günlük Hayatta Terk Edilme Kaygısı
+(18:37) Ulaşılmaz İnsanlara Aşık Olmak ve İlişkiyi Sabote Etmek
+(22:15) Terk Edildiğimizde Ne Yaşarız?
 Yaratıcı: Gizem Sürenkök
 Yapımcı: Podbee Media
 Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-22 12:00,Dağ Başında Davul Sesi,full,56.2,none,,,,,high,rule,,https://www.spreaker.com/episode/dag-basinda-davul-sesi--69991841,https://api.spreaker.com/episode/69991841,"Dağ Başında Davul Sesi
-Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-22 12:00,Dilek İle Kendine Çok İyi Bak (22 Kasım 2026),,33.5,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/dilek-le-kendine-ok-654550310,"tag:soundcloud,2010:tracks/2441679315",Dilek İle Kendine Çok İyi Bak (22 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Farklı Düşün,1572640234,72,False,Simplecast,2026-11-22 08:00,"Tim Cook Türkiye’de, NVIDIA Skandalı, Weimar, Ocarina of Time",full,131.2,self_promo,,,,,high,rule,,https://farkli-dusun.simplecast.com/episodes/tim-cook-turkiyede-nvidia-skandal-weimar-ocarina-of-time-ymIjFl2E,f3519c7f-8e40-40bd-9481-719c58617151,"Bu bölümde Tim Cook’un Türkiye ziyareti, NVIDIA’da olan skandallar, Weimar kitabı ve The Legend of Zelda: Ocarina of Time oyunu üzerine sohbet ettik.
-Bizi dinlemekten keyif alıyorsanız, kahve ısmarlayarak bizi destekleyebilir ve Telegram grubumuza katılabilirsiniz. :)
-Yorumlarınızı, sorularınızı ya da sponsorluk tekliflerinizi info@farklidusun.net e-posta adresine iletebilirsiniz.
-Zaman damgaları:
-00:00 - Giriş
-07:28 - Tim Cook Türkiye’de
-29:40 - NVIDIA Skandalı
-48:40 - AI ve Tasarım
-1:07:24 - Okuduklarımız, Weimar
-1:39:44 - İzlediklerimiz
-1:46:29 - Oynadıklarımız, Ocarina of Time
-Bölüm linkleri:
-Monofor
-Apple, Türkiye’ye uzun vadeli yatırım yapacağını duyurdu
-Nvidia CEO Jensen Huang resigns amid spy, affair scandals
-Anthropic starts trading on Wall Street
-Altersvorsorgedepot explained simply
-Dive Club
-Weimar: Life on the Edge of Catastrophe
-Among the Dead Cities: The History and Moral Legacy of the WWII Bombing of Civilians in Germany and Japan
-The Richest Man in Babylon
-Small Prophets
-12 12 12
-Grand Theft Auto VI
-The Legend of Zelda: Ocarina of Time"
-2026-W47,2026-11,Bilinç Akışı Podcast,1756482382,45,False,Spotify for Creators,2026-11-22 05:05,benim dopaminim rutinler | iş & influencerlık,full,60.5,none,,,,Leading '#reklam' tag but no brand/code/link; the mentions list (incl. 'marka: ladan wellness') is explicitly marked '#reklam değil #gönüldentavsiye'. Ambiguous - kept none | #reklam,reviewed,review,disclosure_loose,https://podcasters.spotify.com/pod/show/bilincakisipodcast/episodes/benim-dopaminim-rutinler--i--influencerlk-e3spt55,6f199ad0-6e98-4a33-981a-f0daa859577f,"#reklam 
-137. bölümde influencerların samimiyetsizliğinden beyaz yaka işime, iğnesiz kilo verme süreci den kış rutinime tam bir Bilinç Akışı’nda kalıyoruz ♥️🫂 
-bölümde bahsi geçenler; 
-uygulama: Soolo panik atak & anksiyete appstore 
-marka: ladan wellness 
-kitap: hizmetçi
-film: prime time
-dizi: susuz yaz, cevher 
-sinema: cinemajestik beyoğlu
-bölümün içinde bahsettiklerim #reklam değil #gönüldentavsiye🫂
-instagram"
-2026-W47,2026-11,Vaiz Fatma Bayram ile Sohbetler,1492721847,43,False,Spotify for Creators,2026-11-22 04:53,Siyer Okumaları 66. Bölüm,full,75.9,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/fatma-bayram/episodes/Siyer-Okumalar-66--Blm-e3sq3v4,cf546624-fb4f-4fdc-8ae9-b18aa1e8462f,"Vaize ve Yazar Fatma Bayram'ın Cumhurbaşkanlığı Millet Kütüphanesi'nde gerçekleşen “Siyer Okumaları” konulu seminer serisinden bir bölümdür.
-Tüm içerik ve güncel paylaşımlarımıza bu bağlantılardan ulaşabilirsiniz:
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.birvaize.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.instagram.com/_birvaize/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.youtube.com/@birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://t.me/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://nsosyal.com/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-Görüş ve öneriler için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠fatmabayrampodcast@gmail.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠"
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-21 16:00,Halkın Gücü: Cumhuriyet'in bilinmeyen tarihi | Murat Metinsoy,full,39.6,none,,,,,high,rule,,,24217f4c-e4ee-11f1-8e6a-e3500cd05a58,"Cumhuriyet'i yalnızca Atatürk ve kurucu kadrolar mı şekillendirdi? Yoksa sıradan insanların gündelik mücadeleleri de modern Türkiye'nin oluşumunda belirleyici bir rol mü oynadı?
-Toplum ve Siyaset'in bu bölümünde Gülener Kırnalı, tarihçi ve siyaset bilimci Prof. Dr. Murat Metinsoy'la Cumhuriyet'in kuruluş yıllarına tabandan bakan ödüllü çalışması Halkın Gücü: Modern Türkiye'nin Oluşumunda Gündelik Direniş ve Muhalefet kitabını ele alıyor.
-İlk kez 2021'de Cambridge University Press tarafından yayımlanan, 2022'de Ottoman and Turkish Studies Association tarafından En İyi Kitap Ödülü'ne layık görülen eser, Metinsoy'un kendi çevirisiyle Koç Üniversitesi Yayınları'ndan Türkçe olarak çıktı.
-1923–1938 yıllarında köylüler, işçiler ve sıradan insanlar Cumhuriyet'in ekonomik politikalarına, vergilere, çalışma koşullarına ve modernleşme reformlarına nasıl karşılık verdi? Laiklik, dinî hayat ve kültürel dönüşüm gündelik yaşamda nasıl deneyimlendi? Örgütlü muhalefetin sınırlandırıldığı bir dönemde halk, devletin politikalarını nasıl etkileyebildi?
-Söyleşi, Cumhuriyet'in az bilinen toplumsal tarihinden hareketle bugünün Türkiye'sine de uzanıyor: Cumhuriyet'in 103. yılında halkın gücü ne durumda? Toplumun iktidara itiraz etme ve direnme kapasitesi zayıfladı mı, yoksa direnişin biçimleri mi değişti?
+2026-W48,2026-11,Vaiz Fatma Bayram ile Sohbetler,1492721847,35,False,Spotify for Creators,2026-11-29 08:28,Değerlerin Aktarımında Ailenin Rolü,full,78.7,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/fatma-bayram/episodes/Deerlerin-Aktarmnda-Ailenin-Rol-e3t6q8l,7be42f56-8336-4e1c-b561-bf30a6b165f1,"Fatma Bayram Hocamızın Kalyon Kültür Taş Konak ev sahipliğinde gerçekleştirdiği “Değerlerin Aktarımında Ailenin Rolü” başlıklı sohbetidir.Tüm içerik ve güncel paylaşımlarımıza bu bağlantılardan ulaşabilirsiniz:
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.birvaize.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.instagram.com/_birvaize/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.youtube.com/@birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://t.me/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://nsosyal.com/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Görüş ve öneriler için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠fatmabayrampodcast@gmail.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠"
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-28 17:00,Fon krizi AKP seçmeni için bir dönüm noktası mı? | Demirtaş’ın açıklaması,full,46.2,none,,,,,high,rule,,,d25b3dc4-ea65-11f1-8ceb-3f0ba244f7e5,"Fon krizi AKP seçmeni için bir dönüm noktası mı? YENİ Parti’nin İzleme Komisyonu’na katılmama kararı çözüm sürecini nasıl etkiler? Erdoğan yeniden cumhurbaşkanı adayı olacak mı? 
+Konuşmazsak Olmaz’da Ali Deniz Çakır’ın konuğu sosyal psikolog Prof. Dr. Sinan Alper, fon skandalının siyasi maliyetini, Fatma Betül Sayan Kaya’nın tahliyesini, Selahattin Demirtaş’ın açıklamalarını, toplumsal kutuplaşmayı ve muhalefetin seçim stratejisini değerlendirdi. 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-21 15:00,Otomobil Adamlar (21 Kasım 2026),,39.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/otomobil-adamlar-21-kas-m-2026,"tag:soundcloud,2010:tracks/2441674260",Otomobil Adamlar (21 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-21 14:44,"GSS’ye af teklifi, Anthropic’te düşüş | 21 Kasım 2026",full,7.0,sponsorship,Koç Holding,,,Bu bölüm Koç Holding hakkında reklam içermektedir,high,rule,disclosure,,ed18125a-e5a0-11f1-becf-4390cfb7b242,"Yaklaşık 2,2 milyon kişinin eski genel sağlık sigortası borçlarının silinmesini öngören teklif, TBMM’de komisyondan geçti. Anthropic hisseleri, rekor halka arzın ardından ikinci işlem gününde ilk günkü kazancının büyük bölümünü geri verdi. Bu bölüm Koç Holding hakkında reklam içermektedir. Koç Holding Yönetim Kurulu Başkan Vekili Ali Y. Koç, “Bloomberg Green at COP31” etkinliğinde temiz enerji dönüşümünün finansmanındaki dengesizliğe dikkat çekiyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-21 14:00,"Skolastisizmden devrime: Marksist perspektifte din, laiklik ve tarih tezleri | Dünya Alem",full,63.0,none,,,,,high,rule,,,4abc3f4e-e501-11f1-929e-a790d3cd1ee7,Learn more about your ad choices. Visit megaphone.fm/adchoices
-2026-W47,2026-11,Terapist Koltuğu,1688381218,17,False,Spotify for Creators,2026-11-21 13:30,Hayatını Değiştirmek İçin 15 Dakika Yeterli,full,15.6,self_promo,,,,,high,rule,,https://podcasters.spotify.com/pod/show/merve-baibyk1/episodes/Hayatn-Deitirmek-in-15-Dakika-Yeterli-e3sj2tl,809223eb-78c6-4e1c-b99e-c9a9a363d181,"İlk kitabım ""Hayatla Bir Anlaşma"" çevrimiçin ve fiziksel tüm kitapçılarda!
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-28 16:00,"Cumhuriyet’te iktidar, sadakat ve servet | Mehmet Mithat Bey’in Münasebetsiz Tarihi | Arda Ekşigil",full,44.2,none,,,,,high,rule,,,0bbe7e06-ea74-11f1-b1a4-c7f1ae84440d,"Toplum ve Siyaset’te Gülener Kırnalı’nın bu haftaki konuğu tarihçi, yönetmen ve senarist Arda Ekşigil. Ekşigil’in İletişim Yayınları’ndan çıkan Mehmet Mithat Bey’in Münasebetsiz Tarihi adlı kitabı, bir Osmanlı-Cumhuriyet bürokratının hayat hikâyesinden hareketle Türkiye’nin siyasi ve iktisadi tarihinin az konuşulan meselelerine ışık tutuyor.
+II. Abdülhamit döneminde devlet hizmetine giren, Birinci Dünya Savaşı yıllarında Kudüs mutasarrıflığı yapan, Millî Mücadele’ye katılan, Cumhuriyet’in ilk yıllarında Maraş milletvekili ve Atatürk’ün Çankaya’daki komşusu olan Mehmet Mithat Bey, aynı zamanda Arda Ekşigil’in büyük büyükdedesi.
+Bir aile hikâyesinden kapsamlı bir mikro tarih çalışmasına uzanan bu kitap vesilesiyle söyleşide Osmanlı’dan Cumhuriyet’e yönetici seçkinlerin devamlılığı, siyasi sadakat ile şahsi ikbal arasındaki ilişki, aferizm, millî burjuvazi yaratma politikaları, Cumhuriyet’in ilk yolsuzluk skandalları ve basın-iktidar ilişkileri ele alınıyor.
+Cumhuriyet kendi zenginlerini nasıl yarattı? Kurucu kadroların etrafında nasıl bir siyasi ve iktisadi ilişkiler ağı şekillendi? Atatürk’ün Mithat Bey’i evinde azarlamasının ardında nasıl bir hikâye vardı? Cumhuriyet’in kuruluşunun üzerinden bir asır geçmiş olmasına rağmen neden hâlâ bu döneme soğukkanlılıkla bakmakta zorlanıyoruz?
+📚 Arda Ekşigil, Mehmet Mithat Bey’in Münasebetsiz Tarihi, İletişim Yayınları, 2026.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-28 15:00,Otomobil Adamlar (28 Kasım 2026),,38.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/otomobil-adamlar-28-kas-m-2026,"tag:soundcloud,2010:tracks/2445800247",Otomobil Adamlar (28 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-28 14:00,Çözüm süreci neden tıkanıyor? Nasıl aşılabilir? | Reha Ruhavioğlu anlatıyor,full,36.3,none,,,,,high,rule,,,e553ea70-ea79-11f1-8fcb-134c7e33fe24,"Çözüm süreci neden yavaşladı? Milli Güvenlik Kurulu’dan (MGK) beklenen silahsızlanma kararı neden çıkmadı? Kürt Çalışmaları Merkezi Direktörü Reha Ruhavioğlu, Medyascope Yayın Yönetmeni Ruşen Çakır’a çözüm sürecindeki tıkanıklığı, Abdullah Öcalan’ın statüsünü, Selahattin Demirtaş’ın durumunu ve Kürt toplumunun beklentilerini anlattı. 
+Ruhavioğlu, YENİ Parti’nin İzleme Komisyonu’na üye vermeme kararının siyasi sonuçlarını, AKP Genel Başkanı ve Cumhurbaşkanı Recep Tayyip Erdoğan’ın süreçteki tutumunu ve seçimlere olası etkilerini değerlendirdi.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-28 13:00,Lale Devri’nin perde arkası: Osmanlı'nın sefahat dönemi miydi? | Eksik Olan,full,72.9,none,,,,,high,rule,,,5cb0cf1c-ea74-11f1-a9fa-9f0debf70863,"Eksik Olan programında Y. Alp Kozanoğlu’nun konuğu sanat tarihçisi ve akademisyen Dr. Ayşe Yetişkin Kubilay, Lale Devri’nin bilinmeyen yönlerini, Nevşehirli Damat İbrahim Paşa’nın reformlarını, Osmanlı’nın Batı ile ilişkilerini, kadınların kamusal alanda görünürlük kazanmasını, İstanbul’un mimari dönüşümünü ve gündelik yaşam kültürünü anlattı. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-28 12:05,Turizm Kafası (28 Kasım 2026),,38.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/turizm-kafas-28-kas-m-2026,"tag:soundcloud,2010:tracks/2446045548",Turizm Kafası (28 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-28 12:00,Fon vurgununu unutacak mıyız?,full,15.0,none,,,,,high,rule,,,9307c4a0-ea7c-11f1-adb9-a7c879245dee,"Fon vurgunu unutulacak mı? İktidarın fon krizine ilişkin açıklamaları ne anlama geliyor? Medyascope Yayın Yönetmeni Ruşen Çakır, fon mağdurlarının hak arayışını, soruşturmanın siyasi boyutunu, Fatma Betül Sayan Kaya’nın tahliyesini, açıklanmayan liste tartışmalarını ve muhalefetin tutumunu değerlendirdi.
+İktidarın fon krizinin üzerini kapatmak istediğini savunan Çakır, muhalefetin yeterince etkili bir mücadele yürütemediğini belirterek, “Bu gidişle gidişat oraya doğru gidiyor” dedi. İktidar içindeki güç mücadelelerinin yeni ifşaları beraberinde getirebileceğine dikkat çekti. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-28 12:00,Son İki Dakika,full,52.4,none,,,,,high,rule,,https://www.spreaker.com/episode/son-iki-dakika--69991847,https://api.spreaker.com/episode/69991847,"Son İki Dakika
+Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
+2026-W48,2026-11,Haftalık Gündem Değerlendirmesi,1189834789,70,False,,2026-11-28 09:01,Haftalık Gündem Değerlendirmesi #812,full,45.3,none,,,,,high,rule,,https://teknoseyir.com/haftalik-gundem-degerlendirmesi-812,https://teknoseyir.com/?p=1817755,"01:10 – NVIDIA’da başa dönüldü, başkan Huang tekrar görevde.
+05:09 – NVIDIA, oyunculara yönelik GPU’ların üretimini yine azaltıyor.
+05:59 – AMD’de 9070XT’nin pahalı modellerini üretmeyi bırakabilir.
+07:20 – Bellek fiyatlarına yönelik olumlu tahmin: 2027 ortasında fiyatlar düşebilir
+10:00 – Amerika’dan Huawei aleyhinde bir dizi mahkeme kararı.
+11:58 – Tarihi kesintiden sonra Microsoft, kırmızı alarm durumunda.
+13:03 – Windows cephesinde 32-bit uygulamaların geleceği karanlık.
+14:38 – Microsoft, Bluetooth üzerinden dosya aktarımını kaldırıyor.
+15:26 – Microsoft da RTX Spark’lı Mini PC çıkarıyor: Surface RTX Spark Dev Box
+16:32 – 1Password sistemlerine sızıldı, kullanıcı verileri güvende.
+17:49 – Hackerler, ABD ordusunun Cloud One sistemine sızdı.
+18:46 – “Hello Again TPM araştırması”, TPM güvenliğini sorguluyor.
+22:43 – SAP, en az 10000 kişiyi işten çıkartacak.
+23:35 – Devfest İstanbul 2026, 19 Aralık’ta gerçekleşecek.
+24:56 – YouTube, Akıllı TVler üzerinden gelen izlemeleri daha yüksek sayacak.
+27:34 – MSI, Claw’un başarılarını kutluyor.
+29:07 – TP-Link’ten video görüşme olanağı sunan güvenlik kamerası: Tapo C825
+30:03 – Yapay zeka, diskete sığdı.
+32:51 – TeknoSeyir Takipçilerinden: Ok Bulmaca Orbit
+33:49 – TeknoSeyir Takipçilerinden: Your Launcher
+Oyun Dünyasından
+35:52 – YZ üretimi oyunlar, Atari Homebrew Awards yarışmasını iptal ettirtti.
+38:49 – Atari efsanesi Howard Scott Warshaw: 1983 krizi tekrarlanacak
+41:27 – Legacy Games platformu kapanıyor.
+42:47 – FC27, ölmüş spikeri sesiyle yaşatacak."
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-28 06:30,"Trump’tan çağrı, Halk TV’de üçüncü dalga | 28 Kasım 2026",full,6.8,sponsorship,Pluxee,,,Bu bölüm Pluxee hakkında reklam içermektedir | bölüm Pluxee hakkında reklam içermektedir. Pluxee’nin Ipsos işbirliğiyle,high,rule,disclosure;sponsor_phrase,,522c1f18-eac1-11f1-a2a6-a3a06abd315a,"Trump, Vladimir Putin’den Avrupa’daki topraklara yönelik askerî saldırganlığını geri çekmesini istediğini açıkladı. Halk TV soruşturmasında aralarında Ece Üner ve Deniz Bayramoğlu’nun da bulunduğu 12 kişi hakkında gözaltı kararı verdi.
+Bu bölüm Pluxee hakkında reklam içermektedir. Pluxee’nin Ipsos işbirliğiyle hazırladığı “İş: Belirsiz Bir Dünyada Güvenli Liman” araştırmasına göre Türkiye, yüzde 72 ile 14 ülke arasında çalışanların yapay zekâyı her gün en çok kullandığı ülke. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-28 01:41,Matrax (27 Kasım 2026),,188.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-27-kas-m-2026,"tag:soundcloud,2010:tracks/2446120905",Matrax (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 23:10,Zekirdek (27 Kasım 2026),,76.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-27-kas-m-2026,"tag:soundcloud,2010:tracks/2446053834",Zekirdek (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 23:09,Kafa Sesi (27 Kasım 2026),,51.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/kafa-sesi-27-kas-m-2026,"tag:soundcloud,2010:tracks/2446054059",Kafa Sesi (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-27 20:44,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 27.11.2026,,81.1,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-824223403,"tag:soundcloud,2010:tracks/2445983124",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 27.11.2026
+2026-W48,2026-11,Yeni Haller,1499387598,63,False,Spreaker,2026-11-27 20:35,2027 Tahminleri 1: Yapay zeka balon çıkar mı?,full,25.9,self_promo,,,,,high,rule,,https://www.spreaker.com/episode/2027-tahminleri-1-yapay-zeka-balon-cikar-mi--76647759,https://api.spreaker.com/episode/76647759,"Selamlar.
+Geleneksel ""The Economist 2027'ye dair ne diyor"" bölümümüzü bu yıl biraz değiştirdim ve kendi yorumlarımı da ekledim.
+İlk bölüm ağırlıklı olarak yapay zeka konuşmuş oldum.
+Bunun yanında Avrupa'nın durumu, Rusya ve biraz da Çin'e dair tahminleri anlattım.
+İkinci bölümde daha popüler meselelere gireceğiz.
+Merak etmeyin, ikinci bölümü hızla yayınlayacağım. Aradaki eksiği de gidermiş oluruz böylece.
+:)
+Sevgiler,
+İyi dinlemeler.
+Yeni Haller'in artık bir substack hesabı var: yenihaller.substack.com adresinden ücretsiz abone olabilirsiniz. Hiçbir yerde olmayan yazıları, gelecekte buraya özel çekeceğim videoları ve podcast'leri kaçırmamak için abone olun derim.
+Bir de, biliyorsunuz Yeni Haller sizlerin desteğiyle yayın hayatına devam eden bir podcast kanalı.
+Beni aşağıdaki link'lerden destekleyebilirsiniz:
+www.patreon.com/yenihaller
+Yeni Haller'in bir de Buy Me A Coffee hesabı var artık. Buradan destek olmak çoook daha kolay. Patreon'da sorun yaşayanlar için açtım efendim. Buyurun:
+https://www.buymeacoffee.com/yenihaller
+Bana ulaşmak için:
+https://www.instagram.com/eray_ozer
+https://twitter.com/ErayOzer
+yenihallerpodcast@gmail.com"
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-27 20:00,Çözüm sürecinde MGK engeli mi? Kartal mitinginde hangi talepler öne çıkıyor?,full,68.3,none,,,,,high,rule,,,cff86686-ea6c-11f1-810d-0b84b06c0983,"Çözüm sürecinde yeni adımlar ne zaman atılacak? MGK’dan beklenen karar neden çıkmadı? YENİ Parti, İzleme Komisyonu kararını gözden geçirecek mi? Fon vurgunu soruşturması, Fatma Betül Sayan Kaya’nın tahliyesi, hasta mahpusların durumu ve Ekrem İmamoğlu hakkında verilen yargı kararları siyaseti nasıl etkiliyor?
+Gözde Şeker, Bir de Buradan Bak’ta DEM Parti Grup Başkanvekili Gülistan Kılıç Koçyiğit ile çözüm sürecini ve siyasi gündemi, Birleşik Metal-İş Genel Başkanı Özkan Atar ile 29 Kasım’da Kartal’da düzenlenecek Adalet, Emek ve Özgürlük Mitingi’ni, sendikal hakları ve ortak mücadele arayışını konuştu.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Bay J,1463296820,85,False,Podcastics,2026-11-27 20:00,Dufy`nin Sunduğu Bay J Show - 27 Kasım 2026,full,30.0,none,,,,,high,rule,,,441300,"Dufy`nin Sunduğu Bay J Show - 27 Kasım 2026
+This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
+2026-W48,2026-11,Psikiyatri ve Duvarın Ardı,1491607990,51,False,Spotify for Creators,2026-11-27 19:00,Bir Başkadır Analizi Analizi,full,22.6,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/cengizarca3/episodes/Bir-Bakadr-Analizi-Analizi-e3t3vl9,510cfd92-a3a2-440c-b2a0-40813e0ec437,"Bu bölümde Dr. İbrahim Aylak ile birlikte, ""Bir Başkadır"" dizisi üzerine yapılan psikiyatrik analizlere biraz da mizahi bir gözle bakıyoruz. Karakterlere yüklenen anlamları, fazlasıyla derinleşen yorumları ve yer yer dizinin kendisinin bile önüne geçen çıkarımları ele alıyoruz.Bölümü Spotify ve Apple Podcasts’te ""Psikiyatri ve Duvarın Ardı"" üzerinden de dinleyebilirsiniz."
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-27 18:47,Fon krizi sahiden çözüldü mü? | Çözüm süreci tartışmaları,full,36.9,none,,,,,high,rule,,,ce6442f6-ea79-11f1-b18e-b3eca77c5fcc,"Fon krizi gerçekten çözüldü mü? Soruşturmanın siyasi ve ekonomik boyutlarına ilişkin hangi sorular hâlâ yanıt bekliyor? Çözüm sürecinde İzleme Komisyonu tartışmaları, YENİ Parti’nin tutumu ve iktidarın yol haritası siyaseti nasıl şekillendiriyor?
+Medyascope Yayın Yönetmeni Ruşen Çakır ve gazeteci Kemal Can, Haftaya Bakış’ta fon krizindeki son gelişmeleri, çözüm sürecine ilişkin tartışmaları ve Türkiye siyasetinin haftalık gündemini değerlendiriyor. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-27 18:39,"İktidar fon krizinin bittiğini resmen ilan etti, bundan sonra ne olacak!",full,17.5,none,,,,,high,rule,,,aeb699d2-ea78-11f1-8620-6b187a35c831,"Fon krizinin sona erdiği mesajını veren iktidar, düzenlediği basın toplantısıyla soruşturmanın tamamlandığını, mağduriyetlerin büyük ölçüde giderildiğini ve bundan sonra benzer olayların yaşanmayacağını açıkladı. Peki, gerçekten her şey bitti mi?
+Ruşen Çakır, fon vurgunu soruşturmasına ilişkin iktidarın açıklamalarını, yanıtsız kalan soruları, soruşturmanın siyasi boyutunu ve krizin ekonomi üzerindeki etkilerini değerlendiriyor.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Sen o kız değil misin?,1540690454,91,False,Spotify for Creators,2026-11-27 18:00,"""too much"" olmak üzerine",full,37.6,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/simayyilmaz/episodes/too-much-olmak-zerine-e3t31uv,7495fecb-058f-4ac3-8890-61f94dd75dbe,"sen o kız değil misin ile 6 yıl. yetersizlik hissinden ""too much"" hissetmeye uzanan bu yolculukta benimle birlikte yürüdüğünüz için teşekkürler. her duyguyu en derin biz hissedeceğiz. nokta. bu arada evet ben daha iyisini yapana kadar, en iyi bölümüm bu."
+2026-W48,2026-11,Mesut Süre ile Rabarba,1215226167,3,True,Omny Studio,2026-11-27 18:00,Rabarba 1659: Barış Akyüz ve Anlatanadam,full,37.0,none,,,,,high,rule,,https://omny.fm/shows/mesut-sure-ile-rabarba/rabarba-1659-bar-aky-z-ve-anlatanadam,115bae81-49f0-49cd-b35d-b50f00e7a619,Yazılı olmayan kuralları konuşuyoruz. Mesut Süre ile Rabarba'nın bu akşamki konukları Barış Akyüz ile Anlatanadam
+2026-W48,2026-11,Bir Aile Meselesi,1704825148,15,False,RSS.com,2026-11-27 17:34,Bölüm 147 | Her Evin Kokusu Farklıdır,full,33.0,none,,,,,high,rule,,https://rss.com/podcasts/biailemeselesi/3361614,26bef6c0-8df2-4cda-bdef-306c40a46288,"Her evin bir kokusu vardır: pişen yemeğin, demlenen çayın kokusu ve o evde yaşanan duyguların kokusu. Çocuk, anne babasının yüzüne baktığında sükûnet görmek ister; huzur da bir evin en güzel kokusudur. 
+147. Bölümde büyüdüğümüz evin kokusunu, duygusal atmosferini ve bugün evimizin nasıl kokmasını istediğimizi konuştuk."
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-27 17:15,İngiltere'nin 10 yıl sonra geldiği yer: Brexit bir hata mıydı?,full,37.6,self_promo,,,,,high,rule,,,9cad17e2-e8df-11f1-93f2-0316a73ad3a1,"Brexit'in üzerinden on yıl geçti. İngiltere şimdi Avrupa Birliği'ne yeniden üyelik dahil bütün seçenekleri tartışıyor. Avrupa ise SAFE ve Made in Europe gibi yeni mekanizmalarla savunma ve sanayi politikalarını yeniden şekillendiriyor.
+İngiltere neden Brexit kararını gözden geçiriyor? Avrupa'nın yeni ekonomik ve güvenlik mimarisinde Türkiye neden dışarıda kalma riskiyle karşı karşıya? Londra'nın Brüksel'e yakınlaşması Ankara'nın stratejik hesaplarını nasıl etkiler? Avrupa'da aşırı sağın yükselişi İngiltere'nin AB'ye dönüşünün önünde bir engel oluşturabilir mi? 
+Senem Görür Yücel sordu, Londra'dan uluslararası ilişkiler uzmanı Dr. Selin Nasi anlattı. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-27 17:12,Fon bitti yapı paydos...mu? | Hayri Kozanoğlu anlatıyor | Rivayet Muhtelif,full,60.8,none,,,,,high,rule,,,9913ea3c-ea6c-11f1-8a04-0b9ec79078a6,"Fon krizi sona mı erdi? Yatırımcıların mağduriyeti giderildi mi? Fon soruşturmasında 45 milyar TL’yi aşan tahsilat yapılırken 638 şüpheliden 138’i tutuklandı. Cumhurbaşkanı Yardımcısı Cevdet Yılmaz, 122 fonda toplam 199,25 milyar TL ödeme yapılacağını açıkladı. Hazine ve Maliye Bakanı Mehmet Şimşek ise SPK Kanunu’nun değişeceğini ve piyasa denetimlerinin güçlendirileceğini duyurdu. 
+Peki yatırımcılara yapılan ödemeler krizin sona erdiği anlamına mı geliyor? Fon vurgununa zemin hazırlayan koşullar ortadan kalktı mı? Denetleyici kurumların sorumluluğu ne olacak? Fon krizinin Türkiye ekonomisine ve finans piyasalarına etkileri neler?
+İktisatçı Prof. Dr. Hayri Kozanoğlu, iktidarın fon krizine ilişkin açıklamalarını, tasfiye sürecini ve krizin ekonomik sonuçlarını gazeteci Hilmi Hacaloğlu’nun sunduğu Rivayet Muhtelif programında değerlendiriyor. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-27 16:09,Fon dosyası kapatılıyor mu? | İmamoğlu’nun diploması ve Halk TV operasyonu,full,30.0,none,,,,,high,rule,,,d9bd5432-ea63-11f1-a0fa-0f9a3dbafcb9,"Mütalaa’nın yeni bölümünde Furkan Karabay ve Fırat Fıstık, fon krizinden Ekrem İmamoğlu hakkında verilen yargı kararlarına, Halk TV’ye yönelik yeni operasyondan Sözcü TV’deki kayyım tartışmalarına kadar gündemin öne çıkan gelişmelerini değerlendirdi.
+Fon soruşturmasının siyasi ayağı neden aydınlatılmadı? Akın Gürlek ve Mehmet Şimşek’in açıklamaları ne anlama geliyor? Fatma Betül Sayan Kaya’nın tahliyesi ve Hayati Yazıcı’nın istifası soruşturmanın seyrini nasıl etkiledi? Karabay ve Fıstık, Ekrem İmamoğlu’nun diploma davasına ilişkin Danıştay kararını ve Anayasa Mahkemesi’nin tutukluluk itirazını reddetmesini değerlendirdi.
+Programda ayrıca Halk TV’ye yönelik üçüncü dalga operasyon, Sözcü TV’deki kayyım tartışmaları ve Türkiye’de basın özgürlüğünün geldiği nokta da tartışıldı.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 14:11,Gazoz Ağacı (27 Kasım 2026),,91.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-27-kas-m-2026,"tag:soundcloud,2010:tracks/2445804054",Gazoz Ağacı (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 12:41,Bedia İle Güzel Şeyler (27 Kasım 2026),,87.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-27-kas-1,"tag:soundcloud,2010:tracks/2445771540",Bedia İle Güzel Şeyler (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-27 12:00,Çıkrıkçılar Yokuşu - Macera Radyo Tiyatrosu,full,57.8,none,,,,,high,rule,,https://www.spreaker.com/episode/cikrikcilar-yokusu-macera-radyo-tiyatrosu--69991846,https://api.spreaker.com/episode/69991846,"Çıkrıkçılar Yokuşu - Macera Radyo Tiyatrosu
+Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
+2026-W48,2026-11,Evrim Kuran,1504650468,98,False,SoundCloud,2026-11-27 11:12,Evrim Kuran ile 3+3: Mehmet Auf,,54.8,none,,,,,high,rule,,https://soundcloud.com/evrim-kuran/evrim-kuran-ile-3-3-mehmet-auf,"tag:soundcloud,2010:tracks/2445745092","3+3'ün 236. bölümde konuğum motivasyonel konuşmacı, eğitimci, yazar, senarist ve oyuncu Mehmet Auf."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 09:25,Radyodaki Adam (27 Kasım 2026),,77.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/radyodaki-adam-27-kas-m-2026,"tag:soundcloud,2010:tracks/2445714483",Radyodaki Adam (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-27 09:04,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 27.11.2026,,80.8,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-3396652,"tag:soundcloud,2010:tracks/2445710523",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 27.11.2026
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 09:00,Günlük Update (27 Kasım 2026),,5.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-27-kas-m-2026,"tag:soundcloud,2010:tracks/2443823928",Günlük Update (27 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-27 06:30,"Süreçte yeni vurgu, AB’de anlaşmazlık | 27 Kasım 2026",full,6.1,sponsorship,Diageo,,,Bu bölüm Diageo Türkiye hakkında reklam içermektedir,high,rule,disclosure,,b39f7b46-e9e0-11f1-a417-2face208c8a7,"Yılın son Millî Güvenlik Kurulu toplantısının ardından dokuz maddelik bildiri yayımlandı. Avrupa Birliği üyesi 27 ülkenin liderleri Ukrayna’ya sağlanacak mali desteği görüşmek üzere Brüksel’de toplandı.
+Bu bölüm Diageo Türkiye hakkında reklam içermektedir. “Tohumdan kadehe” yaklaşımıyla sürdürülebilirlik çalışmalarının merkezine suyu koyan Diageo Türkiye, 2022-2026 yılları arasında yürüttüğü projelerle yaklaşık 500 bin metreküp suyu geri kazandırıyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,İnancın Yolculuğu,6800331124,29,False,Megaphone,2026-11-27 06:00,Simülasyon Teorisi: Yaşadığımız Dünya Gerçek mi?,full,29.4,none,,,,,high,rule,,,64472cc2-e9b0-11f1-bc96-0bf293670fc1,"Gördüğümüz, dokunduğumuz ve gerçek sandığımız bu evren aslında yapay bir yaratım mı? Atom altı parçacıkların matematiksel şifrelerinden dinlerdeki yaratılış kademelerine kadar simülasyon teorisinin en çarpıcı kanıtlarını masaya yatırıyor, gerçeklik algımızı baştan aşağı sorguluyoruz.
+Bu bölümde:
+ (00:00) Gerçeklik Nedir?
+ (00:56) Nick Bostrom’un Simülasyon Üçlemesi ve Matruşka Evrenler 
+ (03:25) Dinlerdeki Yaratılış Kademeleri
+ (05:11) Büyük Patlama ve Evrenin İşletim Sistemini Başlatan Güç 
+ (07:12) Simülasyondaki Hatalar: Mandela Etkisi, Dejavu ve 100 Maymun 
+ (10:44) Fermi Paradoksu ve Işık Hızı Limiti
+ (13:00) Atom Altı Bilgisayar Kodları, DNA ve Altın Oran 
+ (16:40) Kuantum İşlemciler ve Evreni Simüle Etme Gücü 
+ (19:38) Çift Yarık Deneyi
+ (25:42) Kuantum Dolanıklık ve Sistemin Arka Plan Hızı 
+ (26:31) Simülasyonu Kim Yazdı?
+Yaratıcı: Gerçeği Bul
+Yapımcı: Podbee Media
+Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
+2026-W48,2026-11,Demode Podcast,1682364567,86,False,Spotify for Creators,2026-11-27 04:17,Dörtlü Masa #178 | Demode,full,72.1,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/demode-podcast/episodes/Drtl-Masa-178--Demode-e3t3gn8,16c2fa6b-fb02-4b77-bf8d-2c76749c0163,"Dörtlü Masa'nın 178. bölümünün girişinde GTA VI'ya ve Yalçın'ın İstanbul gezi planına değinerek başlangıç yapılıyor. Bölüme gelen sorularla birlikte risk almak, salak hissettiren şeyler, geç kalmak, gelir/yoruculuk açısından en iyi işler, kurgu olmayan reality showlar, profesyonel sporculuk, James Bond adayı kızlar ve daha birçok farklı konuya değiniliyor."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-27 01:51,Matrax (26 Kasım 2026),,177.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-26-kas-m-2026,"tag:soundcloud,2010:tracks/2445579903",Matrax (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-26 22:00,"Burak Bilgehan Özpek, YENİ Parti'nin süreç kararını niçin doğru bulduğunu anlatıyor",full,32.0,none,,,,,high,rule,,,ee05200a-e9aa-11f1-b596-cf4455c8be0d,"Medyascope Yayın Yönetmeni Ruşen Çakır, siyaset bilimci Prof. Dr. Burak Bilgehan Özpek ile YENİ Parti’nin kararını, iktidar-muhalefet ilişkilerini ve çözüm sürecinin geleceğini konuştu.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 21:03,Zekirdek (26 Kasım 2026),,77.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-26-kas-m-2026,"tag:soundcloud,2010:tracks/2445362070",Zekirdek (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-26 21:00,Kürt sorunu ve çözüm süreci: Silahsızlanma yeterli mi? | Dünya Alem,full,40.4,none,,,,,high,rule,,,3dfd92c8-e9aa-11f1-85a2-ab7e3f43c68f,"Siyaset bilimci Prof. Dr. Murat Somer, Medyascope’ta İslam Özkan’ın sunduğu Dünya Alem programında Türkiye’de çözüm süreci, Kürt sorunu, silahsızlanma ve demokratikleşme tartışmalarını değerlendirdi. YENİ Parti’nin TBMM Süreç İzleme Komisyonu’na üye vermeme kararını, muhalefetin siyasi stratejisini ve Erdoğan sonrası Türkiye’nin olası güç dengelerini ele aldı.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 21:00,Pınarating (26 Kasım 2026),,85.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-26-kas-m-2026,"tag:soundcloud,2010:tracks/2445355161",Pınarating (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-26 20:56,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 26.11.2026,,86.4,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-772217120,"tag:soundcloud,2010:tracks/2445353850",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 26.11.2026
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-26 20:00,Fon vurgununda Şahap Kavcıoğlu faktörü: Siyasi ayak unutturulacak mı? | Açık Oturum,full,41.5,none,,,,,high,rule,,,d11577e8-e99f-11f1-bac4-f79bf474e9f8,"Açık Oturum’da Göksel Göksu’nun konukları Eski MASAK Başkan Yardımcısı Ramazan Başak ve gazeteci Bülent Mumay, Türkiye gündeminin ilk sıralarında yer alan fon vurgununa ilişkin soruşturmadaki son gelişmeleri, siyasi ve bürokratik bağlantıları ve yanıt bekleyen soruları değerlendirdi.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Bay J,1463296820,85,False,Podcastics,2026-11-26 20:00,Dufy`nin Sunduğu Bay J Show - 26 Kasım 2026,full,29.7,none,,,,,high,rule,,,441148,"Dufy`nin Sunduğu Bay J Show - 26 Kasım 2026
+This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
+2026-W48,2026-11,Dr. Gulec Radio,1758149415,41,False,Podbean,2026-11-26 18:19,şiddetin görünmeyen yüzü,full,15.1,sponsorship,Vodafone,,,Vodafone Kırmızı Işık app promoted in show notes with call to download (25 Kasım campaign) | ,reviewed,review,brand_mention,https://drgulec.podbean.com/e/siddetin-gorunmeyen-yuzu/,drgulec.podbean.com/e64fb593-26af-3c17-8408-d29e4fe19175,"Gece eve dönerken telefonda konuşuyormuş gibi yapmak, taksinin plakasını arkadaşına göndermek ya da “eve varınca yaz” demek size de tanıdık geliyor mu? Kadınlar olarak her gün, yaşamak için yaşamaktan fazlasını yapıyoruz ve bu aslında şiddetin görünmeyen yüzü.
+25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü’ne özel bu hafta; psikolojik şiddetin gündelik hayatımızı nasıl şekilendirdiğini, nasıl fiziksel şiddete dönüştüğünü ve erkek şiddeti yüzünden kadınların yaşamak için nelerden vazgeçmek zorunda kaldığını konuşmak istedim.
+Kadınlar hayatın her alanında şiddetin farklı bir türüyle mücadele etmek zorunda kalıyor. Hiçbir kadın bu mücadelede yalnız kalmasın diye Vodafone, Kırmızı Işık uygulamasıyla tam 12 yıldır şiddetin karşısında, kadınların yanında.
+Siz de ⁠buradan⁠ Vodafone Kırmızı Işık uygulamasını indirebilir ve acil durumlarda kolluk kuvvetlerine çağrı göndererek şiddete dur diyebilirsiniz."
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-26 18:02,"Kuralsız bir dünya: Yalta benzetmesi gerçek mi? Trump, Putin ve Şi'nin dünya planı | Siyasetname",full,66.6,none,,,,,high,rule,,,77dc9b7e-e9aa-11f1-95fc-2fd53fe87bb2,"Siyaset bilimci Prof. Dr. Ersin Kalaycıoğlu, Medyascope Dış Haberler Editörü Senem Görür Yücel'in sunduğu Siyasetname'de yeni dünya düzenini, ABD-Çin-Rusya arasındaki güç mücadelesini, yükselen otoriter ittifakı, NATO'nun geleceğini ve uluslararası sistemde derinleşen krizi değerlendirdi.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Hiçbir Şey Tesadüf Değil,1706127479,8,False,Podbean,2026-11-26 17:44,Gelecekten Gelen Adam: John Von Neumann,full,21.4,none,,,,,high,rule,,https://hicbirseytesadufdegil.podbean.com/e/gelecekten-gelen-adam-john-von-neumann/,hicbirseytesadufdegil.podbean.com/296b76cc-a874-3ce3-9cd8-e12c0ad2c714,"Cebinizdeki telefonun mimarisiyle Nagasaki'ye atılan bombanın ortak noktası ne olabilir? Bu bölümde arkadaşlarının ""Marslı"" diye andığı John von Neumann'ın Budapeşte'deki çocukluğundan bilgisayar çağının temellerini attığı yıllara uzanan hikayesini konuşuyoruz.
+Bu bölümde:
+(00:00) Marslı
+(01:48) Budapeşte'nin Harika Çocuğu
+(04:12) Kuantumun Matematiği
+(05:47) Berlin'den Princeton'a
+(11:17) Manhattan Projesi'nde
+(13:56) Bilgisayarın Mimarı
+(17:17) Bombayı Sevmeyi Öğrenen Adam
+Yaratıcı: Bebar Bilim | Cengiz Çalışkan
+Yapımcı: Podbee Media
+Bu bölüm reklam ve sponsorluk içerebilir.
+Tüm bölümler, videolar ve daha fazlasına ⁠⁠Podbee App⁠⁠ ve ⁠⁠podbee.com⁠⁠'dan ücretsiz olarak ulaşabilirsiniz."
+2026-W48,2026-11,Yardım ve Yataklık,1877888665,26,False,Spotify for Creators,2026-11-26 17:10,29 - Yalan Yuva Yapmış: Paolo Macchiarini (Part 2),full,69.8,self_promo,,,,,high,rule,,https://podcasters.spotify.com/pod/show/nil-alkazar/episodes/29---Yalan-Yuva-Yapm-Paolo-Macchiarini-Part-2-e3t2l6s,21ee6d51-2fee-4ca6-a818-c02bff068dc0,"İlk bölümde Paolo Macchiarini’nin nasıl “süper cerrah”a dönüştüğünü, hastalarına plastik soluk boruları yerleştirdiğini ve hem tıp dünyasını hem de Benita Alexander’ı kendine nasıl inandırdığını anlatmıştık.
+İkinci bölümde, hikaye çözülmeye başlıyor.
+Ham kamera görüntüleri, Paolo’nun, ameliyatlarının başarısız olduğunu bildiğini gösteriyor. Karolinska’daki üç doktor, bilimsel verilerin çarpıtıldığını ve hastaların ciddi biçimde zarar gördüğünü ortaya çıkarıyor. Ama dünyanın en saygın tıp kurumlarından biri, Paolo’yu durdurmak yerine onu ihbar eden doktorlara savaş açıyor.
+Aynı sırada Benita Alexander, Papa’nın kıyacağına inandığı nikahın aslında hiç var olmadığını öğreniyor. Ardından başka kadınlar, başka aileler ve başka yalanlar ortaya çıkıyor.
+Ve Paolo Macchiarini’nin özel hayatındaki düzenle, tıp dünyasında kurduğu düzenin aslında birbirinden hiç farklı olmadığı anlaşılıyor:
+Aynı otorite. Aynı gösteri. Aynı büyük vaatler. Aynı yalanlar.
+İki bölümlük Paolo Macchiarini dosyasının finalinde, Karolinska skandalını, ihbarcı doktorların başına gelenleri, Benita’nın gerçeği ortaya çıkarışını, Yeşim Çetir’in hikayesini, Macchiarini’nin yargılanmasını ve bugün geldiğimiz noktayı anlatıyoruz.
+Çünkü bu hikayede korkutucu olan yalnızca Paolo Macchiarini değil.
+Bir kurumun, kendi itibarını korumak uğruna gerçeği söyleyen insanları susturabilmesi.
+Bazen bir felaketi mümkün kılan şey, tek bir kötü insan değil, onu durdurması gereken herkesin başka tarafa bakması.
+Yardım ve Yataklık, tarihe damga vurmuş gerçek suç hikayelerine, multidisipliner bir bakış açısıyla bakıyor. Dosyaları kusursuz bir kronolojide anlatmanın yanında, dinleyici deneyiminin en üst seviyede olacağı şekilde düzenliyor. Hikayelerin sosyolojik, psikolojik, felsefi yansımalarını gerçek dünyada uygulanabilecek pratiklikte ele alıyor. Derin araştırmayla dinleyicinin her dosya ile ilgili eksiksiz bilgi sahibi olmasına özen gösteriyor. 
+★ Bu podcast’i Patreon üzerinden destekleyebilirsiniz ★
+📌Yardım ve Yataklık’ı en sevdiğiniz podcast platformlarında takip edin: Yeni bölümlerden hemen haberdar olun.
+Instagram instagram.com/yardimveyataklik
+İletişim: yardimveyataklik@gmail.com 
+Bizi Apple Podcasts’te değerlendirirseniz çok mutlu oluruz.
+Sound production by: Alper Ka."
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-26 17:00,Fatma Betül Sayan Kaya neden tahliye edildi | Makul muhalif medya | Sorel Dağıstanlı,full,37.8,none,,,,,high,rule,,,951459f2-e9a0-11f1-a120-6f70282b3bd8,"Gazeteci Sorel Dağıstanlı, Ali Deniz Çakır'ın sunduğu Konuşmazsak Olmaz'da Türkiye'de basın özgürlüğünün geldiği noktayı, TELE1, Halk TV ve Sözcü TV'ye kayyum atanmasının medya üzerindeki etkilerini ve iktidarın yeni medya düzenini değerlendirdi.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 14:24,Gazoz Ağacı (26 Kasım 2026),,93.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-26-kas-m-2026,"tag:soundcloud,2010:tracks/2445066339",Gazoz Ağacı (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 12:48,Bedia İle Güzel Şeyler (26 Kasım 2026),,90.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-26-kas-m,"tag:soundcloud,2010:tracks/2445035007",Bedia İle Güzel Şeyler (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-26 12:00,Fırtına Gecesi - Polisiye Radyo Tiyatrosu,full,46.5,none,,,,,high,rule,,https://www.spreaker.com/episode/firtina-gecesi-polisiye-radyo-tiyatrosu--69991845,https://api.spreaker.com/episode/69991845,"Fırtına Gecesi - Polisiye Radyo Tiyatrosu
+Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
+2026-W48,2026-11,Bildiğin Kadarıyla,1730014688,48,True,Omny Studio,2026-11-26 10:28,Aslanlar ve Kediler,full,27.2,none,,,,,high,rule,,https://omny.fm/shows/bildigin-kadariyla/aslanlar-ve-kediler,8a3b967c-773e-4a9c-9683-b50e007a60eb,"Çocukken hayvanat bahçesinden kaçarsa seni tanımasın diye aslanın gözünün içine bakmamak
+ 2 parmağı olmayan timsah bakıcısının timsah için bir şey yapmaz demesi"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 10:13,Güçlü Bakış (26 Kasım 2026),,42.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-26-kas-m-2026,"tag:soundcloud,2010:tracks/2444991522",Güçlü Bakış (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 09:41,Nihat'la Muhabbet (26 Kasım 2026),,75.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-26-kas-m-2026,"tag:soundcloud,2010:tracks/2444984190",Nihat'la Muhabbet (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-26 09:04,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 26.11.2026,,87.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-962009220,"tag:soundcloud,2010:tracks/2444974413",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 26.11.2026
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 09:00,Günlük Update (26 Kasım 2026),,4.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-26-kas-m-2026,"tag:soundcloud,2010:tracks/2443823820",Günlük Update (26 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-26 07:30,"Fon vurgunu yeni bir ""paralel devlet yapılanması"" işi mi?",full,16.7,none,,,,,high,rule,,,1be98d98-e8f8-11f1-8bac-4be5ba9a59fb,"Fon vurgununun siyasi ayağı neden aydınlatılamıyor? Finans bürokrasisindeki paralel yapılanma iddiaları ne kadar inandırıcı?
+Medyascope Yayın Yönetmeni Ruşen Çakır, fon vurgunu soruşturmasında gelinen son noktayı, Fatma Betül Sayan Kaya’nın tahliyesini ve AKP’nin siyasi sorumluluğunu değerlendirdi. Tera ve Pusula üzerinden finans bürokrasisinin rolünü irdeleyen Çakır, geçmişte yapılan uyarılara rağmen vurgunun nasıl önlenemediğini ve soruşturmanın neden iş insanları ile bürokratlarla sınırlı kaldığını sorguladı. Çakır, siyasi bağlantıların açığa çıkarılmasında muhalefete ve sivil topluma düşen sorumluluğa da dikkat çekti. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,True Crime: Meçhule Giden Gemi,1557323525,53,True,Omny Studio,2026-11-26 07:00,Dokuz Gün Süren Bir Yalan: Susan Smith Vakası,full,34.3,none,,,,,high,rule,,https://omny.fm/shows/true-crime-me-hule-giden-gemi/dokuz-g-n-s-ren-bir-yalan-susan-smith-vakas,19ad0c68-949c-4155-9d48-b50d0083c75b,"1994 yılının ekim ayında Güney Carolina'da iki küçük çocuk ortadan kayboldu. Anneleri, silahlı bir adamın arabasını ve çocuklarını kaçırdığını söylüyordu. Ülke çapında büyük bir arama başlatıldı; anne televizyon kanallarına çıkarak gözyaşları içinde yardım istedi. Ancak soruşturmayı yürüten polislerin dikkatini çeken bazı tutarsızlıklar vardı. Günler geçtikçe şüpheler arttı ve dokuzuncu gün, herkesin inandığı hikâyenin ardındaki korkunç gerçek ortaya çıktı."
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-26 06:30,"Kadınların sesi, Hafter'in ziyareti | 26 Kasım 2026",full,7.0,sponsorship,Supradyn,,,Bu bölüm Supradyn hakkında reklam içermektedir,high,rule,disclosure,,c30e333e-e926-11f1-a405-2f11242859dd,"25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü kapsamında Türkiye’nin dört bir yanında eylemler düzenlendi. Libya’da Bingazi yönetiminin lideri Halife Hafter, Ankara’da Cumhurbaşkanı Erdoğan’la görüştü.
+Bu bölüm Supradyn hakkında reklam içermektedir. Supradyn, gıda takviyesi kullanımının hızla arttığı bir dönemde tüketicilerin farklı beklentilerinden yola çıkan yeni Expert serisini tanıtıyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Meksika Açmazı,1585156719,1,True,Omny Studio,2026-11-26 06:00,Meksika Açmazı 6. Sezon 6. Bölüm,full,38.5,none,,,,,high,rule,,https://omny.fm/shows/meksika-acmazi/meksika-a-maz-6-sezon-6-b-l-m-1,c8dcb23b-bd1d-4e05-bd76-b50d00866ad3,Birbirinden farklı yapay zekalarımızı denedik. Ne kadar yalancısınız? Hayali sevgiliden ayrılınca yaşanan ayrılık acısı. İki sevgili çift ve bir yakın erkek arkadaş plajda romantik bir gece geçirirse? Prestij ve Pazartesi’ye Ne Oldu filmlerindeki kardeşler olsak nasıl bir hayatımız olurdu?
+2026-W48,2026-11,Bilinç Akışı Podcast,1756482382,61,False,Spotify for Creators,2026-11-26 05:00,esnemezsek kırılıyoruz,full,21.7,sponsorship,Terappin,ESNEK20,terappin.com,"Bu bölüm ""Terappin""hakkında reklam içerir | code ESNEK20",high,rule,disclosure;discount_code;discount;brand_link,https://podcasters.spotify.com/pod/show/bilincakisipodcast/episodes/esnemezsek-krlyoruz-e3t1fb4,e97730ba-4318-4b88-ac28-3bb7c2cc5030,"Hayat her zaman planladığımız gibi gitmiyor ama ona uyum sağlamak senin elinde. Zihinsel esnekliğini güçlendirmek için ESNEK20 koduyla ilk seansın %20 indirimli! 💜
+İncelemek için tıklayınız.
+@terappin.online 
+#AnlaşılmakİyiGelecek
+*
+⁠⁠instagram⁠⁠⁠
+⁠⁠⁠substack⁠⁠⁠
+⁠⁠⁠twitter⁠⁠⁠
+⁠⁠⁠youtube⁠
+*
+Bu bölüm ""Terappin""hakkında reklam içerir."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-26 02:00,Matrax (25 Kasım 2026),,195.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-25-kas-m-2026,"tag:soundcloud,2010:tracks/2444823480",Matrax (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 22:49,Pınarating (25 Kasım 2026),,81.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-25-kas-m-2026-1,"tag:soundcloud,2010:tracks/2444728704",Pınarating (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-25 22:00,“İktidarı zor durumda bırakacak isimler özenle gizleniyor” | Ahmet Şık anlatıyor,full,52.6,none,,,,,high,rule,,,62353b1a-e8dc-11f1-820d-f78174d51c99,"Türkiye İşçi Partisi (TİP) İstanbul Milletvekili Ahmet Şık, fon vurgunu soruşturmasındaki son gelişmeleri Medyascope özel yayınında Gözde Şeker’e değerlendirdi. Fatma Betül Sayan Kaya’nın 19 günlük tutukluluğun ardından ev hapsiyle tahliye edilmesi, Hayati Yazıcı’nın istifası ve AKP içindeki güç mücadelesine ilişkin dikkat çeken açıklamalarda bulundu.
+Fon yatırımcılarının listesi ile hisse senedi manipülasyonundan kazanç sağlayanların listesi arasındaki farkı anlatan Şık, fon vurgununun siyasi ayağına ve soruşturmada bazı isimlerin gizlendiğine ilişkin iddialarını paylaştı.
+Fon skandalında hangi listeler açıklanmalı? Soruşturmanın siyasi ayağında kimler var? Ahmet Şık, Mehmet Şimşek’in tutumunu, SPK ve MASAK’ın sorumluluğunu, Erdoğan ailesine ilişkin liste tartışmalarını ve iktidar içindeki güç mücadelesini değerlendirirken fon krizinin siyasi, ekonomik ve toplumsal sonuçlarına dikkat çekti. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 21:56,Nihat'la Sivrisinek (25 Kasım 2026),,68.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-25-kas-m-1,"tag:soundcloud,2010:tracks/2444704239",Nihat'la Sivrisinek (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 21:55,Zekirdek (25 Kasım 2026),,76.5,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-25-kas-m-2026,"tag:soundcloud,2010:tracks/2444703963",Zekirdek (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 21:55,Gazoz Ağacı (25 Kasım 2026),,91.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-25-kas-m-2026,"tag:soundcloud,2010:tracks/2444703513",Gazoz Ağacı (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-25 21:00,"Yapay zekâyı kim kontrol ediyor? Trump, Nvidia ve küresel teknoloji yarışı",full,44.3,none,,,,,high,rule,,,6c17f648-e802-11f1-8075-7b9f2951f827,"Yapay zekâ yarışı neden durdurulamıyor? Donald Trump'ın Nvidia hamlesi, teknoloji devleri arasındaki rekabet ve yapay zekânın gelişimi dünyayı nasıl şekillendiriyor?
+Gazeteci Murat Aksoy, Yeni Arayış programında İTÜ Öğretim Üyesi Prof. Dr. Mustafa Ergen ile yapay zekânın geleceğini, ekonomik ve toplumsal etkilerini konuştu.
+Ergen, Nvidia CEO'su Jensen Huang'ın göreve dönüşünü, Trump'ın yapay zekâ yarışındaki rolünü, ABD-Çin arasındaki teknoloji rekabetini ve OpenAI, Google ile Anthropic arasındaki güç mücadelesini değerlendirdi.
+Çip sektöründeki tekelleşme, yapay zekânın denetimi, artan enerji tüketimi, siber güvenlik tehditleri, işsizlik riski ve geleceğin meslekleri de programda ele alındı.
+Yapay zekâ insanın yerini alacak mı? Hangi meslekler risk altında? Teknoloji devlerini kim denetleyecek?
+Murat Aksoy sordu, Prof. Dr. Mustafa Ergen yanıtladı. Murat Aksoy sordu, Mustafa Ergen yanıtladı. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-25 20:57,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 25.11.2026,,80.4,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-485383209,"tag:soundcloud,2010:tracks/2444678442",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 25.11.2026
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-25 20:35,Trump'ın Asya ziyareti | İsrail'de neler oluyor? Rusya-Ukrayna savaşında son durum,full,29.4,none,,,,,high,rule,,,8e71c986-e8f6-11f1-b90d-c7c4cf43dffd,"ABD Başkanı Donald Trump'ın Asya ziyareti, İsrail'deki son gelişmeler ve Rusya-Ukrayna savaşında son durum… Trump'ın dış politikası küresel dengeleri nasıl etkiliyor? Ortadoğu'da ve Ukrayna'da neler oluyor?
+Transatlantik'te Medyascope Yayın Yönetmeni Ruşen Çakır, Ömer Taşpınar ve Gönül Tol, uluslararası siyasetin öne çıkan gelişmelerini, ABD'nin dış politikasını ve küresel güç dengelerini değerlendiriyor. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Bay J,1463296820,85,False,Podcastics,2026-11-25 20:00,Dufy`nin Sunduğu Bay J Show - 25 Kasım 2026,full,27.3,none,,,,,high,rule,,,441010,"Dufy`nin Sunduğu Bay J Show - 25 Kasım 2026
+This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-25 19:00,YENİ Parti İzleme Komisyonu’na neden katılmadı? Sürece kim mecbur?,full,45.7,none,,,,,high,rule,,,3722ce38-e8cd-11f1-b05d-33b98218335b,"Gazeteci Kemal Can, 5 Soru 10 Cevap’ta YENİ Parti’nin İzleme Komisyonu’na katılmama kararını, DEM Parti’nin eleştirilerini ve çözüm sürecinin geldiği noktayı değerlendirdi.
+YENİ Parti Genel Başkanı Özgür Özel ve tutuklu İBB Başkanı Ekrem İmamoğlu’nun süreçteki tutumunu ele alan Kemal Can, barış ve demokrasi tartışmalarını, siyasi baskıları, oy kaybı üzerinden yürütülen polemikleri ve AKP Genel Başkanı ve Cumhurbaşkanı Recep Tayyip Erdoğan’ın siyasi ajandasını yorumladı. İzleme Komisyonu’nun işlevini sorgulayan Can, sürecin neden gerçek bir müzakere zeminine dönüşemediğini anlattı. 
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-25 17:58,Aposto Kiosk | COP31 - Tolga Güneri,full,20.1,none,,,,,high,rule,,,c3cd030e-e8e0-11f1-b50d-8fe2a88f4371,"COP31 kapsamında Aposto Kiosk’ta iklim krizine farklı açılardan bakan isimleri ağırladık. Yöneticiler, sözcüler, bilim insanları ve iklim alanında çalışan uzmanlarla denizlerimizin geleceğini, plastik atıkla mücadeleyi, sürdürülebilir üretimi, iklim politikalarını konuştuk. Bu bölümde konuğumuz Enerji ve Sürdürülebilirlik Genel Müdürü Tolga Güneri."
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-25 16:46,Süreç ve İmralı hakkında doğrular ve yanlışlar | Ayşegül Doğan ilk kez anlatıyor,full,30.6,none,,,,,high,rule,,,90839698-e8d6-11f1-bcd2-d7fff74f7290,"Çözüm sürecinde hangi aşamaya gelindi? MGK toplantısından silahsızlanmaya ilişkin karar çıkacak mı? Çerçeve yasa ne zaman yürürlüğe girecek? Abdullah Öcalan basına konuşacak mı? Gazeteciler İmralı’ya ne zaman gidecek? İmralı’daki koşullara ilişkin iddiaların hangileri doğru, hangileri yanlış? YENİ Parti’nin İzleme Komisyonu’na katılmama kararı süreci nasıl etkileyecek?
+DEM Parti Sözcüsü Ayşegül Doğan, Medyascope Yayın Yönetmeni Ruşen Çakır’ın sorularını yanıtladı.
+MGK toplantısı, silahsızlanma, çerçeve yasa ve geri dönüş hazırlıklarına ilişkin açıklamalarda bulunan Doğan, sürece ilişkin kararların 2027’ye ertelenmemesi gerektiğini söyledi.
+Öcalan’ın basına konuşma talebini, İmralı’daki villa iddiasını, çalışma koşullarını ve Barış ve Siyasallaşma Kurulu’nun hazırlıklarını değerlendiren Doğan, YENİ Parti’ye İzleme Komisyonu kararını gözden geçirme çağrısında bulundu.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Terapist Koltuğu,1688381218,17,False,Spotify for Creators,2026-11-25 14:00,Olmuyor Çünkü Çok Çabalıyorsun,full,21.4,self_promo,,,,"#reklam tag on host's own academy/challenge and courses, not a third-party brand | #reklam",reviewed,review,disclosure_loose,https://podcasters.spotify.com/pod/show/merve-baibyk1/episodes/Olmuyor-nk-ok-abalyorsun-e3sv33v,0683f433-45d1-4966-8595-833922eb1b31,"#reklam Aralık ayında yeni bir grupla başlayacak olan Yapıver Challenge hakkında bilgi almak için aşağıdaki linke email adresinizi yazabilirsiniz: https://merve-basibuyuk-akademi.kit.com/ae1d00946c
+İlk kitabım ""Hayatla Bir Anlaşma"" çevrimiçin ve fiziksel tüm kitapçılarda!
 İlişkilerde Kaygıyla Başa Çıkmak için:https://bit.ly/4pc3oXG
 Sağlıklı Sınırlar Eğitimi için:https://bit.ly/43jRqBX
 Manipülasyon ve Eleştiriyle Başa Çıkmak Eğitimi için:https://bit.ly/3YObMBZ
@@ -81,333 +291,260 @@ Diğer tüm kayıtlı kurslar ve dahası için:https://bit.ly/3XdOowB
 Takip etmeyi, beğenmeyi ve sevdiklerinizle paylaşmayı unutmayın!
 Önemli: Bu video bilgilendirme ve farkındalık amaçlıdır, hiçbir şekilde tanı ve tedavi amaçlı kullanılamaz. Bahsettiklerim kimilerinin tecrübe ve yaşantılarına uyacağı gibi, kimilerininkine uymayabilir. Lütfen bu video üzerinden kendinize teşhis koymayın ve ihtiyaç duyuyorsanız bir profesyonelden destek almayı ihmal etmeyin🌱
 Sosyal Medya Hesaplarım⬇
-Instagram https://www.instagram.com/psk.mervebasibuyukTikTok - https://www.tiktok.com/@pskmervebasibuyukPodcast - Terapist Koltuğu#mervebaşıbüyük #kendinolmak"
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-21 13:00,İnsanları kalıplara sokan sistem: Todd Rose'un Ortalamanın Sonu kitabı üzerine | Eksik Olan,full,61.0,none,,,,,high,rule,,,2b21ca7c-e502-11f1-95e4-07d57677500d,"Eksik Olan'da bu hafta Todd Rose'un Ortalamanın Sonu: Aynı Olmaya Değer Veren Bir Dünyada Başarılı Olmanın Yolu adlı kitabını konuşuyoruz.
-Ortalama kavramı nasıl ortaya çıktı? İnsanları, yetenekleri ve başarıyı ortalamalara göre değerlendirmek bizi nasıl etkiliyor? Eğitimden bilime, psikolojiden sanayi üretimine kadar hayatımızın pek çok alanına yerleşen ortalamacı düşünceyi sorguluyoruz.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Fazla Merak,1677811282,65,False,Spotify for Creators,2026-11-21 13:00,Fazla Merak 82. Bölüm | Çağla Alkan ve Caner Dağlı | Konuk: Uğur Ölmez ve İlkan Dalkuç | Tuzbiber FM,full,43.4,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/akn-aslan/episodes/Fazla-Merak-82--Blm--ala-Alkan-ve-Caner-Dal--Konuk-Uur-lmez-ve-lkan-Dalku--Tuzbiber-FM-e3sp784,e4128126-1fab-49b4-8d52-ff04e7b3211f,"Ekonomiyi konuştuğumuz bu bölümün konuğu, Instagram’da Maliye Bakanlığını sürdüren Uğur Ölmez ve yorumcu İlkan Dalkuç."
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-21 12:00,"YENİ Parti sürecin içinde mi, dışında mı, karşısında mı? | Ruşen Çakır yorumluyor",full,21.0,none,,,,,high,rule,,,948a7f84-e4ff-11f1-86b3-9753a24cf0df,"Medyascope Yayın Yönetmeni Ruşen Çakır, YENİ Parti'nin çözüm sürecindeki tutumunu, Özgür Özel'in Ümit Özdağ ile görüşmesinin siyasi anlamını ve kararın olası sonuçlarını değerlendirdi. Özel'in daha önceki yaklaşımından farklı bir noktaya geldiğini belirten Çakır, bu değişimin parti tabanı, Kürt seçmen ve Türkiye siyasetindeki etkilerini ele aldı.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-21 12:00,Bir Cuma Hikayesi - Dram Radyo Tiyatrosu,full,51.6,none,,,,,high,rule,,https://www.spreaker.com/episode/bir-cuma-hikayesi-dram-radyo-tiyatrosu--69991840,https://api.spreaker.com/episode/69991840,"Bir Cuma Hikayesi - Dram Radyo Tiyatrosu
-Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-21 12:00,Turizm Kafası (21 Kasım 2026),,43.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/turizm-kafas-21-kas-m-2026,"tag:soundcloud,2010:tracks/2441674497",Turizm Kafası (21 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-21 11:00,Bir Başkadır 2. sezon: Bir terapi odasına sığdırılan Türkiye,full,37.1,none,,,,,high,rule,,,a994e980-e501-11f1-b531-fb1dbdcd20c5,"Bir Başkadır altı yıl sonra dört bölümlük ikinci sezonuyla geri döndü. Peki Berkun Oya bu kez nasıl bir Türkiye anlatıyor? Muzaffer karakteri kimi temsil ediyor? Meryem ve Peri'nin değişen ilişkisi, terapi odasındaki yüzleşmeler ve dizinin politik göndermeleri bize ne söylüyor?
-Spoiler Serbest'in bu özel bölümünde Senem Görür Yücel ve Aslı Tunç, Bir Başkadır'ın ikinci sezonunu enine boyuna konuştu. 
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Haftalık Gündem Değerlendirmesi,1189834789,75,False,,2026-11-21 09:01,Haftalık Gündem Değerlendirmesi #810,full,30.0,none,,,,,high,rule,,https://teknoseyir.com/haftalik-gundem-degerlendirmesi-810-2,https://teknoseyir.com/?p=1816813,"01:26 – Microsoft bulut hizmetlerindeki aksama, geçen Cuma günü tüm dünyayı etkiledi.
-03:45 – Anthropic, borsaya açıldı.
-04:44 – MSI, RTX Spark temelli EdgeMesa Mini PC’leri duyurdu.
-07:45 – ASUS’da RTX Spark temelli mini bilgisayarını duyurdu.
-09:05 – NVIDIA çalkantısında yeni açılımlar sürüyor: GPU fiyatları yapay olarak mı yükseltildi?
-12:53 – Bellek devleri yine dava ediliyor.
-15:56 – JEDEC, DDR6 belleklerin standartlarını açıkladı.
-18:06 – Flash bellek fiyatlarında düşüş gözleniyor.
-20:13 – Google, Android uygulamalarının katlanabilir telefonlara uyumlu olması için bastıracak.
-21:35 – Google mühendisleri, Gemma 3'ün 270 Milyon parametreli sürümünü laser printerda çalıştırdı.
-23:54 – Canva, YZ özelliklerini kapama olanağı ekledi.
-24:28 – TeknoSeyir Takipçilerinden: Engelsiz İşitme
-Oyun Dünyasından
-25:55 – GTA VI çıktı.
-27:49 – Microsoft, AMD’nin yazılım hamlelerini Xbox’a performans desteğine çevirecek."
-2026-W47,2026-11,Vaiz Fatma Bayram ile Sohbetler,1492721847,43,False,Spotify for Creators,2026-11-21 08:30,Siyer Okumaları 65. Bölüm,full,78.3,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/fatma-bayram/episodes/Siyer-Okumalar-65--Blm-e3sp3hh,406f163c-a175-4ea2-8336-09762c05a37b,"Vaize ve Yazar Fatma Bayram'ın Cumhurbaşkanlığı Millet Kütüphanesi'nde gerçekleşen “Siyer Okumaları” konulu seminer serisinden bir bölümdür.
-Tüm içerik ve güncel paylaşımlarımıza bu bağlantılardan ulaşabilirsiniz:
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.birvaize.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.instagram.com/_birvaize/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://www.youtube.com/@birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://t.me/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🔗https://nsosyal.com/birvaize⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-Görüş ve öneriler için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠fatmabayrampodcast@gmail.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠"
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-21 02:07,Matrax (20 Kasım 2026),,212.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-20-kas-m-2026,"tag:soundcloud,2010:tracks/2442006606",Matrax (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-21 01:59,Zekirdek(20 Kasım 2026),,79.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-20-kas-m-2026,"tag:soundcloud,2010:tracks/2442004074",Zekirdek(20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-20 21:00,Fon vurgunu: Şahap Kavcıoğlu Pusula'yı neden kurtarmak istedi?,full,53.5,none,,,,,high,rule,,,850495ca-e501-11f1-8976-0b2c43bb5286,"Fon vurgununda milyarlarca lira nereye gitti? Kimler kazandı, kimler zarar etti? Fon krizinde kamu kurumlarının rolü neydi? Türkiye ekonomisi 2027'de resesyona mı sürükleniyor?
-Gazeteci Hilmi Hacaloğlu'nun sunduğu Rivayet Muhtelif'in konuğu iktisatçı Nazır Kapusuz oldu. Kapusuz, fon krizindeki para hareketlerine ilişkin hesaplamalarını, Katılımevim hisseleri üzerinden gerçekleşen işlemleri, Pusula ve Tera bağlantılarını ve kamu zararı ihtimalini değerlendirdi.
-Kapusuz, yaptığı hesaplamalara dayanarak Serdar Turhan'ın yaklaşık 50-52 milyar TL, Muhammed Yarız'ın ise 12-14 milyar TL kazanç elde ettiğini öne sürdü. Bu tutarların akıbetini sorgulayan Kapusuz, MASAK, Takasbank ve diğer kamu kurumlarının sorumluluklarına dikkat çekti.
-Programda ayrıca Şahap Kavcıoğlu hakkındaki iddialar, fon soruşturmasının AKP içindeki güç mücadelelerine etkisi, mağdurlara yapılan ödemeler ve açıklanmayan isimler ele alındı.
-Ekonomideki durgunluğu da değerlendiren Kapusuz, fon krizinin ticareti olumsuz etkilediğini belirterek 2027 yılı için ciddi bir resesyon riski bulunduğunu söyledi.
-Fon vurgununun arkasında kimler var? Milyarlarca liralık işlemler neden açıklanmıyor? Kamu zararı oluştu mu? Erken seçim öncesinde ekonomi politikaları nasıl şekillenecek?
-Rivayet Muhtelif'te Hilmi Hacaloğlu sordu, Nazır Kapusuz yanıtladı. 
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-20 20:29,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 20.11.2026,,84.9,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-311885120,"tag:soundcloud,2010:tracks/2441851794",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 20.11.2026
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-20 20:00,"YENİ Parti’nin stratejik yol ayrımı | Düzene değil, düzendeki yerine muhalif olanlar | Gözde Şeker",full,58.6,none,,,,,high,rule,,,671032ec-e4ff-11f1-a309-67933badcc18,"Gözde Şeker ile Bi'de Buradan Bak'ta Toros Korkmaz ve vergi uzmanı Ozan Bingöl ile Türkiye'nin siyaset ve ekonomi gündemini konuşuyor.
-Toros Korkmaz, YENİ Parti'nin siyasi yönelimini ve önündeki stratejik tercihleri değerlendiriyor. YENİ Parti, Zafer Partisi ve İYİ Parti gibi milliyetçi-ulusalcı partilerle mi yakınlaşacak, yoksa sol ve sosyalist güçlerle birlikte geniş bir demokrasi ve barış cephesi mi oluşturacak? Özgür Özel'in çözüm süreci komisyonuna üye vermeme kararının muhalefete etkisi, Kürt meselesi, CHP'den ayrılan kadroların siyasi geleceği ve muhalefetin nasıl bir yol izleyeceği ele alınıyor.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Bay J,1463296820,99,False,Podcastics,2026-11-20 20:00,Dufy`nin Sunduğu Bay J Show - 20 Kasım 2026,full,29.3,none,,,,,high,rule,,,440427,"Dufy`nin Sunduğu Bay J Show - 20 Kasım 2026
-This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-20 19:00,YENİ Parti çözüm masasından kalktı mı? İmamoğlu'nun adaylığı ne olacak? | Konuşmazsak Olmaz,full,38.6,none,,,,,high,rule,,,820aaa12-e4ed-11f1-aa8a-1b46f590d7c6,"Konuşmazsak Olmaz'da Ali Deniz Çakır'ın konuğu YENİ Parti Grup Başkanvekili Op. Dr. Murat Emir oldu. Emir, çözüm sürecindeki izleme komisyonu tartışmalarını, demokratikleşme taleplerini, Ekrem İmamoğlu'nun diploma davasını, fon krizine ilişkin iddiaları ve erken seçim ihtimalini değerlendirdi.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Mesut Süre ile Rabarba,1215226167,3,True,Omny Studio,2026-11-20 18:00,Rabarba 1657: Şaziye Çetinkaya ve Tayfun Biçer,full,39.4,none,,,,,high,rule,,https://omny.fm/shows/mesut-sure-ile-rabarba/rabarba-1657-aziye-etinkaya-ve-tayfun-bi-er,48ec74d7-8cbc-4bef-a4a3-b50800e2b8db,Mesut Süre ile Rabarba'nın bu akşamki konukları Şaziye Çetinkaya ile Tayfun Biçer.
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-20 17:56,İktidarın fon vurgunuyla sınavı | YENİ Parti ve süreç | Sözcü TV'nin geleceği | Haftaya Bakış,full,32.5,none,,,,,high,rule,,,83da154e-e4f2-11f1-bc13-c3942a8a2753,"Medyascope Yayın Yönetmeni Ruşen Çakır ve gazeteci Kemal Can, Türkiye siyasetinin ve medyasının gündemindeki önemli gelişmeleri değerlendiriyor.
-Programda fon vurgunu karşısında iktidarın tutumu, YENİ Parti'nin siyasi yönelimi ve süreçteki rolü ile Sözcü TV'nin geleceği ele alınıyor. İktidarın fon vurgunuyla sınavı, muhalefetteki gelişmeler ve medya dünyasındaki değişimlerin siyasete olası etkileri masaya yatırılıyor.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-20 16:49,"İktidar muradına erdi: Siyasete yasak, medyaya kayyım",full,41.8,none,,,,,high,rule,,,472a52d4-e4e9-11f1-8d28-b7edc0b583a8,"Mütalaa'da Furkan Karabay ve Fırat Fıstık, Türkiye'nin gündemindeki yargı ve siyaset gelişmelerini değerlendirdi.
-Fon soruşturmasında yaşanan son gelişmeler, Hayati Yazıcı'nın oğlu Mustafa Yazıcı'nın ifade vermesi, eski Merkez Bankası Başkanı Şahap Kavcıoğlu hakkında gündeme gelen iddialar ve soruşturmanın siyasi bağlantıları ele alındı. Fon krizinin ekonomi üzerindeki olası etkileri ve 2027 yılına ilişkin değerlendirmeler konuşuldu.
-Programda ayrıca Ekrem İmamoğlu'nun diploma davasındaki gelişmeler, CHP'li belediyelerde yaşanan parti değişiklikleri ve Sözcü'ye kayyım atanması tartışıldı. Furkan Karabay ve Fırat Fıstık, yargı kararlarının siyasete etkilerini ve medya üzerindeki baskıları değerlendirdi.
-Fon soruşturması nereye uzanıyor? Sözcü'ye kayyım atanması basın özgürlüğünü nasıl etkileyecek? İmamoğlu'nun diploma davasında son durum ne? 
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Bir Aile Meselesi,1704825148,20,False,RSS.com,2026-11-20 15:20,Bölüm 146 | Kendimi Nasıl Değerli Hissederim?,full,39.8,none,,,,,high,rule,,https://rss.com/podcasts/biailemeselesi/3338401,dc61244d-2c2e-4ff7-94e7-2a876e8dd034,"Değerli hissetmek için yaptıklarımız, çoğu zaman bizi değersiz hissettiriyor. Değerli olduğumuzu bilmek başka, bunu gerçekten hissetmek başka. 146. Bölümde kendimizle nasıl bir ilişki kurduğumuzu ve değer verdiğimiz birine yaptıklarımızı kendimize yapıp yapmadığımızı konuştuk."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 14:31,Gazoz Ağacı (20 Kasım 2026),,87.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-20-kas-m-2026,"tag:soundcloud,2010:tracks/2441691027",Gazoz Ağacı (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Bildiğin Kadarıyla,1730014688,37,True,Omny Studio,2026-11-20 12:52,Tavuk,full,25.0,none,,,,,high,rule,,https://omny.fm/shows/bildigin-kadariyla/tavuk,32c71cf2-e67b-46e3-8222-b50800a1d7d4,"Chatgpt'ye sorduk tavuk yumurtadan çıkar yumurta mı tavuktan ?
- Tavukların ömrünün 21 gün olması"
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 12:33,Bedia İle Güzel Şeyler (20 Kasım 2026),,93.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-20-kas-1,"tag:soundcloud,2010:tracks/2441654295",Bedia İle Güzel Şeyler (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-20 12:00,Saplantı - Polisiye Radyo Tiyatrosu,full,55.6,none,,,,,high,rule,,https://www.spreaker.com/episode/saplanti-polisiye-radyo-tiyatrosu--69991839,https://api.spreaker.com/episode/69991839,"Saplantı - Polisiye Radyo Tiyatrosu
-Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 10:06,Güçlü Bakış (20 Kasım 2026),,35.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-20-kas-m-2026,"tag:soundcloud,2010:tracks/2441617857",Güçlü Bakış (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 09:20,Günlük Update (20 Kasım 2026),,4.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-20-kas-m-2026,"tag:soundcloud,2010:tracks/2440435350",Günlük Update (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 09:10,Nihat'la Muhabbet (20 Kasım 2026),,76.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-20-kas-m-2026,"tag:soundcloud,2010:tracks/2441601498",Nihat'la Muhabbet (20 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-20 09:06,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 20.11.2026,,90.6,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-198902618,"tag:soundcloud,2010:tracks/2441601336",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 20.11.2026
-2026-W47,2026-11,Ezgi'nin İzleri - Çocuk Hikâyeleri,1742425224,24,True,Omny Studio,2026-11-20 08:31,"Merak Kavanozu: ""Kediler""",full,5.1,none,,,,,high,rule,,https://omny.fm/shows/ezginin-zleri-ocuk-hik-yeleri/merak-kavanozu-kediler,c33b40e3-3088-4de3-bf0b-b508005aa4ff,"Zeynep, her şeyi merak ediyor ve araştırmak için kendine her hafta bir konu seçiyor. Hangi konuyu araştıracağını ise bir kavanozla belirliyor. Bu haftanın konusu ise: Kediler!"
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-20 07:30,Şayet seçmen terk ediyorsa bu belediye başkanları neden AKP'ye geçiyor?,full,19.3,none,,,,,high,rule,,,63fe06da-e43f-11f1-b952-43ecae68ccc8,"CHP ve İYİ Parti'den seçilen belediye başkanları neden AKP'ye geçiyor? Medyascope Yayın Yönetmeni Ruşen Çakır, dokuz belediye başkanının AKP'ye katılmasını, Cumhurbaşkanı Erdoğan'ın transfer stratejisini ve muhalefetin yaşadığı siyasi sorunları değerlendirdi.
-Seçmen desteğinin zayıfladığı tartışılan bir dönemde AKP'nin belediye başkanı transferlerine yönelmesinin nedenlerini ele alan Çakır, bu geçişlerde siyasi baskıların, kişisel çıkarların ve iktidarın sunduğu imkânların rolünü sorguladı. CHP ve YENİ Parti'nin sorumluluklarına dikkat çekerek seçmen iradesi ile belediye başkanlarının siyasi tercihleri arasındaki çelişkiyi değerlendirdi.
-Belediye başkanları neden parti değiştiriyor? AKP bu transferlerle neyi hedefliyor? Muhalefet neden bu geçişleri engelleyemiyor? Ruşen Çakır yorumladı. 
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-20 06:30,"Fonzede eylemi, Barışa Yönelik Bildiri | 20 Kasım 2026",full,7.5,sponsorship,Koç Holding,,,Bu bölüm Koç Holding hakkında reklam içermektedir,high,rule,disclosure,,d8e439ba-e467-11f1-b73d-97fe7f41a550,"Fon krizinde yatırımlarını geri alamayan yaklaşık 250 kişi, Ankara’da SPK önünde eylem yaptı. APEC Zirvesi kapsamında biraraya gelen Şi, Putin ve Trump, “Barışa Yönelik Bildiri” adıyla dört maddelik bir ortak açıklama yayımladı.
-Bu bölüm Koç Holding hakkında reklam içermektedir. Koç Holding, COP31'de açıkladığı su taahhüdüyle 2040'a kadar operasyonlarındaki tatlı su çekimini 2025'e kıyasla yüzde 85 azaltmayı hedefliyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,İnancın Yolculuğu,6800331124,19,False,Megaphone,2026-11-20 06:00,15 - Dijital Çağın Yeni Tanrıları,full,24.2,none,,,,,high,rule,,,f9ed8bf6-e440-11f1-8b90-1b4e0e222228,"Geleneksel inançlar teknoloji karşısında gerilerken, boşalan tahta dijital çağın yeni tanrıları mı oturuyor? Yapay zekanın kutsal kitaplar yazacağı bir gelecekten bilinci buluta aktarma hayallerine, Silikon Vadisi’nin ölümsüzlük arayışından Hermetik ruh simyasına uzanan bu seri finalinde; insanın kendi tanrısını yaratma kibrini sorguluyoruz.
+Instagram - https://www.instagram.com/psk.mervebasibuyuk
+TikTok - https://www.tiktok.com/@pskmervebasibuyuk
+Podcast - Terapist Koltuğu
+#mervebaşıbüyük #kendinolmak"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 12:42,Bedia İle Güzel Şeyler (25 Kasım 2026),,84.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-25-kas-1,"tag:soundcloud,2010:tracks/2444426166",Bedia İle Güzel Şeyler (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,mecbur muyum?,1825037195,52,False,Megaphone,2026-11-25 12:05,kendimi korumaya mecbur muyum?,bonus,30.0,sponsorship,Vodafone,,,Vodafone Kırmızı Işık app promoted with tracked link (vfki.mnfy.co) in show notes | ,reviewed,review,brand_mention,,54f903a0-e8af-11f1-801a-1f7ba7d0d8fa,"Gece eve dönerken telefonda konuşuyormuş gibi yapmak, taksinin plakasını arkadaşına göndermek ya da “eve varınca yaz” demek size de tanıdık geliyor mu? Kadınlar olarak her gün, yaşamak için yaşamaktan fazlasını yapıyoruz.
+Mecbur muyum’un bu bölümünde kadınların gündelik hayatta neredeyse otomatik yaptığı küçük kendini koruma davranışlarını, kurban suçlama refleksini ve “doğru miktarda panik” diye bir şeyin olup olmadığını konuşuyoruz.
+Kadınlar hayatın her alanında şiddetin farklı bir türüyle mücadele etmek zorunda kalıyor. Hiçbir kadın bu mücadelede yalnız kalmasın diye Vodafone, Kırmızı Işık uygulamasıyla tam 12 yıldır şiddetin karşısında, kadınların yanında.
+Siz de bu linkten https://vfki.mnfy.co/fvOa3p Vodafone Kırmızı Işık uygulamasını indirebilir ve acil durumlarda kolluk kuvvetlerine çağrı göndererek şiddete dur diyebilirsiniz.
 Bu bölümde:
- (00:00) İnsanlığın Anlam Arayışı ve Yeni Tanrı Yaratma Dürtüsü 
- (01:35) Sümer’in “ME” Tabletleri, Algoritmalar ve DNA Kodlama 
- (06:08) Yapay Zeka Dinleri: Harari’nin Kehaneti ve Geleceğin Yolu 
- (10:25) Transhümanizm, Teknognostisizm ve Ölümsüzlük Planı 
- (13:46) Dijital Yanılsama: Yapay Zeka Miti ve “Cehennet” Tehlikesi 
- (15:26) Hermetik Simya Sırrı: Kurşunu Altına Çevirmek 
- (19:10) Bedeni Olan Bir Ruh Olmak
-Yaratıcı: Gerçeği Bul
+ (00:00) Varınca Yaz, Konum At, Plakayı Gönder
+ (02:45) Aynı Sokaklar, Farklı Güvenlik Hissi
+ (04:51) Kırmızı Işık: Tek Tuşla Yardım Çağrısı
+ (07:46) Görünmez Bir Mesai: Güvenlik Emeği
+ (10:40) Güvende Hissetmek, Hiç Önlem Almamak mı Demek?
+ (13:43) “O Saatte Ne İşi Varmış?”
+ (17:37) Kafamızdaki Güvenlik Haritaları
+ (18:15) Kadın Korkusu Paradoksu
+ (20:55) Doğru Miktarda Panik Var mı?
+ (24:09) Kendimi Korumaya Mecbur Muyum?
+Yaratıcı: Ezgi Emel
 Yapımcı: Podbee Media
 Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-20 02:34,Matrax (19 Kasım 2026),,219.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-19-kas-m-2026,"tag:soundcloud,2010:tracks/2441483106",Matrax (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Psikiyatri ve Duvarın Ardı,1491607990,55,False,Spotify for Creators,2026-11-19 21:01,Borderline Kişilik Bozukluğu: Konuşulmayanlar,full,29.9,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/cengizarca3/episodes/Borderline-Kiilik-Bozukluu-Konuulmayanlar-e3smit2,f8b8c6c0-6343-4011-aaea-dded484d75f3,"Aynı borderline tanısını alan iki kişinin yalnızca bir tanı ölçütü ortak olabilir. Peki bu kadar farklı deneyimleri aynı tanı altında nasıl anlıyoruz?Bu bölümde borderline kişilik bozukluğunda benlik hissini, kronik boşluk duygusunu ve kişinin kendi eylemleri üzerinde söz sahibi olma hissini konuşuyoruz. Bir karaoke deneyinden yola çıkarak REM uykusunun utancı işlemekteki rolünü, beyin görüntüleme çalışmaları üzerinden de kendine zarar verme davranışıyla yoğun içsel gerilim arasındaki ilişkiyi ele alıyoruz.Psikoterapi öncesi ve sonrasında oksitosin, beta-endorfin ve BDNF düzeylerine bakan çalışmalar bize ne söylüyor? Diyalektik davranışçı terapi sonrasında beyin görüntülemelerinde neler görülüyor? Son olarak nörogeribildirim çalışmalarını ve hastanede kazanılan becerileri taburculuk sonrasında gündelik hayata taşımanın neden zor olabildiğini konuşuyoruz."
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-19 20:52,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 19.11.2026,,84.6,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-737105812,"tag:soundcloud,2010:tracks/2441321814",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 19.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 20:30,Zekirdek (19 Kasım 2026),,76.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-19-kas-m-2026,"tag:soundcloud,2010:tracks/2441300919",Zekirdek (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 20:28,Nihat'la Sivrisinek (19 Kasım 2026),,69.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-19-kas-m-1,"tag:soundcloud,2010:tracks/2441300163",Nihat'la Sivrisinek (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Bay J,1463296820,99,False,Podcastics,2026-11-19 20:00,Dufy`nin Sunduğu Bay J Show - 19 Kasım 2026,full,31.2,none,,,,,high,rule,,,440294,"Dufy`nin Sunduğu Bay J Show - 19 Kasım 2026
-This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-19 19:08,İmamoğlu'nun diploma iptali | Fon krizi | İlkan Dalkuç | Konuşmazsak Olmaz,full,58.5,none,,,,,high,rule,,,79b441bc-e433-11f1-8f4d-b72f67179cf9,"Daktilo 1984'ün kurucularından siyaset yorumcusu İlkan Dalkuç, tutuklu İBB Başkanı Ekrem İmamoğlu’nun diploma iptalinden CHP’deki bölünme tartışmalarına, fon skandalından medya üzerindeki baskılara ve çözüm sürecine kadar Türkiye siyasetinin gündemindeki kritik başlıkları değerlendirdi.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-19 18:58,"""Serdar Trafikte'' Serdar Gökalp - 19.11.2026",,76.0,none,,,,,high,rule,,https://soundcloud.com/alemfm/serdar-trafikte-332371188,"tag:soundcloud,2010:tracks/2441232165","""Serdar Trafikte'' Serdar Gökalp - 19.11.2026"
-2026-W47,2026-11,Mesut Süre ile Rabarba,1215226167,3,True,Omny Studio,2026-11-19 18:00,Rabarba 1656: Elif Gizem Aykul,full,35.1,none,,,,,high,rule,,https://omny.fm/shows/mesut-sure-ile-rabarba/rabarba-1656-elif-gizem-aykul,2733e437-79f5-42a0-a744-b50700f16dcf,Mesut Süre ile Rabarba'nın bu akşamki konuğu Elif Gizem Aykul.
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 14:45,Gazoz Ağacı (19 Kasım 2026),,93.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-19-kas-m-2026,"tag:soundcloud,2010:tracks/2441015364",Gazoz Ağacı (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 12:40,Bedia İle Güzel Şeyler (19 Kasım 2026),,89.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-19-kas-1,"tag:soundcloud,2010:tracks/2440967652",Bedia İle Güzel Şeyler (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-19 12:00,Beklenen Misafir - Romantik Radyo Tiyatrosu,full,46.8,none,,,,,high,rule,,https://www.spreaker.com/episode/beklenen-misafir-romantik-radyo-tiyatrosu--69991838,https://api.spreaker.com/episode/69991838,"Beklenen Misafir - Romantik Radyo Tiyatrosu
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-25 12:00,Çanakkale Alev Alev - Tarihî Radyo Tiyatrosu,full,56.1,none,,,,,high,rule,,https://www.spreaker.com/episode/canakkale-alev-alev-tarihi-radyo-tiyatrosu--69991844,https://api.spreaker.com/episode/69991844,"Çanakkale Alev Alev - Tarihî Radyo Tiyatrosu
 Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 10:25,Güçlü Bakış (19 Kasım 2026),,35.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-19-kas-m-2026,"tag:soundcloud,2010:tracks/2440940295",Güçlü Bakış (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 09:52,Günlük Update (19 Kasım 2026),,4.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-19-kas-m-2026,"tag:soundcloud,2010:tracks/2440435128",Günlük Update (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 09:45,Radyodaki Adam (19 Kasım 2026),,77.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/radyodaki-adam-19-kas-m-2026,"tag:soundcloud,2010:tracks/2440932819",Radyodaki Adam (19 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-19 09:08,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 19.11.2026,,83.8,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-85227056,"tag:soundcloud,2010:tracks/2440923837",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 19.11.2026
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-19 07:30,Fon vurgunu: İktidar içi kavgalar bir iç savaşa doğru seyrediyor | Ruşen Çakır yorumluyor,full,31.9,none,,,,,high,rule,,,9e62c2f8-e362-11f1-a928-9bd320429554,"Medyascope Yayın Yönetmeni Ruşen Çakır, fon vurgunu soruşturmasındaki yeni gelişmeleri değerlendirdi. Çakır, Şamil Tayyar'ın şüpheli sıfatıyla ifadeye çağrılmasını, eski BDDK Başkanı Şahap Kavcıoğlu hakkındaki soruşturmayı ve AK Parti çevresindeki isimlere yönelik iddiaları ele aldı. 
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 09:57,Güçlü Bakış (25 Kasım 2026),,41.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-25-kas-m-2026,"tag:soundcloud,2010:tracks/2444383497",Güçlü Bakış (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 09:42,Nihat'la Muhabbet (25 Kasım 2026),,78.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-25-kas-m-2026,"tag:soundcloud,2010:tracks/2444380059",Nihat'la Muhabbet (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-25 09:06,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 25.11.2026,,86.3,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-896752236,"tag:soundcloud,2010:tracks/2444367273",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 25.11.2026
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 09:00,Günlük Update (25 Kasım 2026),,4.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-25-kas-m-2026,"tag:soundcloud,2010:tracks/2443823736",Günlük Update (25 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-25 07:30,Fatma Betül Sayan Kaya'nın tahliyesi: İktidar kendi ayağına mı sıktı?,full,16.8,none,,,,,high,rule,,,6681bada-e81a-11f1-9493-13b02431663b,"Fatma Betül Sayan Kaya’nın fon soruşturması kapsamında sağlık gerekçesiyle tahliye edilerek ev hapsine alınması, iktidar çevrelerinde de tepkilere neden oldu. Peki, tahliye kararının AKP’ye siyasi faturası ne olacak?
+Medyascope Yayın Yönetmeni Ruşen Çakır, fon krizinde gelinen son noktayı, Fatma Betül Sayan Kaya’nın tahliyesinin siyasi yansımalarını, soruşturmanın medya ve siyaset ayağını değerlendirdi. Çakır, AKP Genel Başkanı ve Cumhurbaşkanı Recep Tayyip Erdoğan’ın açıklamalarını, Adalet Bakanı Akın Gürlek’in yürüttüğü soruşturmayı, açıklanması beklenen siyasetçi listesini ve muhalefetin fon krizindeki tutumunu ele aldı. 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,True Crime: Meçhule Giden Gemi,1557323525,68,True,Omny Studio,2026-11-19 07:00,İntihar Edeceğimi Söylerlerse İnanmayın: Amy Eskridge,full,38.3,none,,,,,high,rule,,https://omny.fm/shows/true-crime-me-hule-giden-gemi/ntihar-edece-imi-s-ylerlerse-nanmay-n-amy-eskridge,dc246935-6c3b-4140-86b6-b50600af9e4b,"Amy Eskridge, ölümünden üç hafta önce, intihar etmesi hâlinde bunun cinayet olabileceğine dair bir uyarı gönderdi. Üç hafta sonra Alabama’da başından vurulmuş hâlde bulundu. Ölümü intihar olarak kayda geçti.
- Peki Amy neden kendi ölümünden önce böyle bir uyarıda bulunmuştu? Gerçekten takip edildiğini mi düşünüyordu? Yoksa bildikleri yüzünden susturulmuş olabilir miydi?"
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-19 06:30,"Kavcıoğlu talebi, APEC Zirvesi | 19 Kasım 2026",full,7.1,sponsorship,İş Bankası,,,Bu bölüm Türkiye İş Bankası hakkında reklam içermektedir,high,rule,disclosure,,6c0f7758-e392-11f1-b432-0703dce9e1f3,"Fon soruşturması kapsamında Eski BDDK Başkanı Şahap Kavcıoğlu için soruşturma izni talep edildi. Trump, Şi Cinping ve Putin, Çin’in ev sahipliğindeki APEC Zirvesi öncesi biraraya geldi.
-Bu bölüm Türkiye İş Bankası hakkında reklam içermektedir. Türkiye İş Bankası, 19 Kasım Dünya Girişimci Kadınlar Günü’nde finansal ve finansal olmayan çözümleriyle girişimci kadınların işlerini büyütme yolculuğuna eşlik ediyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-19 06:30,Aposto Kiosk | COP31: Aposto Ekibi,full,22.8,none,,,,,high,rule,,,11d369a0-e28b-11f1-924b-23fa4adc3e70,"Bu bölümde, Aposto ekibinden Alp Akiş ve Ceylan Ersoy, COP31 hakkında görüşlerini ve tecrübelerini aralarında tartışıyor."
-2026-W47,2026-11,Meksika Açmazı,1585156719,1,True,Omny Studio,2026-11-19 06:00,Meksika Açmazı 6. Sezon 5. Bölüm,full,40.1,none,,,,,high,rule,,https://omny.fm/shows/meksika-acmazi/meksika-a-maz-6-sezon-5-b-l-m-1,c5b3c115-6922-407b-b3ca-b5060080154a,Haksızlığa karşı koyabilen biri misin? Son derece zorba bir adam karşısında haksızlığa ugrarsan? İçinde hala o maceracı kişilik duruyor mu? Bir Cruise gemisinde aşk üçgeni nasıl olur?
-2026-W47,2026-11,Hiçbir Şey Tesadüf Değil,1706127479,8,False,Megaphone,2026-11-19 06:00,Şeytanın Elementi: Plütonyum,full,14.3,none,,,,,high,rule,,,661542cc-e399-11f1-8eb9-13148824575c,"Aynı element hem bir şehri yok edip hem de insanlığı yıldızlara taşıyabilir mi? Bu bölümde plütonyumun Manhattan Projesi’nden Mars’a inen keşif araçlarına uzanan hikayesini anlatıyoruz.
-Bu bölümde:
-(00:00) Şeytanın Elementi
-(01:14) Plüton’un Adını Taşıyan Element
-(03:28) Trinity’den Nagasaki’ye
-(06:33) Reaktörden Kalp Piline
-(07:31) Voyager’ın Yakıtı
-(09:22) Yakıt mı, Yok Edici mi?
-Yaratıcı: Bebar Bilim | Cengiz Çalışkan
-Yapımcı: Podbee Media
-Bu bölüm reklam ve sponsorluk içerebilir.
-Tüm bölümler, videolar ve daha fazlasına ⁠⁠Podbee App⁠⁠ ve ⁠⁠podbee.com⁠⁠'dan ücretsiz olarak ulaşabilirsiniz."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-19 02:11,Matrax (18 Kasım 2026),,182.5,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-18-kas-m-2026,"tag:soundcloud,2010:tracks/2440803975",Matrax (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-18 21:00,"“Kürtler olmadan Türkiye’de demokrasi olmaz, Kürtler değişimin anahtarıdır” | Erol Katırcıoğlu",full,54.8,none,,,,,high,rule,,,6a6e9fae-e35c-11f1-b64b-7f16ea06651f,"Türkiye'de demokrasi neden güçlenemiyor? Kürt sorununun çözümü için nasıl bir yol izlenmeli? YENİ Parti, Türkiye'nin ihtiyaç duyduğu siyasi vizyonu ortaya koyabiliyor mu?
-Murat Aksoy'un sunduğu Yeni Arayış programına konuk olan Prof. Dr. Erol Katırcıoğlu, Türkiye'nin demokrasi sorununu, Kürt meselesinde yürütülen çözüm sürecini, DEM Parti'nin siyasi konumunu ve Yeni Parti'nin kurultay sonrası geleceğini değerlendirdi.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-18 20:40,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 18.11.2026,,86.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-585934718,"tag:soundcloud,2010:tracks/2440640214",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 18.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 20:10,Nihat'la Sivrisinek (18 Kasım 2026),,70.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-18-kas-m-1,"tag:soundcloud,2010:tracks/2440624869",Nihat'la Sivrisinek (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 20:09,Zekirdek (18 Kasım 2026),,81.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-18-kas-m-2026,"tag:soundcloud,2010:tracks/2440624377",Zekirdek (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Bay J,1463296820,99,False,Podcastics,2026-11-18 20:00,Dufy`nin Sunduğu Bay J Show - 18 Kasım 2026,full,31.1,none,,,,,high,rule,,,440151,"Dufy`nin Sunduğu Bay J Show - 18 Kasım 2026
-This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
-2026-W47,2026-11,Terapist Koltuğu,1688381218,17,False,Spotify for Creators,2026-11-18 17:02,Hayallerin Gerçekleştiğinde Hangi Bedelleri Ödemiş Olurdun?,full,19.9,self_promo,,,,"#reklam tag on the host's own academy course (Yapıver Challenge) and books, not a third-party brand | #reklam",reviewed,review,disclosure_loose,https://podcasters.spotify.com/pod/show/merve-baibyk1/episodes/Hayallerin-Gerekletiinde-Hangi-Bedelleri-demi-Olurdun-e3si3o7,9dd9d339-77f8-4bcb-a4b3-ea8954e57e41,"#reklam Aralık ayında yeni bir grupla başlayacak olan Yapıver Challenge hakkında bilgi almak için aşağıdaki linke email adresinizi yazabilirsiniz: https://merve-basibuyuk-akademi.kit.com/ae1d00946c
-İlk kitabım ""Hayatla Bir Anlaşma"" çevrimiçin ve fiziksel tüm kitapçılarda!
-İlişkilerde Kaygıyla Başa Çıkmak için: https://bit.ly/4pc3oXG
-Sağlıklı Sınırlar Eğitimi için:https://bit.ly/43jRqBX
-Manipülasyon ve Eleştiriyle Başa Çıkmak Eğitimi için: https://bit.ly/3YObMBZ
-Diğer tüm kayıtlı kurslar ve dahası için: https://bit.ly/3XdOowB
-Takip etmeyi, beğenmeyi ve sevdiklerinizle paylaşmayı unutmayın!
-Önemli: Bu video bilgilendirme ve farkındalık amaçlıdır, hiçbir şekilde tanı ve tedavi amaçlı kullanılamaz. Bahsettiklerim kimilerinin tecrübe ve yaşantılarına uyacağı gibi, kimilerininkine uymayabilir. Lütfen bu video üzerinden kendinize teşhis koymayın ve ihtiyaç duyuyorsanız bir profesyonelden destek almayı ihmal etmeyin🌱
-Sosyal Medya Hesaplarım⬇
-Instagram - https://www.instagram.com/psk.mervebasibuyukTikTok - https://www.tiktok.com/@pskmervebasibuyukPodcast - Terapist Koltuğu#mervebaşıbüyük #kendinolmak"
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-18 17:00,Aposto Kiosk | COP31: Ashish Khanna,full,7.4,none,,,,,high,rule,,,0c9c7bd4-e28b-11f1-94a7-db24f7e872d4,"Güneş enerjisi, elektrifikasyona giden yolda neden kilit rol oynuyor?
-COP31 kapsamında Aposto Kiosk’ta ağırladığımız Uluslararası Güneş İttifakı (ISA) Genel Direktörü Ashish Khanna ile güneş enerjisinin küresel enerji dönüşümündeki yerini ve Türkiye için sunduğu fırsatları konuştuk.
-Khanna, küresel yatırımların neredeyse üçte ikisinin güneş enerjisi ve depolamaya yapıldığını ve dünya elektrifikasyona yöneldikçe güneşe olan ihtiyacın artacağını vurguluyor. 130 üye ülkesiyle ISA, önümüzdeki beş yılda küresel güneş kapasitesinin 3.000 gigavattan 6.000 gigavata çıkmasını destekliyor. Türkiye için ise depolama, iletim şebekelerinin hazırlığı ve yerel üretim öne çıkan üç başlık arasında yer alıyor."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 14:14,Gazoz Ağacı (18 Kasım 2026),,90.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-18-kas-m-2026,"tag:soundcloud,2010:tracks/2440458867",Gazoz Ağacı (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 12:52,Bedia İle Güzel Şeyler (18 Kasım 2026),,95.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-18-kas-1,"tag:soundcloud,2010:tracks/2440432347",Bedia İle Güzel Şeyler (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-18 12:00,Mavi Bir Kuştu O - Aile Radyo Tiyatrosu (Yeniden Yüklendi),full,50.7,none,,,,,high,rule,,https://www.spreaker.com/episode/mavi-bir-kustu-o-aile-radyo-tiyatrosu-yeniden-yuklendi--69991837,https://api.spreaker.com/episode/69991837,"Mavi Bir Kuştu O - Aile Radyo Tiyatrosu (Yeniden Yüklendi)
-Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 10:12,Matrax (17 Kasım 2026),,203.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-17-kas-m-2026,"tag:soundcloud,2010:tracks/2440391115",Matrax (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 10:08,Güçlü Bakış (18 Kasım 2026),,44.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-18-kas-m-2026,"tag:soundcloud,2010:tracks/2440389927",Güçlü Bakış (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-18 09:13,'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 18.11.2026,,88.7,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-263725703,"tag:soundcloud,2010:tracks/2440376091",'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 18.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-18 09:07,Günlük Update (18 Kasım 2026),,3.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-18-kas-m-2026,"tag:soundcloud,2010:tracks/2440374762",Günlük Update (18 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-18 07:30,"TELE1, Halk TV ve Sözcü TV: Hem benzer, hem farklı öyküler",full,19.6,none,,,,,high,rule,,,d5201a04-e2ac-11f1-ad49-871b4f539677,"Sözcü TV ve Sözcü.com.tr'ye kayyım atanması, Türkiye'de basın özgürlüğü ve bağımsız medyanın geleceğine ilişkin tartışmaları büyüttü. Medyascope Yayın Yönetmeni Ruşen Çakır, Sözcü TV'ye yönelik kayyım kararını, daha önce TELE1 ve Halk TV'de yaşananlarla birlikte değerlendirdi.
-Bir yıl içerisinde üç haber kanalına kayyım atanmasının sonuçlarını ele alan Çakır, gazetecilerin işsiz kalmasına, yayın politikalarındaki değişimlere ve muhalefetin tepkilerine dikkat çekti.
-Sözcü TV'nin fon kriziyle ilgili yayınlarının kayyım kararında etkili olabileceğini savunan Çakır, Devlet Bahçeli'nin açıklamalarını da yorumladı. Muhalefetin yalnızca kınama mesajları yayımlamasını eleştirerek bağımsız gazeteciliğin korunması için somut adımlar atılması gerektiğini vurguladı.
-Türkiye'de basın özgürlüğü, medya üzerindeki baskılar, kayyım kararları ve gazetecilerin geleceği Ruşen Çakır yorumladı. 
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-18 06:34,''Serdar Yayında'' Serdar Gökalp -17.11.2026,,100.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/serdar-yay-nda-751192506,"tag:soundcloud,2010:tracks/2440337349",''Serdar Yayında'' Serdar Gökalp -17.11.2026
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-18 06:30,"Sözcü’ye kayyum, köprü saldırıları | 18 Kasım 2026",full,7.3,sponsorship,Akbank Wings,,wingscard.com.tr,Bu bölüm Wings hakkında reklam içermektedir,high,rule,disclosure;brand_link,,ac5dc91e-e2ce-11f1-91ac-17eaaded1faf,"İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında Sözcü Medya Grubu’na kayyum atandı, dört kişi gözaltına alındı. Ukrayna, Kırım’ı Rusya’ya bağlayan Kerç Köprüsü’nü vurdu, Moskova da Kiev’de iki köprüyü hedef aldı. Bu bölüm Wings hakkında reklam içermektedir. Wings, indirim günlerinin yoğunlaştığı kasımda giyim, elektronik ve seçili pazar yerlerindeki harcamaları 100.000'e varan Mil Puan’a dönüştürüyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-18 06:30,Aposto Kiosk | COP31: Bruno Galvão,full,7.7,none,,,,,high,rule,,,06ca8b9c-e28b-11f1-9d14-67e4e9b7b054,"İklim krizini öncelik listesinin en üstüne nasıl taşırız?
-COP31 kapsamında Aposto Kiosk’ta ağırladığımız Blomstein Sürdürülebilirlik Avukatı Bruno Galvão ile iklim krizi karşısında siyasetin, yasaların ve bireylerin rolünü konuştuk.
-Galvão, büyük oyuncuların kısa vadeli kazançlar nedeniyle mevcut düzeni korumaya çalıştığını, bu yüzden dönüşüm için siyasi kararlara ve yasalara ihtiyaç olduğunu vurguluyor. Ancak siyasetçilerin de ancak toplum zorladığında harekete geçtiğini hatırlatıyor. İklim krizi gelecek nesillere ertelenebilecek bir sorun değil, oy verme şeklimizden siyasetçilere yaptığımız baskıya kadar bugün yüzleşmemiz gereken bir sorun."
-2026-W47,2026-11,Tarihte Acaib ve Garaib,1835433878,12,False,Megaphone,2026-11-18 06:00,"Okan Bayülgen İle “Skandal!”: Napolyon, Sade ve Tiyatro",full,56.1,none,,,,,high,rule,,,59639784-e288-11f1-b763-ab5ee9f3ac70,"Okan Bayülgen sosyal medya yerine neden tiyatro sahnesini seçti? Bayülgen, televizyondan tiyatroya uzanan kariyerini ve itibarla şöhret üzerine düşüncelerini anlatıyor. Napolyon, Josephine, Fouché ve Sade’ın Tuileries Sarayı’ndaki hayali gecesini konu alan “Skandal!” oyununu ve tarihle kurgu arasındaki sınırı konuşuyoruz.
-Bu bölümde:
-(00:00) Ekrandan sahneye: itibar ve şöhret
-(04:45) Yazar olmak isteyen imparator
-(10:26) Fouché ve tarihten silinen gece
-(17:11) Tarih ve kurgu: Salieri’den III. Richard’a
-(24:12) Sade’ı anlamak
-(27:44) Tuileries’de bir akşam yemeği
-(34:47) Tavşan saldırısı ve Sade’ın oğlu
-(41:18) Sade’ın Napolyon’a çıkışı
-(47:08) “Zevk aldın mı?”
-Yaratıcı: Mustafa B. Bozkurt
-Yapımcı: Podbee Media
-Bu bölüm reklam ve sponsorluk içerebilir.
-Tüm bölümler, videolar ve daha fazlasına ⁠Podbee App⁠ ve ⁠podbee.com⁠'dan ücretsiz olarak ulaşabilirsiniz."
-2026-W47,2026-11,Karanlık Dosyalar,1628093166,4,False,Megaphone,2026-11-18 06:00,234 - Correggio Sabuncusu: Leonarda Cianciulli,full,25.3,none,,,,,high,rule,,,e5db4c3c-e280-11f1-851d-cfa19365428c,"“Correggio’nun Sabuncusu” diye anılan Leonarda Cianciulli, üç arkadaşını gerçekten sabuna ve kurabiyeye mi çevirdi? Bu bölümde, ölmüş annesinin rüyasına girip kan istediğini anlatan bir falcının işlediği üç cinayeti ve arşiv belgelerinin bu hikaye hakkında söylediklerini konuşuyoruz.
-Bu bölümde:
-(00:00) Leonarda'nın Çay Sofrası
-(01:55) Falcının Kehanetleri
-(04:10) Correggio'nun Falcısı
-(05:53) Veda Etmeye Gelen Kadınlar
-(09:23) Albertina'nın Şüphesi
-(11:11) Sorgu Odasındaki İtiraf
-(14:21) Reggio Emilia'daki Dava
-(18:28) Hikayenin Ne Kadarı Doğru?
-Sunucu: Sezgi Aksu
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-25 06:30,"Yazıcı’nın istifası, Eskişehir’de helikopter kazası | 25 Kasım 2026",full,7.1,sponsorship,Garanti BBVA,,,Bu bölüm Garanti BBVA hakkında reklam içermektedir | içermektedir. Garanti BBVA’nın KAGİDER ve Ekonomist Dergisi işbirliğiyle,high,rule,disclosure;sponsor_phrase,,e51e4154-e862-11f1-a75e-fb0415a8229b,"AK Parti Genel Başkan Yardımcısı Hayati Yazıcı, oğluna dair fon soruşturmasındaki iddialar sonrası istifa kararını açıkladı. Eskişehir’de eğitim uçuşu yapan askerî helikopter düştü, beş asker hayatını kaybetti.
+Bu bölüm Garanti BBVA hakkında reklam içermektedir. Garanti BBVA’nın KAGİDER ve Ekonomist Dergisi işbirliğiyle düzenlediği Türkiye’nin Kadın Girişimcisi Yarışması, beş kategoride toplam 3 milyon TL ödül dağıtacağı 20. dönem için başvuruları 30 Kasım’a kadar topluyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Karanlık Dosyalar,1628093166,5,False,Megaphone,2026-11-25 06:00,235- Bir Fincan Kahve: Wayan Mirna Salihin,full,26.1,none,,,,Netflix only a topic (documentary about the case) in the chapter list | ,reviewed,review,brand_mention,,f242c948-e832-11f1-889f-ef133695aaa9,"6 Ocak 2016 öğleden sonrasında Cakarta’nın en lüks kafelerinden birinde içilen tek bir yudum buzlu kahve, 27 yaşındaki Mirna Salihin’in yaşamını elinden aldı. Bardağın içine gizlenen öldürücü dozda siyanür, tüm Endonezya’yı aylarca canlı yayınlarla ekran başına kilitleyen tarihi bir mahkeme sürecini başlattı.
+ 00:00 - Giriş & Sidney'den Cakarta'ya Uzanan Dostluk
+06:16 - Olivier Cafe: Olay Anı ve Fenalaşma
+11:57 - Polis Soruşturması ve Siyanür Şüphesi
+15:16 - Canlı Yayınlanan Mahkeme ve Karar
+17:35 - Netflix Belgeseli, Şartlı Tahliye ve Yeniden Yargılanma
+20:58 - Kapanış ve Değerlendirme
+Sunan: Sezgi Aksu
 Yapımcı: Podbee Media
 Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
-2026-W47,2026-11,Ortamlarda Satılacak Bilgi,1549686147,2,False,Spotify for Creators,2026-11-18 05:00,Hz. Yusuf'un Hikayesi / İnsanı En Çok Kim Yaralar?,full,38.3,sponsorship,Terappin,AF20,terappin.com,"Bu bölüm ""Terappin"" hakkında reklam içerir | code AF20",high,rule,disclosure;discount_code;discount;brand_link,https://podcasters.spotify.com/pod/show/ortamlardasatilacakbilgi/episodes/Hz--Yusufun-Hikayesi--nsan-En-ok-Kim-Yaralar-e3sircn,843f3ce6-67e0-4742-b386-3674a63eef67,"Kendi içindeki kırgınlıkları onarmak ve özgürleşmek için AF20 koduyla ilk seansın %20 indirimli! 💜
-#AnlaşılmakİyiGelecek
-⁠@terappin.online⁠
-⁠ https://terappin.com
+2026-W48,2026-11,Aplalar,1896892474,96,False,Megaphone,2026-11-25 06:00,Her Şeyin Başı Sağlık?,full,27.7,self_promo,,,,,high,rule,,,12679efa-e80c-11f1-a649-c3b26e0f46ca,"Nursena kinoa ve chia tohumunu suda bekletiyor. Ayşenur cahil olmadığı için bekletmiyor.
+Aplalar bu bölüm longevity (uzun civiti)yi, kadın doğumcuya atılan mesajları, bağırsak temizlemeyi, 5'te kalkan kızları ve Hande Erçel’in kaybolan yanaklarını konuşuyor.
+Sorularınızı aplalar@podbeemedia.com mail adresine bekliyoruz.
+Bu bölümde:
+ (00:00) Maşallah De Tükür
+ (01:07) Önemli Olan Sağlık
+ (02:43) Longevity, Skin Civiti
+ (04:09) Kısırlaştırma Ücreti Ne Kadar?
+ (05:23) Kinoa, Chia ve Ayşegül
+ (09:07) Sabah 5'te Kalkan Kız
+ (12:04) Spor Yapmayı Sevmek
+ (15:56) Arınma Kampında Dehşet
+ (19:18) Ben Şimdi Enerji Veriyorum
+ (22:11) Ne Kadar Çok İnsan, O Kadar Çok Dert
+Yaratıcı: Yılmaz Sisters (Nursena Yılmaz - Ayşenur Yılmaz)
+Yapımcı: Podbee Media
+Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
+2026-W48,2026-11,Ortamlarda Satılacak Bilgi,1549686147,2,False,Spotify for Creators,2026-11-25 05:00,Tarihin 7 Tuhaf Güzellik Ritüeli,full,31.9,sponsorship,Listerine,,,"Bu bölüm ""Listerine hakkında reklam içerir",high,rule,disclosure,https://podcasters.spotify.com/pod/show/ortamlardasatilacakbilgi/episodes/Tarihin-7-Tuhaf-Gzellik-Riteli-e3sv3ki,29eaa25c-7357-4afc-a987-81b14b77c9ed,"Listerine Total Care, farklı tat seçenekleriyle 6 etki sunarken ağız bakımını kendi tercihlerimize göre şekillendirmemize yardımcı oluyor. Hadi sen de Listerine deneyimini seçtiğin yoğunlukta yaşa. Listerine ile çalkala! Tıklayarak inceleyebilirsin!
 *
-Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@ortamlardasatilacakbilgi⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
-Twitter: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@OrtamlardaB⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@ortamlardasatilacakbilgi⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Twitter: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@OrtamlardaB⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
 * 
 Reklam ve İş birlikleri için: ⁠⁠⁠⁠⁠ortamlardasatilacakbilgi@gmail.com⁠⁠⁠⁠⁠
 *
-“Kendimi Nasıl İyileştiririm?” kitabımı almak için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://amzn.eu/d/0wFlqHl⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+“Kendimi Nasıl İyileştiririm?” kitabımı almak için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://amzn.eu/d/0wFlqHl⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
 *
-""Hikayeni Yeniden Yaz!"" kitabımı almak için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://amzn.eu/d/ipC0Vma⁠⁠⁠⁠⁠
+""Hikayeni Yeniden Yaz!"" kitabımı almak için: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://amzn.eu/d/ipC0Vma⁠⁠⁠⁠⁠⁠
 *
-Bu bölüm ""⁠⁠Terappin⁠⁠⁠"" hakkında reklam içerir."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 22:05,Pınarating (17 Kasım 2026),,84.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-17-kas-m-2026,"tag:soundcloud,2010:tracks/2440118772",Pınarating (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-17 21:00,Sözcü TV'ye kayyım! YENİ Parti'de ne değişti? ABD ve Brezilya seçim dersleri,full,33.1,none,,,,,high,rule,,,f9c4809c-e28a-11f1-b4b3-0725161c6c5c,"Medyascope Yayın Yönetmeni Ruşen Çakır ve Prof. Dr. Mehmet Altan, Türkiye'nin Gidişatı programının Kasım 2026 bölümünde Türkiye ve dünya siyasetindeki gelişmeleri değerlendirdi.
-Programda Sözcü TV'ye kayyım atanması, basın ve ifade özgürlüğüne yönelik baskılar, fon vurgunu soruşturmasında açıklanmayan liste ve mağdurlara yapılan ödemeler tartışıldı. Mehmet Altan, fon krizinin siyasi boyutuna ilişkin değerlendirmelerde bulunarak listenin mevcut dönemde açıklanmayacağını düşündüğünü söyledi.
-YENİ Parti'nin kurultay sonrası siyasi geleceği, muhalefetin seçmene güven verme sorunu, Türkiye'de derinleşen yoksulluk, gelir dağılımındaki eşitsizlik ve orta sınıfın giderek zayıflaması da ele alındı.
-Ruşen Çakır ve Mehmet Altan ayrıca Brezilya'da Lula'nın seçim başarısını, ABD'de Donald Trump'ın yaşadığı oy kaybını ve İsrail'deki siyasi gelişmeleri değerlendirdi. Dünya genelinde artan yaşam maliyetinin, ekonomik eşitsizliğin ve orta sınıfların değişen beklentilerinin seçim sonuçlarına etkileri konuşuldu.
-Türkiye'de medya üzerindeki baskılar, fon soruşturmasının geleceği, muhalefetin iktidar alternatifi olma kapasitesi ve dünyadaki siyasi değişimlerin Türkiye'ye yansımaları Türkiye'nin Gidişatı'nda ele alındı. 
+Bu bölüm ""Listerine hakkında reklam içerir."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-25 01:49,Matrax (24 Kasım 2026),,180.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-24-kas-m-2026,"tag:soundcloud,2010:tracks/2444211816",Matrax (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-24 23:00,Büyük Üstat Remzi Sanver masonluğu ve sekiz aylık tutukluluğunu anlatıyor,full,34.0,none,,,,,high,rule,,,7802548c-e819-11f1-bf1a-67ab8835974c,"Masonluk nedir, masonlar nasıl örgütleniyor? Türkiye'de masonluk hakkında bilinenler ne kadar doğru? Mason Büyük Üstadı Remzi Sanver, sekiz aylık tutukluluk sürecinde neler yaşadı?
+Medyascope Yayın Yönetmeni Ruşen Çakır, Türkiye masonlarının Büyük Üstadı Prof. Dr. Remzi Sanver ile sekiz aylık tutukluluk deneyimini, Silivri Cezaevi'nde yaşadıklarını ve “Büyük Üstadın Tutukluluk Notları” adlı kitabını konuştu.
+Sanver, Bilgi Üniversitesi bağlantılı soruşturma kapsamında tutuklanmasını, yargı sürecini, masonluk hakkındaki komplo teorilerini, mason localarının işleyişini ve Türkiye'deki masonluğun tarihini anlattı.
+Masonlar nasıl üye kabul ediyor? Mason toplantılarında neler konuşuluyor? Masonluğun din, tasavvuf ve siyasetle ilişkisi nedir? Masonlar dünyayı yönetiyor iddiasına Sanver ne yanıt verdi? 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-17 20:51,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 17.11.2026,,86.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-198067826,"tag:soundcloud,2010:tracks/2440066149",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 17.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 20:25,Nihat'la Sivrisinek (17 Kasım 2026),,66.5,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-17-kas-m-1,"tag:soundcloud,2010:tracks/2440046058",Nihat'la Sivrisinek (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 20:24,Zekirdek (17 Kasım 2026),,72.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-17-kas-m-2026,"tag:soundcloud,2010:tracks/2440045926",Zekirdek (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-17 20:00,"Türkiye’nin yapay zekâ geleceği, dijital ikizler ve veri güvenliği | İpek Atik anlatıyor",full,29.3,none,,,,,high,rule,,,7b2936c8-e277-11f1-b274-472ba5ff22be,"Atıf Ünaldı’nın sunduğu Netizen programına konuk olan Doç. Dr. İpek Atik, yapay zekânın geleceğini, Türkiye’nin yapay zekâ stratejisini, yerli dil modeli çalışmalarını ve veri güvenliği konusundaki riskleri değerlendirdi.
-İpek Atik, 2030’lu yıllarda kişisel yapay zekâ asistanlarının yaygınlaşacağını, 2035 sonrasında ise insanların dijital ikizlerinin günlük yaşamda daha fazla yer alabileceğini öngördü. Yapay zekânın e-postalardan sağlık verilerine kadar kişisel bilgilere erişmesinin yaratabileceği mahremiyet sorunlarına dikkat çekti.
-Programda Türkiye’nin kendi yapay zekâ modellerini geliştirme kapasitesi, Türkçe dil modelleri, yerel yapay zekâ sistemleri, mühendislik eğitimi ve etik değerlerin teknolojinin geleceğindeki rolü ele alındı. İpek Atik, yapay zekânın insanın yerini almaktan çok karar verme süreçlerini desteklemesi gerektiğini vurguladı. 
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 20:58,Nihat'la Sivrisinek (24 Kasım 2026),,64.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-24-kas-m-1,"tag:soundcloud,2010:tracks/2444068854",Nihat'la Sivrisinek (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 20:58,Zekirdek (24 Kasım 2026),,75.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-24-kas-m-2026,"tag:soundcloud,2010:tracks/2444068539",Zekirdek (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 20:56,Pınarating (24 Kasım 2026),,73.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-24-kas-m-2026,"tag:soundcloud,2010:tracks/2444068041",Pınarating (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-24 20:39,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 24.11.2026,,86.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-278600825,"tag:soundcloud,2010:tracks/2444060808",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 24.11.2026
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-24 20:00,Akıllı cihazlar ne kadar güvenli? Teknoloji dünyasında çip ve RAM krizi | Ecevit Bıktım,full,47.5,none,,,,Samsung only mentioned as editorial topic (Apple vs Samsung competition) | ,reviewed,review,brand_mention,,48a6d41c-e277-11f1-9948-9363e584dbc9,"Teknoloji dünyasında 2026'da neler değişti? Yapay zekâ, çip ve RAM krizi teknoloji fiyatlarını nasıl etkileyecek? Akıllı cihazlar kişisel verilerimiz için tehdit oluşturuyor mu?
+Netizen'de Atıf Ünaldı'nın konuğu Ecevit Bıktım, teknoloji dünyasındaki gelişmeleri, donanım sektörünün geleceğini, Apple ve Samsung arasındaki rekabeti, akıllı cihazların güvenlik açıklarını ve fiyat-performans odaklı ürünleri değerlendirdi.
+Akıllı telefonlardan robot süpürgelere, bilgisayarlardan akıllı saatlere kadar teknoloji alışverişinde dikkat edilmesi gerekenleri anlattı. 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Bay J,1463296820,99,False,Podcastics,2026-11-17 20:00,Dufy`nin Sunduğu Bay J Show - 17 Kasım 2026,full,26.8,none,,,,,high,rule,,,440023,"Dufy`nin Sunduğu Bay J Show - 17 Kasım 2026
+2026-W48,2026-11,Bay J,1463296820,85,False,Podcastics,2026-11-24 20:00,Dufy`nin Sunduğu Bay J Show - 24 Kasım 2026,full,26.9,none,,,,,high,rule,,,440896,"Dufy`nin Sunduğu Bay J Show - 24 Kasım 2026
 This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-17 18:48,Ukrayna-Rusya savaşı bitmiyor | Doğu Akdeniz’de son durum | Transatlantik,full,29.9,none,,,,,high,rule,,,56289572-e29e-11f1-84f3-e76370ddf00c,"Rusya-Ukrayna savaşı neden sona ermiyor? Savaşın uzamasında hangi askeri, siyasi ve diplomatik gelişmeler etkili oluyor? ABD ve Avrupa'nın Ukrayna politikaları nasıl şekilleniyor? Rusya ile Batı arasındaki gerilim nereye evriliyor?
-Medyascope Yayın Yönetmeni Ruşen Çakır, Ömer Taşpınar ve Gönül Tol, Transatlantik programında Rusya-Ukrayna savaşındaki son durumu, barış ve ateşkes ihtimallerini, ABD'nin dış politikasını ve Avrupa'nın güvenlik politikalarını değerlendiriyor.
+2026-W48,2026-11,Sesli Kitap Dünyası,1583460685,66,False,Spotify for Creators,2026-11-24 19:59,Bir İdam - Sesli Kitap - George Orwell,full,12.3,none,,,,,high,rule,,https://podcasters.spotify.com/pod/show/seslikitapdunyasi/episodes/Bir-dam---Sesli-Kitap---George-Orwell-e3suq5e,920c35fd-3a55-4e34-94f0-c75ca70ecdb8,"George Orwell’in çarpıcı kısa öyküsü A Hanging (Bir İdam), sömürgecilik, adalet ve insan doğası üzerine derin bir sorgulama sunan güçlü bir anlatıdır. Bu video, eserin Türkçe sesli kitap versiyonunu sizlerle buluşturuyor.Kitap dinlemeyi sevenler için hazırlanan bu içerik; yalnızca klasik edebiyat tutkunlarına değil, aynı zamanda insan psikolojisi, etik ve politik bilinç üzerine düşünen herkese hitap eder.Sesli Kitap Dünyası kanalı olarak; klasikler, kısa öyküler, felsefi eserler ve kişisel gelişim kitaplarından oluşan geniş bir sesli içerik arşivi sunuyoruz. YouTube’da kitap dinlemek isteyenler için düzenli olarak yeni videolar yüklüyoruz.Orwell’in bu öyküsünde, bir mahkumun idama götürülüşü sırasında yaşanan küçük ama sarsıcı bir an üzerinden; yaşamın değeri, sistemin mekanikliği ve bireyin önemsizleştirilmesi gibi temalar işlenir. Eğer kısa ama etkileyici bir eser arıyorsanız, “Bir İdam” sizi derinden etkileyecek.Kulaklığınızı takın ve Orwell’in sade ama vurucu anlatımıyla bu düşündürücü yolculuğa çıkın.🎧 Sesli kitap dinlemek, yalnızca bilgi değil; empati ve farkındalık da kazandırır.📚 Diğer oynatma listelerimiz:Kısa Öykülerhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRv2rGA7S5hZfS3DCSbNKTuQDünya Edebiyatıhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRuNN5qcdiy6pOVGwx6HQK7GKişisel Gelişimhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRur7nQU9rNJvVf25HYO2XGO📌 George Orwell hakkında kısa bilgi:Gerçek adı Eric Arthur Blair olan George Orwell, 25 Haziran 1903’te Londra’da doğmuştur. 20. yüzyıl İngiliz edebiyatının en etkili yazarlarından biridir. Nineteen Eighty-Four ve Animal Farm gibi eserleriyle tanınır.Gençliğinde Britanya İmparatorluğu’nun bir parçası olan Burma’da görev yapmış, burada tanık olduğu sömürge düzeni ve adaletsizlikler, yazarlığını derinden etkilemiştir. “Bir İdam” öyküsü de bu deneyimlerin izlerini taşır. Orwell, eserlerinde totalitarizme karşı duruşu ve insanlık durumuna dair keskin gözlemleriyle öne çıkar.🔑 Anahtar Kelimeler:sesli kitap, bir idam, george orwell, a hanging, kısa öykü, edebiyat, klasikler, dünya edebiyatı, kitap dinle, sesli öykü, hikâye dinle, podcast, radyo tiyatrosu, kitap önerisi, kitap incelemesi, kitap analizi, politik edebiyat, sömürgecilik, farkındalık, insan doğası, ücretsiz sesli kitap, türkçe sesli kitap, keşfet, trend, edebiyat severler, kitap dünyasıKişisel Gelişim Sesli Kitaplarımızhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRur7nQU9rNJvVf25HYO2XGOTürk Edebiyatı Okumalarıhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRtmhXENTiYqI4dk3LBikxYySabahattin Ali Öyküleri ve Romanlarıhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRt4cdBG3e-Huj01DyPF2TB0Sesli Öykülerimizhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRv2rGA7S5hZfS3DCSbNKTuQBurak Aşkın Okumalarıhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRvwsNwVwy_j5Zz7XSYpE8GlBatı Edebiyatı Öykülerimizhttps://www.youtube.com/playlist?list=PLpsYAPK3ObRuNN5qcdiy6pOVGwx6HQK7G"
+2026-W48,2026-11,Merdiven Altı Terapi,1497612287,4,False,Spotify for Creators,2026-11-24 19:03,Bu Bölüm Marangozum John İçin,full,34.2,sponsorship,Hiwell,MERDİVEN,,Bu bölüm Hiwell hakkında reklam içermektedir | code MERDİVEN,high,rule,disclosure;discount_code,https://podcasters.spotify.com/pod/show/denizdulgeroglu/episodes/Bu-Blm-Marangozum-John-in-e3sumt0,a977c761-00cc-45d7-bef8-e04abe1fca66,"*Bu bölüm Hiwell hakkında reklam içermektedir.
+Hiwell uygulamasında tüm ilk paket alımlarınızda MERDİVEN kodunu kullanarak 1 ve 2’li pakette 1400₺, 4’lü pakette 2500₺, 8’li pakette ise 3850₺ değerinde indirimden faydalanabilirsiniz."
+2026-W48,2026-11,Bu Mu Yani?,1474085607,23,False,Spotify for Creators,2026-11-24 18:08,244 | Neden Kendimize Bu Kadar Yükleniyoruz?,full,45.4,sponsorship,Akbank,,,Bu podcast Akbank hakkında reklam içermektedir,high,rule,disclosure,https://podcasters.spotify.com/pod/show/bumuyani/episodes/244--Neden-Kendimize-Bu-Kadar-Ykleniyoruz-e3suhsg,db331861-3e8d-47ea-a904-9c1d2cf55940,"Başkalarına gösterdiğimiz anlayışı kendimize neden gösteremiyoruz? Bir hata yaptığımızda, geride kaldığımızı düşündüğümüzde ya da işler istediğimiz gibi gitmediğinde neden kendimizin en acımasız eleştirmenine dönüşüyoruz?
+Bu bölümde kendimize yüklenme alışkanlığımızı, sürekli daha iyisini yapma arzusunu, iç sesimizin ne kadar sertleşebildiğini ve kendimizden beklentilerimizi konuşuyoruz. Gerçekten gelişmek için kendimize bu kadar sert davranmak zorunda mıyız, yoksa bazen kendimizin biraz daha yanında durmayı mı öğrenmeliyiz? Buyurunuz.
+Akbank’ın Akbanklılara sunduğu çalışma deneyimini ve ayrıcalıkları daha yakından keşfedebilirsin: https://kariyer.akbank.com/
+Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠bumuyanipodcast⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Twitter: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://twitter.com/bumuyani.com ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+İletişim: bumuyanipodcast@gmail.com 
+Youtube: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@BuMuYani⁠⁠⁠⁠⁠⁠⁠⁠
+Bu podcast Akbank hakkında reklam içermektedir. 
+Bu podcast Justwork stüdyolarında kaydedilmiştir."
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-24 17:00,Kürt siyasetçilerden sürece eleştiriler: Kürdistan Sosyalist Partisi Başkanı Bayram Bozyel anlatıyor,full,24.3,none,,,,,high,rule,,,6e049b0e-e7fe-11f1-b82d-7f4ce44a715e,"Kürt siyasetinde yeni ittifak neyi hedefliyor? Çözüm sürecine yönelik eleştirilerin arkasında ne var? Kürdistan Ulusal İttifakı (Hevbendî) neden kuruldu?
+Medyascope Yayın Yönetmeni Ruşen Çakır’ın konuğu Kürdistan Sosyalist Partisi (PSK) Genel Başkanı Bayram Bozyel, Diyarbakır’da kurulan yeni ittifakın hedeflerini, Abdullah Öcalan’ın çözüm sürecindeki yaklaşımına yönelik eleştirilerini ve DEM Parti ile ilişkilerini anlattı.
+Bozyel, ittifak üyelerine yönelik gözaltı operasyonunu, Kürt siyasi hareketindeki görüş ayrılıklarını, PKK’nın silah bırakma sürecini ve çerçeve yasa tartışmalarını değerlendirdi.
+Kürt siyasetinin yeni aktörleri kimler? Kürt meselesinin çözümüne ilişkin talepler neler? Çözüm sürecinde Türkiye’yi hangi siyasi gelişmeler bekliyor? Ruşen Çakır sordu, Bayram Bozyel yanıtladı. 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-17 18:42,"""Serdar Trafikte'' Serdar Gökalp - 17.11.2026",,67.4,none,,,,,high,rule,,https://soundcloud.com/alemfm/serdar-trafikte-57756225,"tag:soundcloud,2010:tracks/2439981084","""Serdar Trafikte'' Serdar Gökalp - 17.11.2026"
-2026-W47,2026-11,Mesut Süre ile Rabarba,1215226167,3,True,Omny Studio,2026-11-17 18:00,Rabarba 1655: Barış Akyüz,full,40.8,none,,,,,high,rule,,https://omny.fm/shows/mesut-sure-ile-rabarba/rabarba-1655-bar-aky-z,67642a99-497c-47b3-929e-b50500f64543,Mesut Süre ile Rabarba'nın bu akşamki konuğu Barış Akyüz.
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-17 15:04,Aposto Kiosk | COP31: Prof. Dr. Selçuk Şirin,full,9.7,none,,,,,high,rule,,,004ca6ba-e28b-11f1-8c1d-1bbccd6d9e62,"Çevre bilinci hangi yaşta kazanılır?
-COP31 kapsamında Aposto Kiosk’ta ağırladığımız Prof. Dr. Selçuk Şirin ile çevre duyarlılığının erken yaşta nasıl kazandırılabileceğini ve “Yarınlara Kartopu” projesini konuştuk.
-Şirin, yetişkinlere yeni bir tutum kazandırmanın çok zor olduğunu, bu yüzden bilimsel okuryazarlığın ve çevre bilincinin 0-6 yaş döneminde başlaması gerektiğini vurguluyor. Bir ürünün çevreye verdiği zararı, geri dönüşümü ya da bir çiçeğin sorumluluğunu erken yaşta öğrenen çocuklar bu duyarlılığı ömür boyu sürdürüyor. Ne kadar geç kalınırsa o kadar zorlaşıyor."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 14:13,Gazoz Ağacı (17 Kasım 2026),,92.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-17-kas-m-2026,"tag:soundcloud,2010:tracks/2439861372",Gazoz Ağacı (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-17 12:00,Bülent Haşim Yanar’ın yazdığı ‘Benimle Oynar Mısın’ adlı radyo tiyatrosu sizlerle. İyi dinlemeler.,full,59.3,none,,,,,high,rule,,https://www.spreaker.com/episode/bulent-hasim-yanar-in-yazdigi-benimle-oynar-misin-adli-radyo-tiyatrosu-sizlerle-iyi-dinlemeler--69991836,https://api.spreaker.com/episode/69991836,"Bülent Haşim Yanar’ın yazdığı ‘Benimle Oynar Mısın’ adlı radyo tiyatrosu sizlerle. İyi dinlemeler.
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 14:07,Gazoz Ağacı (24 Kasım 2026),,85.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-24-kas-m-2026,"tag:soundcloud,2010:tracks/2443838757",Gazoz Ağacı (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Yoldayız Geliyor Musun?,1388986371,27,False,Spotify for Creators,2026-11-24 13:30,Oluruna Bırakmanın Gücü,full,27.2,sponsorship,Hiwell,,hiwell.app,,medium,rule,brand_link,https://podcasters.spotify.com/pod/show/yoldayiz-geliyor-musun/episodes/Oluruna-Brakmann-Gc-e3so1pr,ead7ae67-366a-42e8-a3e2-46604885af0e,"Hiwell sponsorluğu içerir. Ece, geçtiğimiz haftalara bir hafta tek başına bir retreat'e gitmek için tüm hayatını askıya aldı. Bu bölümde tükenmişliği, kontrolü biraz bırakmayı ve aynı hayatı daha hafif yaşamak için eve getirdiği yedi farkındalığı paylaşıyor.
+Hiwell’i denemek istersen Yoldayız koduyla 3850₺’ye kadar avantajdan yararlanabilirsin. ⁠Hiwell’i keşfet.⁠
+Manifest etmek istediğin hayatı, gelecekteki kendinin gözlerinden deneyimlemek istersen:
+→ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Desté'yi ücretsiz dene.⁠⁠⁠⁠
+Gittiğim retreatle ilgili daha fazla bilgi için ⁠⁠⁠⁠⁠⁠Substack'te⁠⁠⁠⁠⁠⁠⁠ yazdığım yazıları takip et.
+Flov Studio'nu Black Friday kampanyasını kaçırma, ücretsiz dene → ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠flovstudio.com⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ 
+Uygulamayı telefonuna indirmek için App Store ya da Google Play üzerinden “Flov Studio”yu aratabilirsin.
+Instagram: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@flovstudio⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Beni takip etmek için;
+Instagram’da: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@ecetargit⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Podcast hesabı: ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠@yoldayiz.geliyor.musun⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+Okuduğum kitaplar → ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Goodreads⁠"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 12:11,Bedia İle Güzel Şeyler (24 Kasım 2026),,91.1,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-24-kas-m,"tag:soundcloud,2010:tracks/2443804683",Bedia İle Güzel Şeyler (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-24 12:00,Kaçış - Psikoloji Radyo Tiyatrosu,full,38.8,none,,,,,high,rule,,https://www.spreaker.com/episode/kacis-psikoloji-radyo-tiyatrosu--69991843,https://api.spreaker.com/episode/69991843,"Kaçış - Psikoloji Radyo Tiyatrosu
 Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 10:04,Güçlü Bakış (17 Kasım 2026) - Dr Ayten Kayıcangır,,45.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-17-kas-m-2026,"tag:soundcloud,2010:tracks/2439794979",Güçlü Bakış (17 Kasım 2026) - Dr Ayten Kayıcangır by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 09:46,Nihat'la Muhabbet (17 Kasım 2026),,75.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-17-kas-m-2026,"tag:soundcloud,2010:tracks/2439791328",Nihat'la Muhabbet (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-17 09:07,'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 17.11.2026,,92.3,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-376734519,"tag:soundcloud,2010:tracks/2439779814",'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 17.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 09:00,Günlük Update (17 Kasım 2026),,4.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-17-kas-m-2026,"tag:soundcloud,2010:tracks/2435456673",Günlük Update (17 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-17 07:30,Fon vurgunu: Gözler AK Partili siyasetçilerde | Ruşen Çakır yorumluyor,full,14.0,none,,,,,high,rule,,,4906b75e-e1e3-11f1-8750-c3eac35db89e,Learn more about your ad choices. Visit megaphone.fm/adchoices
-2026-W47,2026-11,Anlatanadam'la Aikido,1868371788,10,True,Omny Studio,2026-11-17 07:00,Aikido 33. Bölüm | Günlük Hayatın Küçük Sinirleriyle Başa Çıkma Rehberi,full,33.1,none,,,,,high,rule,,https://omny.fm/shows/aikido/aikido-33-b-l-m-g-nl-k-hayat-n-k-k-sinirleriyle-ba-a-kma-rehberi,b1374717-321f-4c42-bf6b-b50100ef2848,"Park etmesine yardım ettiğin adamın sana güvenmemesi, kaçırılmaması gereken Garaj Günleri serüveni, sevgilisinin telefonunu kurcalayarak aldatıldığını öğrenen kadın, gaslighting mevzuları, aldatılmanın evreleri ve gerçekçi felsefe akımı Stoacılar bu bölümde"
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-17 06:34,''Serdar Yayında'' Serdar Gökalp -16.11.2026,,113.8,none,,,,,high,rule,,https://soundcloud.com/alemfm/serdar-yay-nda-954417218,"tag:soundcloud,2010:tracks/2439739971",''Serdar Yayında'' Serdar Gökalp -16.11.2026
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-17 06:30,"Fon dosyası, ilk karar taslağı | 17 Kasım 2026",full,7.5,sponsorship,Akbank,,,Bu bölüm Akbank hakkında reklam içermektedir,high,rule,disclosure,,38b88498-e212-11f1-80b3-2b40a1a9ef7d,"Yeni Parti, fon krizine dair hazırladığı dosyalardan ilkini dün açıkladı. COP31’de müzakere edilen Çerçeve Kararı’nın 18 sayfalık ve 144 maddelik taslak metni yayımlandı.
-Bu bölüm Akbank hakkında reklam içermektedir. Akbank’ın kullanılmış ofis mobilyalarını meslek liselerinde okul eşyasına dönüştüren Dönüşümde Gelecek Var projesi, Hatay’ın ardından Türkiye geneline yayılıyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 05:16,Matrax (16 Kasım 2026),,179.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439716577",Matrax (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-17 05:15,Pınarating (16 Kasım 2026),,82.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439716403",Pınarating (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-16 23:00,Ahmet Şık ilk kez anlatıyor! “Yakında bir ismin büyükelçi atanarak cezalandırıldığını duyacaksınız”,full,77.3,none,,,,,high,rule,,,78562f5c-e1e4-11f1-b740-3b5343a250c9,"Gözde Şeker’in sunduğu Medyascope özel yayınında, Türkiye İşçi Partisi (TİP) Milletvekili Ahmet Şık, fon vurgunu soruşturmasının perde arkasını, iktidar ve bürokrasiye uzanan iddiaları ve ailesine yönelik yaşananları ilk kez anlattı.
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 09:59,Güçlü Bakış (24 Kasım 2026),,41.2,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-24-kas-m-2026,"tag:soundcloud,2010:tracks/2443767912",Güçlü Bakış (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 09:44,Nihat'la Muhabbet (24 Kasım 2026),,69.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-24-kas-m-2026,"tag:soundcloud,2010:tracks/2443764285",Nihat'la Muhabbet (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 09:34,Günük Update (24 Kasım 2026),,4.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-n-k-update-24-kas-m-2026,"tag:soundcloud,2010:tracks/2443761867",Günük Update (24 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-24 09:07,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 24.11.2026,,88.7,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-354882101,"tag:soundcloud,2010:tracks/2443753662",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 24.11.2026
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-24 07:30,Sadece Öcalan ile olmuyor | Ruşen Çakır yorumluyor,full,16.6,none,,,,,high,rule,,,fbe3cde8-e752-11f1-aee4-9beb194cfec1,"Medyascope Yayın Yönetmeni Ruşen Çakır, ""Sadece Öcalan ile olmuyor"" başlıkı videoda, İmralı heyetinin son ziyaretini, CHP'nin izleme komisyonuna üye vermeme kararını ve Cumhurbaşkanı Başdanışmanı Mehmet Uçum'un açıklamalarını değerlendirdi.
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 21:50,GezmekYetmez (16 Kasım 2026) - Ünal Güven - Anadolu ve Mitoloji,,61.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gezmekyetmez-16-kas-m-2026-nal,"tag:soundcloud,2010:tracks/2439523197",GezmekYetmez (16 Kasım 2026) - Ünal Güven - Anadolu ve Mitoloji by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 21:50,Nihat'la Sivrisinek (16 Kasım 2026),,73.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-16-kas-m,"tag:soundcloud,2010:tracks/2439523089",Nihat'la Sivrisinek (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 21:50,Zekirdek (16 Kasım 2026),,84.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439523071",Zekirdek (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-16 21:36,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 16.11.2026,,86.8,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-577816251,"tag:soundcloud,2010:tracks/2439509019",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 16.11.2026
-2026-W47,2026-11,Medyascope Podcast,1048450387,86,False,Megaphone,2026-11-16 21:00,"Beton kentler, iklim zirvesi ve YENİ Parti’nin ekonomi programı | 8. Gün",full,45.8,none,,,,,high,rule,,,90d97cc4-e1e3-11f1-9d76-43332e0d7bcb,"Sorel Dağıstanlı’nın sunduğu 8. Gün programında, Antalya’da düzenlenen COP31 İklim Zirvesi, fosil yakıt şirketlerinin iklim politikalarındaki rolü, fon krizi ve Türkiye ekonomisindeki sorunlar ele alındı. Programın konukları enerji uzmanı Önder Algedik ve ekonomist Prof. Dr. Öner Günçavdı oldu.
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Bay J,1463296820,99,False,Podcastics,2026-11-16 20:00,Dufy`nin Sunduğu Bay J Show - 16 Kasım 2026,full,31.0,none,,,,,high,rule,,,439904,"Dufy`nin Sunduğu Bay J Show - 16 Kasım 2026
-This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-16 18:30,"""Serdar Trafikte'' Serdar Gökalp - 16.11.2026",,82.2,none,,,,,high,rule,,https://soundcloud.com/alemfm/serdar-trafikte-376230565,"tag:soundcloud,2010:tracks/2439303132","""Serdar Trafikte'' Serdar Gökalp - 16.11.2026"
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-16 17:57,YENİ Parti kurultayının gösterdikleri | Fon vurgununda liste beklentisi sürüyor | Hafta Başı,full,35.4,none,,,,,high,rule,,,01b011b2-e1ce-11f1-9ebc-1bcce76854b7,"Kadri Gürsel ve Ruşen Çakır, Hafta Başı programında Türkiye siyasetindeki son gelişmeleri değerlendiriyor.
-YENİ Parti kurultayı siyasete dair hangi mesajları verdi? Kurultayın ardından nasıl bir siyasi tablo ortaya çıktı? Fon vurgunu soruşturmasında açıklanması beklenen liste neden hâlâ gündemde? Soruşturmanın siyasi yansımaları neler?
-Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Kronik Tarih,1743792053,77,False,Spotify for Creators,2026-11-16 17:00,O Gece Neler Yaşandı? | Çernobil Felaketinin İlk Saatleri,full,32.1,sponsorship,Florentia Village; Gate Event Park; Terappin,POD20,florentiavillage.com.tr; terappin.com,reklam içerir | Florentia Village ve Gate Event Park iş birliğiyle | code POD20,high,rule,disclosure_loose;sponsor_phrase;discount_code;discount;brand_link;tracked_link;paid_utm,https://podcasters.spotify.com/pod/show/kronik-tarih/episodes/O-Gece-Neler-Yaand---ernobil-Felaketinin-lk-Saatleri-e3sfq47,f19d6434-44ba-4d5d-ba71-aec4b55b737c,"Florentia Village ve Gate Event Park iş birliğiyle gerçekleşen Türkiye’nin en görkemli alışveriş, eğlence ve kış festivali Winter Village sizi bekliyor! 🎄✨ 14 Kasım - 30 Aralık tarihleri arasında ücretsiz girişle Winter Village’ın büyülü dünyasıyla tanışın. Üstelik konserler de ücretsiz! ❤️
-Ücretsiz Davetiye Kodunu Al: ⁠⁠⁠Tıkla⁠⁠⁠
-⁠⁠⁠Gate Event Park⁠ ⁠⁠/ ⁠⁠⁠⁠⁠Flotentia Village ⁠⁠⁠
+2026-W48,2026-11,Anlatanadam'la Aikido,1868371788,9,True,Omny Studio,2026-11-24 07:00,Aikido 34. Bölüm | Günlük Hayatın Küçük Sinirleriyle Başa Çıkma Rehberi,full,31.3,none,,,,,high,rule,,https://omny.fm/shows/aikido/aikido-34-b-l-m-g-nl-k-hayat-n-k-k-sinirleriyle-ba-a-kma-rehberi,cb4300bd-b869-48f0-9587-b50b00ecc3e7,"Üçgen asansör sorunsalı, arabasında unuttuğun gözlüğünü bulup sana teslim edemeden yeniden kaybeden sorumsuz arkadaş, evli bir adamla yasak ilişki yaşayan kadının, adamın eşiyle kurduğu inanılmaz samimiyet ve aldatıldığını ona kibarca anlatma çabası bu bölümde."
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-24 06:30,"Ağır bilanço, süreç mesajları | 24 Kasım 2026",full,8.7,sponsorship,Versuni,,philips.com.tr,Bu bölüm Versuni hakkında reklam içermektedir,high,rule,disclosure;brand_link,,021a3d2e-e789-11f1-8b7d-df9de51d9f9e,"Rusya’nın Ukrayna savaşındaki kayıplarının 500 bine yaklaştığını ortaya koyan yeni bir rapor yayımlandı. Cumhurbaşkanı Erdoğan süreci titizlikle yürüttüklerini söyledi, yeni anayasayı bu kapsamda atılacak adımlar arasında saydı.
+Bu bölüm Versuni hakkında reklam içermektedir. Versuni, kapalı alanda daha çok vakit geçirdiğimiz kış aylarında Philips PureProtect hava temizleyicileriyle evdeki hava kalitesine dikkat çekiyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Tarihte Acaib ve Garaib,1835433878,10,False,Megaphone,2026-11-24 06:00,Hannibal Barca: Dağlardan Fil Yürüten General,full,30.7,none,,,,,high,rule,,,9cfdc212-e76a-11f1-be79-fb6b7c851acb,"Roma'nın en büyük düşmanının mezarı neden memleketimizde? Bu bölümde Hannibal'in Kartaca'da başlayıp Gebze'de biten hayatını, Alpleri aşan fillerden Cannae zaferine kadar konuşuyoruz.
+Bu bölümde:
+(00:00) Intro
+(01:00) Akdeniz'in Esnafı Kartaca
+(05:45) Savaş İsterim Babacığım
+(09:22) Fillerin Kayak Tatili
+(15:40) Kontratakta Roma
+(22:07) Son Durak Gebze
+Yaratıcı: Mustafa B. Bozkurt
+Yapımcı: Podbee Media
+Bu bölüm reklam ve sponsorluk içerebilir. Tüm bölümler, videolar ve daha fazlasına ⁠Podbee App⁠ ve ⁠podbee.com'dan ücretsiz olarak ulaşabilirsiniz."
+2026-W48,2026-11,Bilinç Akışı Podcast,1756482382,61,False,Spotify for Creators,2026-11-24 05:05,gönül davaları | yarım kalmışlık,full,17.1,sponsorship,Terappin,POD20,florentiavillage.com.tr; terappin.com,"Bu bölüm ""Terappin"" hakkında reklam içerir | Florentia Village ve Gate Event Park iş birliğiyle | code POD20",high,rule,disclosure;sponsor_phrase;discount_code;discount;brand_link;tracked_link;paid_utm,https://podcasters.spotify.com/pod/show/bilincakisipodcast/episodes/gnl-davalar--yarm-kalmlk-e3st2pl,65ed8d9c-8a20-4382-bb72-a908b2a78e8f,"Florentia Village ve Gate Event Park iş birliğiyle gerçekleşen Türkiye’nin en görkemli alışveriş, eğlence ve kış festivali Winter Village sizi bekliyor! 🎄✨ 14 Kasım - 30 Aralık tarihleri arasında ücretsiz girişle Winter Village’ın büyülü dünyasıyla tanışın. Üstelik konserler de ücretsiz! ❤️
+Ücretsiz Davetiye Kodunu Al: ⁠⁠Tıkla⁠⁠
+⁠⁠Gate Event Park⁠ ⁠/ ⁠⁠⁠⁠Flotentia Village ⁠⁠
 *
 Yalnız değilsin. Terappin; zihnin ve bedenin için uzman kadrosuyla bütünsel sağlığında hep yanında.
-✨ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠POD20⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ kodu ile: İlk ve tekli seanslarında geçerli %20 indirim seni bekliyor.
+✨ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠POD20⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ kodu ile: İlk ve tekli seanslarında geçerli %20 indirim seni bekliyor.
 Kendine bir iyilik yap, bugün dinlenmeye ve iyileşmeye izin ver.
-⁠⁠⁠⁠⁠⁠⁠⁠@terappin.online⁠⁠⁠⁠⁠⁠⁠⁠
-⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://terappin.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠@terappin.online⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://terappin.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
 *
-Bu bölüm reklam içerir. 
+Bu bölüm ""⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Terappin⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠"" hakkında reklam içerir. 
 *
-Reaktörü durdurmak için indirilen çubuklar neden yerine ulaşamadı? Ve Pripyat halkı neden ancak 36 saat sonra tahliye edildi?
-Bu bölümde Çernobil felaketini 25 Nisan 1986 Cuma akşamından başlayarak inceliyoruz. Ertelenen deneyi, ksenon zehirlenmesini, AZ-5 düğmesine basılmasından sonraki saniyeleri ve sorumluluğun yıllar içinde operatörlerden reaktörün tasarımına nasıl kaydığını ele alıyoruz. Bölümü, itfaiye amiri Vladimir Pravik’in hastaneden eşine yazdığı mektupla kapatıyoruz.
-Hepinize iyi dinlemeler."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 14:23,Gazoz Ağacı (16 Kasım 2026),,92.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439110895",Gazoz Ağacı (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 12:07,Bedia İle Güzel Şeyler (16 Kasım 2026),,92.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-16-kas-m,"tag:soundcloud,2010:tracks/2439065148",Bedia İle Güzel Şeyler (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Radyo Tiyatrosu Dinle,1790143262,54,False,Spreaker,2026-11-16 12:00,Bir Taşla Kaç Kuş - Polisiye Radyo Tiyatrosu,full,32.5,none,,,,,high,rule,,https://www.spreaker.com/episode/bir-tasla-kac-kus-polisiye-radyo-tiyatrosu--69991835,https://api.spreaker.com/episode/69991835,"Bir Taşla Kaç Kuş - Polisiye Radyo Tiyatrosu
+ Gönül Davaları geri dönüyor ve başta istemeyip sonra kafayı taktığımız insanlardan bizi ghostlayan insanlara Bilinç Akışı’nda kalıyoruz! ✨ Öğretmenler Gününüz kutlu olsun tüm öğretmen dinleyicilerim 🫂 Mesleğinize bayılıyorum, sizi seviyorum. ♥️
+ bana yazın, bi dahaki bölümde konuşalım! 💌 👇
+⁠⁠instagram⁠⁠
+⁠⁠substack⁠⁠
+⁠⁠twitter⁠⁠
+⁠⁠youtube⁠"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-24 02:10,Matrax (23 Kasım 2026),,182.7,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/matrax-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443616859",Matrax (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 23:26,"Gezmek Yetmez (23 Kasım 2026) - Sahrap Soysal - Anadolu Sofraları, Yöresel Lezzetler",,48.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gezmek-yetmez-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443532967","Gezmek Yetmez (23 Kasım 2026) - Sahrap Soysal - Anadolu Sofraları, Yöresel Lezzetler by Kafa Radyo"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 23:24,Nihat'la Sivrisinek (23 Kasım 2026),,70.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-sivrisinek-23-kas-m,"tag:soundcloud,2010:tracks/2443531848",Nihat'la Sivrisinek (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 23:23,Zekirdek (23 Kasım 2026),,79.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/zekirdek-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443531422",Zekirdek (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 23:16,Pınarating (23 Kasım 2026),,81.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/p-narating-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443528617",Pınarating (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Medyascope Podcast,1048450387,76,False,Megaphone,2026-11-23 21:00,"""Fon vurgununun başlangıcı 2021'e uzanıyor"" Ramazan Başak krizin başlangıcını anlatıyor | 8. Gün",full,42.2,none,,,,,high,rule,,,c5fdf9d4-e751-11f1-877e-1f7cd135f100,"Sorel Dağıstanlı'nın sorularını yanıtlayan Ramazan Başak, fon vurgunu soruşturmasında neden 2021'e dönülmesi gerektiğini anlattı. Tera Yatırım'ın faaliyetleri, para hareketleri, fon ve halka arz süreçleri ile banka kuruluş izinlerini değerlendiren Başak, soruşturmanın geçmişteki işlemleri ve sorumluluğu bulunan kurumları da kapsaması gerektiğini söyledi. Başak ayrıca 456 bin yatırımcıya yapılan ödemeleri, fon büyüklüğü ile ödenen tutar arasındaki farkı ve yurt dışına çıkarılan paraların geri getirilme ihtimalini değerlendirdi.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Sen o kız değil misin?,1540690454,91,False,Spotify for Creators,2026-11-23 20:54,hayal et ve başarma: deniz gökkanla hasbihal,full,62.2,sponsorship,Terappin,POD20,florentiavillage.com.tr; terappin.com,"Bu bölüm ""Terappin"" hakkında reklam içerir | Florentia Village ve Gate Event Park iş birliğiyle | code POD20",high,rule,disclosure;sponsor_phrase;discount_code;discount;brand_link;tracked_link;paid_utm,https://podcasters.spotify.com/pod/show/simayyilmaz/episodes/hayal-et-ve-baarma-deniz-gkkanla-hasbihal-e3ss0jf,10761e5b-5bf0-4994-89a2-6422cdff856f,"Florentia Village ve Gate Event Park iş birliğiyle gerçekleşen Türkiye’nin en görkemli alışveriş, eğlence ve kış festivali Winter Village sizi bekliyor! 🎄✨ 14 Kasım - 30 Aralık tarihleri arasında ücretsiz girişle Winter Village’ın büyülü dünyasıyla tanışın. Üstelik konserler de ücretsiz! ❤️
+Ücretsiz Davetiye Kodunu Al: ⁠⁠Tıkla⁠⁠
+⁠⁠Gate Event Park⁠ ⁠/ ⁠⁠⁠⁠Flotentia Village ⁠⁠
+*
+Yalnız değilsin. Terappin; zihnin ve bedenin için uzman kadrosuyla bütünsel sağlığında hep yanında.
+✨ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠POD20⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠ kodu ile: İlk ve tekli seanslarında geçerli %20 indirim seni bekliyor.
+Kendine bir iyilik yap, bugün dinlenmeye ve iyileşmeye izin ver.
+⁠⁠⁠⁠⁠⁠⁠@terappin.online⁠⁠⁠⁠⁠⁠⁠
+⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠https://terappin.com/⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠
+*
+Bu bölüm ""⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠Terappin⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠"" hakkında reklam içerir. 
+*
+bu işin en sevdiğim tarafı, bir ağacı büyütüp nihayet meyvesini yemek gibi, sevdiğim/hayranı olduğum insanlarla beni buluşturması. denizle hayranlıktan dostluğa dönüşen ilişkimizi, denizin yaratıcı zihnini ve onunla herhangi bir saniye geçirsem atacağımdan hep emin olduğum kahkahaları sizlerle buluşturduk. iyi dinlemeler ve geçmiş olsun deniz göktaş"
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-23 20:43,'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 23.11.2026,,83.0,none,,,,,high,rule,,https://soundcloud.com/alemfm/zlenecek-bi-ey-de-il-686526978,"tag:soundcloud,2010:tracks/2443363503",'İzlenecek Bi'şey Değil'' Fatih Yıldırım - 23.11.2026
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-23 20:00,Doç. Vahap Coşkun ile söyleşi: YENİ Parti'nin yeni kararı süreci nasıl etkiler?,full,28.5,none,,,,,high,rule,,,9321b2b2-e73d-11f1-9883-5fb5eeec57af,Learn more about your ad choices. Visit megaphone.fm/adchoices
+2026-W48,2026-11,Bay J,1463296820,85,False,Podcastics,2026-11-23 20:00,Dufy`nin Sunduğu Bay J Show - 23 Kasım 2026,full,28.4,none,,,,,high,rule,,,440767,"Dufy`nin Sunduğu Bay J Show - 23 Kasım 2026
+This podcast is hosted by Podcastics, the easiest platform to create and publish your podcast."
+2026-W48,2026-11,Mesut Süre ile Rabarba,1215226167,3,True,Omny Studio,2026-11-23 18:00,Rabarba 1658: Tayfun Biçer ve Şaziye Çetinkaya,full,44.9,none,,,,,high,rule,,https://omny.fm/shows/mesut-sure-ile-rabarba/rabarba-1658-tayfun-bi-er-ve-aziye-etinkaya,d3eecb95-7ff8-41e5-bdad-b50b00edd96f,Hangi ikili arasında gerginlik olur? Mesut Süre ile Rabarba'nın bu akşamki konukları Tayfun Biçer ile Şaziye Çetinkaya.
+2026-W48,2026-11,Nereden Başlasam?,1492610430,22,False,Simplecast,2026-11-23 16:57,Şamanizm,full,36.9,none,,,,,high,rule,,https://nereden-baslasam.simplecast.com/episodes/amanizm-TbV03s_T,c25dfc51-2e61-4165-84d9-19c8e4cbd9d2,Nereden Başlasam'ın bu bölümünde konu Şamanizm. Mirgün Cabas ve Can Kozanoğlu'nun konuğu Özge Uysal.
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-23 15:02,YENİ Parti sürecin neresinde? | Fon krizi sürüyor | Hafta Başı,full,46.5,none,,,,,high,rule,,,b872ad94-e735-11f1-b793-9f8ce1edd658,"Hafta Başı programında Kadri Gürsel ve Ruşen Çakır, YENİ Parti’nin siyasi pozisyonunu ve giderek büyüyen fon krizini değerlendiriyor.
+Learn more about your ad choices. Visit megaphone.fm/adchoices"
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 14:09,Gazoz Ağacı (23 Kasım 2026),,91.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/gazoz-a-ac-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443118988",Gazoz Ağacı (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-23 13:28,Aposto Kiosk | COP31: Bayram Öztürk,full,15.2,none,,,,,high,rule,,,a6fe0ee4-e728-11f1-9c31-cbf240107743,"COP31 kapsamında Aposto Kiosk’ta ağırladığımız TÜDAV Yönetim Kurulu Başkanı Bayram Öztürk ile iklim değişikliğinin denizlerimiz üzerindeki etkilerini ve deniz ekosistemlerini korumanın yollarını konuştuk.
+Öztürk, bir zamanlar 20 metre derinliği görülebilen Marmara Denizi’nde bugün beş metrede görüşün kaybolduğunu, Karadeniz’de balon balığı görülmeye başladığını vurguluyor.
+Ona göre denizleri yalnızca balık deposu olarak görmekten vazgeçmek ve bilimsel izleme çalışmalarını yaygınlaştırmak artık şart."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 12:28,Bedia İle Güzel Şeyler (23 Kasım 2026),,90.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/bedia-le-g-zel-eyler-23-kas-m,"tag:soundcloud,2010:tracks/2443086651",Bedia İle Güzel Şeyler (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Radyo Tiyatrosu Dinle,1790143262,37,False,Spreaker,2026-11-23 12:00,Bir Mavi Kuştu O - Aile Radyo Tiyatrosu,full,50.7,none,,,,,high,rule,,https://www.spreaker.com/episode/bir-mavi-kustu-o-aile-radyo-tiyatrosu--69991842,https://api.spreaker.com/episode/69991842,"Bir Mavi Kuştu O - Aile Radyo Tiyatrosu
 Become a supporter of this podcast: https://www.spreaker.com/podcast/radyo-tiyatrosu-dinle--6482101/support."
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-16 10:49,YENİ Parti CHP'nin gölgesinden ne zaman ve nasıl kurtulacak? | Ruşen Çakır yorumluyor,full,17.4,none,,,,,high,rule,,,4f1f4008-e192-11f1-9f26-a7be6d283fe4,"Ruşen Çakır, YENİ Parti’nin CHP’nin gölgesinden nasıl kurtulabileceğini, nasıl yeni bir siyasi kimlik oluşturabileceğini ve iktidara alternatif olma potansiyelini değerlendiriyor.
+2026-W48,2026-11,Aposto Altı Otuz,1488399831,73,False,Megaphone,2026-11-23 11:45,"Sonuçsuz COP31, basın yürüyüşü | 23 Kasım 2026",full,6.3,sponsorship,Burgan Bank ON Dijital,,,Bu bölüm ON Dijital hakkında reklam içermektedir,high,rule,disclosure,,44beb84a-e71a-11f1-a9fd-530f40fb8140,"Antalya’da düzenlenen COP31'de fosil yakıtlardan çıkış taahhüdü dahi içermeyen karar metninde uzlaşı sağlanamadı. İstanbul’da medya ve gazeteciler üzerindeki baskılara karşı yapılan yürüyüşe binlerce kişi katıldı.
+Bu bölüm ON Dijital hakkında reklam içermektedir. ON Dijital, Nil Karaibrahimgil’in “Resmen Aşığım” şarkısının eşlik ettiği yeni kampanyasında bankacılıktaki küçük ayrıntıları birer aşk sebebi olarak sıralıyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
+2026-W48,2026-11,Yardım ve Yataklık,1877888665,26,False,Spotify for Creators,2026-11-23 11:16,28 - Yalan Yuva Yapmış: Paolo Macchiarini (Part 1),full,66.8,self_promo,,,,,high,rule,,https://podcasters.spotify.com/pod/show/nil-alkazar/episodes/28---Yalan-Yuva-Yapm-Paolo-Macchiarini-Part-1-e3srvav,3fcaad87-17c8-49e3-8de3-bf9a20d967cc,"Paolo Macchiarini, tıbbın en büyük problemlerinden birini çözdüğünü söylüyordu: İnsanlar artık organ beklerken ölmek zorunda değildi. Çünkü bu organların laboratuvarda yenileri üretilebilirdi.
+Dünyanın en saygın tıp kurumlarından Karolinska ona kapılarını açtı. Medya onu “süper cerrah” olarak tanıttı. Hastalar, başka doktorların veremediği umudu onda buldu. İçlerinden biri de Türkiye’den İsveç’e kendi ayaklarıyla giden Yeşim Çetir’di.
+Aynı yıllarda NBC yapımcısı Benita Alexander, Macchiarini hakkında bir televizyon programı hazırlamaya başladı. Röportaj için tanıştığı dünyanın en ünlü cerrahlarından biri, kısa süre sonra hayatının aşkına dönüştü. Papa’nın özel doktoru olduğunu, devlet başkanlarını tedavi ettiğini söylüyor, Benita’ya kendini bir peri masalının içinde yaşıyormuş gibi hissettiriyordu.
+Ama Macchiarini’nin hastaları birer birer ağır komplikasyonlar yaşamaya ve ölmeye başladılar. “Başarılı” diye anlatılan ameliyatların arkasından bambaşka hikayeler çıkıyor, Karolinska’daki bazı doktorlar ise çok daha temel bir sorunun peşine düşüyordu:
+Bu deneysel ameliyatların işe yaradığına dair gerçekten herhangi bir kanıt var mıydı?
+İki bölümlük Paolo Macchiarini dosyasının ilk bölümünde, plastik soluk borularını, kaybedilen hastaları, Yeşim Çetir’in korkunç mücadelesini, Benita Alexander’ın inanılmaz aşk hikayesini ve dünyanın en prestijli kurumlarından birinin içinde büyüyen şüpheyi anlatıyoruz.
+Çünkü bazen büyük bir yalana inanmak için saf olmanız gerekmez.
+Karşınızdaki insanın yeterince büyük bir otoriteye sahip olması yeterlidir.
+Yardım ve Yataklık, tarihe damga vurmuş gerçek suç hikayelerine, multidisipliner bir bakış açısıyla bakıyor. Dosyaları kusursuz bir kronolojide anlatmanın yanında, dinleyici deneyiminin en üst seviyede olacağı şekilde düzenliyor. Hikayelerin sosyolojik, psikolojik, felsefi yansımalarını gerçek dünyada uygulanabilecek pratiklikte ele alıyor. Derin araştırmayla dinleyicinin her dosya ile ilgili eksiksiz bilgi sahibi olmasına özen gösteriyor. 
+★ Bu podcast’i Patreon üzerinden destekleyebilirsiniz ★
+📌Yardım ve Yataklık’ı en sevdiğiniz podcast platformlarında takip edin: Yeni bölümlerden hemen haberdar olun.
+Instagram instagram.com/yardimveyataklik
+İletişim: yardimveyataklik@gmail.com 
+Bizi Apple Podcasts’te değerlendirirseniz çok mutlu oluruz.
+Sound production by: Alper Ka."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 09:57,Güçlü Bakış (23 Kasım 2026),,38.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443048059",Güçlü Bakış (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 09:43,Nihat'la Muhabbet (23 Kasım 2026),,78.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-23-kas-m-2026,"tag:soundcloud,2010:tracks/2443044636",Nihat'la Muhabbet (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 09:27,Günlük Update (23 Kasım 2026),,4.8,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-23-kas-m-2026,"tag:soundcloud,2010:tracks/2440435503",Günlük Update (23 Kasım 2026) by Kafa Radyo
+2026-W48,2026-11,Alem FM,1469176033,30,False,SoundCloud,2026-11-23 09:06,''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 23.11.2026,,84.4,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-669421911,"tag:soundcloud,2010:tracks/2443036947",''Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 23.11.2026
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-23 07:30,YENİ Parti ile DEM Parti: Yollar iyice ayrılıyor mu?,full,17.1,none,,,,,high,rule,,,624867ac-e6bc-11f1-be15-7fb57fe5a4c0,"Ruşen Çakır, Yeni Parti’nin çözüm süreci izleme komisyonundan çekilme kararını, DEM Parti ile ilişkilerini ve Kürt hareketinin bu karar karşısındaki tutumunu değerlendiriyor. Çakır, kararın parti yönetiminden ziyade Özgür Özel ve yakın çevresi tarafından alındığına dikkat çekerken, iktidarın muhalefet üzerindeki baskısı, Devlet Bahçeli’den beklenen adımların atılmaması ve Kürt hareketinin ana muhalefetle ilişkilerinde yaşadığı sorunları ele alıyor.
+YENİ Parti’nin süreçten çekilmesinin ardından DEM Parti ve Abdullah Öcalan’ın nasıl bir tutum alacağı, partinin yeniden sürece dahil edilip edilmeyeceği ve siyasi dengelerin nasıl değişeceği yayının öne çıkan başlıkları arasında.
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Ruşen Çakır,1663758146,62,False,Megaphone,2026-11-16 10:46,Kurultay izlenimleri: Geçmiş ve gelecek arasındaki YENİ Parti | Ruşen Çakır yorumluyor,full,17.3,none,,,,,high,rule,,,c74b41cc-e191-11f1-8f6d-efac5391c57e,"Medyascope Yayın Yönetmeni Ruşen Çakır, YENİ Parti’nin Ankara’daki kuruluş kurultayında CHP’ye ve geçmişe yapılan göndermelerin öne çıktığını söyledi. Çakır, Ekrem İmamoğlu’nun yapay zekâyla canlandırılan mesajını Özgür Özel’in konuşmasından daha önemli bulduğunu belirterek partinin artık güven inşa eden bir siyasete geçmesi gerektiğini vurguladı. 
+2026-W48,2026-11,Keyfimin Kahyaları,1575125670,77,False,Buzzsprout,2026-11-23 07:00,212 Babalar Ve Oğullar,full,20.0,none,,,,,high,rule,,,Buzzsprout-19940143,"Sağlam, köşeli ve duru bir ilişki baba ve oğul... Zaman zaman alevlenen bu birlikteliğin şifrelerini inceliyoruz."
+2026-W48,2026-11,Yemekte Bile Yemek Konuşuyoruz,1732921810,83,False,Simplecast,2026-11-23 06:45,54. Bölüm - Lezzetli Sinop,full,47.0,none,,,,,high,rule,,https://yemekte-bile-yemek-konusuyoruz.simplecast.com/episodes/54-bolum-lezzetli-sinop-LTJvaPFs,fa9266cf-dccb-4734-ae3d-2e883fe4cb4c,"Lakerda nedir, Sinop'ta neden bu kadar çok yapılır? Torik lakerdası mı daha iyi, palamut lakerdası mı? 54. bölümde Sinop Lakerda Festivali'nden döndük. İstanbul'a iner inmez de Kemerburgaz Kardeşler Lokantası'nda bir ""çıplak tarzan"" söyledik.
+Sinop'un doğasını, insanların birbirine duyduğu güveni ve ""Buyurun, bir tadın"" alışkanlığını konuşuyoruz. Ergun'la Çangal Ormanı'nda öğrendiğimiz soymuğu başka bir podcast'te duyacağınızı sanmıyoruz. Sepetten sıcak simit, sıcak çekirdek, nokul ve Sinop mantısı da masada, çünkü buranın halkı sıcak olmazsa yemez.
+Sinopale'de Gerze horozuyla Hacıkadın tavuğunun hikâyesini, festivalde de lakerda yarışmasının kör tadımını ve yerel festivallerin sponsor ihtiyacını konuşuyoruz. Sonra Kırpık'tan Yediveren'e Sinop'un el emeğine uğruyoruz.
+Sinop rehberi ve palamut tablosu: sinanhamamsarilar.com
+BÖLÜMLER
+00:00 Giriş
+00:45 Kemerburgaz Kardeşler Lokantası ve ""çıplak tarzan""
+02:58 Neden Sinop?
+04:30 Güven ve tattırma kültürü
+06:17 Sinop'un doğası
+07:48 Ergun, Çangal Ormanı ve soymuk
+09:34 Yalı Kahvesi
+13:35 ""Buranın halkı sıcak olmazsa yemez""
+14:42 Nokul
+20:01 Sinop mantısı
+22:32 Ceviz, kestane ve Şekerci Mehmet Gürbüz
+25:06 Gerze horozu ve Hacıkadın tavuğu
+25:50 Sinopale
+28:42 Lakerda nedir, neden Sinop'ta?
+31:15 Torik lakerdası mı, palamut lakerdası mı?
+32:20 Gelecek bölüm: Anadolu'da saklama yöntemleri
+33:07 Lakerda Festivali ve Helesa
+36:38 Kadın Balıkçılar
+37:22 Coğrafi işaret ve lakerda yarışması
+39:25 Sinop Cezaevi
+41:11 Kırpık, yerel üretim ve sponsorluk
+42:33 Kör tadım, jüri ve kazanan
+44:19 Bonus: Yediveren
+Instagram: @YemekteBileYemekKonusuyoruz
+YouTube: @YemekteBileYemekKonusuyoruz
+İnternet Sitesi: www.yemektebileyemekkonusuyoruz.com
+Eposta: bilgi@yemektebileyemekkonusuyoruz.com"
+2026-W48,2026-11,Barış Özcan ile 111 Hz,1574497387,6,False,Podbean,2026-11-23 06:00,263 - Kuşlar Göç Ederken Ne Hisseder?,full,31.5,none,,,,,high,rule,,https://barisozcan111hz.podbean.com/e/263-kuslar-goc-ederken-ne-hisseder/,b89c3e64-e6c9-11f1-927f-13df6794ebd0,"Saatlerce, günlerce hatta aylarca karaya inmeden uçan bir kuş... Altında okyanus, önünde uçsuz bucaksız bir yol... Ne hissediyor? Korku mu, acı mı, karşı konulamaz bir gitme arzusu mu? Gökyüzü bu sefer, göründüğünden daha yakın. 
+Sunan: Barış ÖzcanYapımcı: Podbee MediaTüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com’dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
+2026-W48,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-23 01:17,Buyurun Konuşalım (22 Kasım 2026) - Kararsızlıklar,,120.6,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/buyurun-konu-al-m-22-kas-m,"tag:soundcloud,2010:tracks/2442880815",Buyurun Konuşalım (22 Kasım 2026) - Kararsızlıklar by Kafa Radyo
+2026-W48,2026-11,Ruşen Çakır,1663758146,56,False,Megaphone,2026-11-23 00:33,Ekrem İmamoğlu ile Mansur Yavaş farkı,full,16.2,none,,,,,high,rule,,,4b85fed0-e6bc-11f1-b16a-233041acd847,"Medyascope Yayın Yönetmeni Ruşen Çakır, Ankara Büyükşehir Belediye Başkanı Mansur Yavaş'ın Ekrem İmamoğlu'na gelen siyasi yasakla ilgili soruyu yanıtsız bırakmasını değerlendirdi. Çakır, Yavaş'ın siyasi konulardan uzak durarak kendini korumayı öncelediğini, İmamoğlu'nun ise cezaevinden konuşmayı sürdürdüğünü söyledi. 
 Learn more about your ad choices. Visit megaphone.fm/adchoices"
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 09:59,Güçlü Bakış (16 Kasım 2026),,44.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-l-bak-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439032685",Güçlü Bakış (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 09:46,Nihat'la Muhabbet (16 Kasım 2026),,74.9,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/nihatla-muhabbet-16-kas-m-2026,"tag:soundcloud,2010:tracks/2439029814",Nihat'la Muhabbet (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Alem FM,1469176033,27,False,SoundCloud,2026-11-16 09:16,'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 16.11.2026,,88.3,none,,,,,high,rule,,https://soundcloud.com/alemfm/kafa-a-an-uzman-168022626,"tag:soundcloud,2010:tracks/2439020412",'Kafa Açan Uzman'' Fatih Yıldırım Umut Bezgin - 16.11.2026
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 09:00,Günlük Update (16 Kasım 2026),,4.0,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/g-nl-k-update-16-kas-m-2026,"tag:soundcloud,2010:tracks/2435456571",Günlük Update (16 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Keyfimin Kahyaları,1575125670,69,False,Buzzsprout,2026-11-16 07:00,211 Hedefler Ve Hedefsizlik,full,18.8,none,,,,,high,rule,,,Buzzsprout-19940142,"Hedefi olmayan veya ona doğru koşmayan insanların garipsendiği bu çağda, tembellikle suçlanıyor olabiliriz. Bakalın gerçekten hedeflere ihtiyacımız var mıymış?"
-2026-W47,2026-11,Aposto Altı Otuz,1488399831,71,False,Megaphone,2026-11-16 06:30,"Yemen’de çekilme, yeni PM | 16 Kasım 2026",full,6.6,sponsorship,Volvo,,volvocars.com,Bu bölüm Volvo hakkında reklam içermektedir,high,rule,disclosure;brand_link,,d5c8a506-e14a-11f1-a214-8fb675489e12,"Yemen’de Suudi Arabistan destekli hükümet güçleri Babülmendep çevresinden çekildi. Kurultayını tamamlayan Yeni Parti 160 kişilik PM ve 15 kişilik YDK listelerini belirledi.
-Bu bölüm Volvo hakkında reklam içermektedir. Tamamen elektrikli Volvo ES90, sedanın zarafetini, fastback’in sürüş konforunu ve SUV’lerden ilham alan geniş yaşam alanını bir araya getirerek kendi sınıfını yaratıyor. Ayrıntılı bilgiye buradan ulaşabilirsiniz."
-2026-W47,2026-11,mecbur muyum?,1825037195,58,False,Megaphone,2026-11-16 06:00,normal olmaya mecbur muyum? | Konuk: Paveru Hakase,full,46.8,none,,,,,high,rule,,,abd726a8-e0f7-11f1-a17c-f7065169c6e5,"Normal dediğimiz şey aslında kimin normali? Herkesin anladığı şakayı yapmak mı daha zor, yoksa yalnızca on kişinin güldüğü niş şakayı yapmak mı?
-Mecbur muyum’un bu bölümünde komedi içerikleriyle tanınan Paveru Hakase ile weirdo olmayı, otoriteyle kavgayı ve taklidin mizahtaki yerini konuşuyoruz.
-Bu bölümde:
- (00:00) Donald Trump’ın İlk Türkçe Röportajı
- (02:05) Dersten Atılan Öğrenci
- (05:26) Amerikan Rüyası, Kutuplaşma ve New York
- (13:26) Weirdo Olmak Yaratıcılığı Besler mi?
- (21:56) Larry David ve Cem Yılmaz
- (24:22) Taklit Düşük Mizah mı?
- (29:02) Çin TikTok’u ve Komünist Parti Marşları
- (31:21) Herkesin Anladığı Şaka mı, Niş Şaka mı?
- (32:38) 2010'ların İnterneti Neden Daha Eğlenceliydi?
- (35:42) Şebeklik, Yaş Almak ve Oyunu Unutan Dünya
-Yaratıcı: Ezgi Emel
-Konuk: Paveru Hakase
-Yapımcı: Podbee Media
-Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com'dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
-2026-W47,2026-11,Ben Okurum,1498214017,66,False,Simplecast,2026-11-16 06:00,Taşların Anlattığı,full,80.3,none,,,,,high,rule,,https://ben-okurum.simplecast.com/episodes/talarn-anlatt-9a1H4QX1,c1d74f6e-d8ba-4623-8244-f410067247fd,"Yas, insan olmanın farklı halleri, travmalarla başa çıkmak, masumiyetin kaybı, normallik nedir sorusu… Etkili, şiirsel ve derin bir metinle geliyor Ben Okurum’un yeni bölümü. Yine… Deniz Yüce Başarır, Fransız yazar Clara Dupont-Monod’nun Taşların Anlattığı adlı eserini, dramaturg akademisyen Sündüz Haşar ile konuşuyor. Bize avludaki taşların anlattığı bu hüzünlü ama umutlu hikâye yüreğinize dokunacak. Başarır’ın sesinden hayat bulan bölümleri dinlemek de size okumaya heveslendirecek. Tabii henüz okumadıysanız…"
-2026-W47,2026-11,Barış Özcan ile 111 Hz,1574497387,7,False,Megaphone,2026-11-16 06:00,"262 - Saat Kaç, Neredeyiz?",full,34.2,none,,,,,high,rule,,,3131d84a-e083-11f1-9e5c-2f14753083fd,"Telefonumuz nerede olduğumuzu bulmak için neden saate bakıyor? Bu bölümde 1707'de kendi kıyısında batan bir İngiliz donanmasından başımızın üstündeki GPS uydularına uzanarak, zamanı ölçmenin yerimizi bulmakla nasıl aslında aynı soruya dönüştüğünü araştırıyoruz.
-Bu bölümde:
-(00:00) Telefonunuz Yerinizi Nereden Biliyor?
-(03:43) Batıktan Çıkan Takvim Makinesi
-(06:47) Su Song'un Su Saati
-(08:37) Boylam Derdi
-(12:09) 20 Bin Sterlinlik Ödül ve John Harrison
-(16:28) Harrison Ödül Kuruluna Karşı
-(20:26) Sarkaçtan Atom Saatine
-(26:24) Başımızın Üstündeki Saat Kuleleri
-Sunan: Barış Özcan
-Yapımcı: Podbee Media
-Tüm bölümler, videolar ve daha fazlasına Podbee App ve podbee.com’dan ücretsiz olarak ulaşabilirsiniz. Bu bölüm reklam ve sponsorluk içerebilir."
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 02:11,Radyodaki Adam (15 Kasım 2026),,108.4,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/radyodaki-adam-15-kas-m-2026,"tag:soundcloud,2010:tracks/2438896584",Radyodaki Adam (15 Kasım 2026) by Kafa Radyo
-2026-W47,2026-11,Kafa Radyo Podcast,1549915444,11,False,SoundCloud,2026-11-16 01:49,Buyurun Konuşalım (15 Kasım 2026),,117.3,none,,,,,high,rule,,https://soundcloud.com/radyolandpodcast/buyurun-konu-al-m-15-kas-m,"tag:soundcloud,2010:tracks/2438889870",Buyurun Konuşalım (15 Kasım 2026) by Kafa Radyo
