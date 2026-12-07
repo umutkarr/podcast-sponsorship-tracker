@@ -1,101 +1,101 @@
 ﻿rank,show,apple_id,publisher,is_karnaval,included,language,host_platform,fetch_status,episodes,sponsored_episodes,sponsored_share,top_brands,last_episode,feed_url
-1,Meksika Açmazı,1585156719,Karnaval,True,True,tr,Omny Studio,ok,6,0,0.0,,2026-11-26T06:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/bfc2b445-eb3b-4241-b228-ad950098be04/fa5fa5d2-e117-4161-8c59-ad95009915be/podcast.rss
-2,Ortamlarda Satılacak Bilgi,1549686147,Podcast BPT,False,True,tr,Spotify for Creators,ok,8,8,1.0,Terappin (3); Cambly (2); Selpak (1); Divanev (1); Listerine (1),2026-11-30T05:00,https://anchor.fm/s/44a38a74/podcast/rss
-3,Mesut Süre ile Rabarba,1215226167,Karnaval,True,True,tr,Omny Studio,ok,26,0,0.0,,2026-11-27T18:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/704b1c8d-de3e-4d26-8014-acdb0162a860/2040065e-8381-4a55-8971-acdb0162a86c/podcast.rss
-4,Merdiven Altı Terapi,1497612287,Deniz Dülgeroğlu,False,True,tr,Spotify for Creators,ok,8,8,1.0,Hiwell (6); PratikDepo (1); Obilet (1),2026-11-24T19:03,https://anchor.fm/s/136c3d5c/podcast/rss
-5,Karanlık Dosyalar,1628093166,Podbee Media,False,True,tr,Megaphone,ok,10,0,0.0,,2026-11-25T06:00,https://feeds.megaphone.fm/PM8841261106
-6,Barış Özcan ile 111 Hz,1574497387,Podbee Media,False,True,tr,Podbean,ok,10,0,0.0,,2026-11-30T06:00,https://feed.podbean.com/barisozcan111hz/feed.xml
-7,Kendine İyi Davran,1214693100,Beyhan Budak,False,True,tr,,ok,8,0,0.0,,2026-11-15T15:45,https://anchor.fm/s/11701bb1c/podcast/rss
-8,Hiçbir Şey Tesadüf Değil,1706127479,Podbee Media,False,True,tr,Podbean,ok,10,0,0.0,,2026-11-26T17:44,https://feed.podbean.com/hicbirseytesadufdegil/feed.xml
-9,Anlatanadam'la Aikido,1868371788,Karnaval,True,True,tr,Omny Studio,ok,9,0,0.0,,2026-11-24T07:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/6a61f94d-17a3-4068-8614-b3d000c5afe5/457a3b1d-ff0a-48de-b309-b3d000c5b421/podcast.rss
-10,Tarihte Acaib ve Garaib,1835433878,Podbee Media,False,True,tr,Megaphone,ok,10,1,0.1,Yapı Kredi World (1),2026-11-24T06:00,https://feeds.megaphone.fm/PM2572913684
-11,Kafa Radyo Podcast,1549915444,Kafa Radyo,False,True,tr,SoundCloud,ok,488,0,0.0,,2026-11-30T09:00,https://feeds.soundcloud.com/users/soundcloud:users:544570506/sounds.rss
-12,O Tarz Mı?,1332079636,otarzmi,False,True,tr,,ok,0,0,,,2025-12-06T21:00,https://rss.buzzsprout.com/794573.rss
-13,Varyete,1584852905,Varyete,False,True,tr,,ok,0,0,,,2025-08-26T07:00,https://anchor.fm/s/6aa4a3ac/podcast/rss
-14,Fularsız Entellik,1471554610,Podbee Media,False,True,tr,Megaphone,ok,4,4,1.0,(unnamed) (2); Zürich Sigorta Grubu (1); Mercedes-AMG GT (1),2026-11-29T20:00,https://feeds.megaphone.fm/PM5261345791
-15,Bir Aile Meselesi,1704825148,Bir Aile Meselesi,False,True,tr,RSS.com,ok,9,0,0.0,,2026-11-27T17:34,https://media.rss.com/biailemeselesi/feed.xml
-16,6 Minute English,262026947,BBC Radio,False,False,en,,ok,0,0,,,2026-11-26T12:31,https://podcasts.files.bbci.co.uk/p02pc9tn.rss
-17,Terapist Koltuğu,1688381218,Merve Başibüyük,False,True,tr,Spotify for Creators,ok,5,0,0.0,,2026-11-29T13:00,https://anchor.fm/s/1047fb3f4/podcast/rss
-18,Aragaz - Metro FM,1083157766,Karnaval,True,True,tr,,ok,0,0,,,2021-05-31T10:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/f13cf1e3-b10c-4bd4-9a73-acda009e4ad9/d7b8283d-7b1c-4e3b-a7a0-acda009e4af0/podcast.rss
-19,Anlatamadım,1605122329,Karnaval,True,True,tr,,ok,0,0,,,2025-12-31T20:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/00b2fedd-e33f-4b4f-bb4c-ae1c00c8b6dd/8425ddd8-cc1c-4924-b379-ae1c00c919f0/podcast.rss
-20,Aklımda Kalanlar,1680144770,Aklımda Kalanlar,False,True,tr,,ok,4,0,0.0,,2026-11-22T16:39,https://anchor.fm/s/dda298dc/podcast/rss
-21,声动早咖啡,1573189055,声动活泼,False,False,zh-cn,,ok,0,0,,,2026-11-30T02:00,https://www.ximalaya.com/album/51076156.xml
-22,Nereden Başlasam?,1492610430,Storytel,False,True,tr,Simplecast,ok,5,0,0.0,,2026-11-23T16:57,https://feeds.simplecast.com/xC_TUvmu
-23,Bu Mu Yani?,1474085607,BMY Medya,False,True,tr,Spotify for Creators,ok,8,8,1.0,Akbank (4); Build Your Store (2); Hiwell (2),2026-11-24T18:08,https://anchor.fm/s/4e883d8c/podcast/rss
-24,Biraz Konuşabilir miyiz?,1532718489,Biraz Konusabilir miyiz?,False,True,tr,,ok,0,0,,,2025-03-13T06:00,https://anchor.fm/s/37c8ef88/podcast/rss
-25,Global News Podcast,135067274,BBC World Service,False,False,en,,ok,0,0,,,2026-11-30T08:26,https://podcasts.files.bbci.co.uk/p02nq0gn.rss
-26,Yardım ve Yataklık,1877888665,Nil Alkazar,False,True,tr,Spotify for Creators,ok,9,0,0.0,,2026-11-26T17:10,https://anchor.fm/s/10f2d6a08/podcast/rss
-27,Yoldayız Geliyor Musun?,1388986371,Ece Targıt Günşiray,False,True,tr,Spotify for Creators,ok,3,3,1.0,Hiwell (2); Axess (1),2026-11-24T13:30,https://anchor.fm/s/6eb7e6ac/podcast/rss
-28,Burda Olan Burda Kalır,1493643223,Zafer Algöz Can Yılmaz,False,True,tr,,ok,0,0,,,2026-06-13T19:00,https://feeds.soundcloud.com/users/soundcloud:users:732708709/sounds.rss
-29,İnancın Yolculuğu,6800331124,Podbee Media,False,True,en,Megaphone,ok,10,0,0.0,,2026-11-27T06:00,https://feeds.megaphone.fm/PM6199782098
-30,Alem FM,1469176033,Alem FM,False,True,tr,SoundCloud,ok,168,0,0.0,,2026-11-27T20:44,https://feeds.soundcloud.com/users/soundcloud:users:209435722/sounds.rss
-31,Живой Гвоздь,1616175210,Живой Гвоздь,False,False,ru,,ok,0,0,,,2026-11-28T21:58,https://cloud.mave.digital/41353
-32,All Ears English Podcast,751574016,Lindsay McMahon and Michelle Kaplan,False,False,en,Megaphone,ok,0,0,,,2026-11-28T09:00,https://feeds.megaphone.fm/allearsenglish
-33,Yakın İlişkiler,1536928728,Podbee Media,False,True,tr,Podbean,ok,10,4,0.4,Molfix Tatlı Rüyalar (3); Hiwell (1),2026-11-29T09:00,https://feed.podbean.com/yakiniliskiler/feed.xml
-34,Radyo Tiyatrosu,1529414646,NTVRadyo,False,True,tr,,ok,8,0,0.0,,2026-11-21T13:37,https://feeds.podcastics.com/podcastics/podcasts/rss/892_83aa7db2607199131fa6b5f648492d63.rss
-35,Vaiz Fatma Bayram ile Sohbetler,1492721847,Fatma Bayram,False,True,tr,Spotify for Creators,ok,9,0,0.0,,2026-11-29T08:28,https://anchor.fm/s/11cc4ce4/podcast/rss
-36,Ne Biliyor Us?,1751347889,Podcast BPT,False,True,tr,,ok,4,0,0.0,,2026-11-07T06:00,https://rss.buzzsprout.com/2399610.rss
-37,Radyo Tiyatrosu Dinle,1790143262,Radyo Tiyatrosu Dinle,False,True,tr,Spreaker,ok,70,0,0.0,,2026-11-29T12:00,https://www.spreaker.com/show/6482101/episodes/feed
-38,Geri Dönüyoruz,1620888410,"Socrates Dergi, Mahir Ünsal Eriş, Töre Sivrioğlu",False,True,tr,,ok,0,0,,,2025-07-21T15:46,https://feeds.transistor.fm/geri-donuyoruz
-39,Ezgi'nin İzleri - Çocuk Hikâyeleri,1742425224,Karnaval,True,True,tr,,ok,7,0,0.0,,2026-11-20T08:31,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/6356c72f-8dde-4bdb-b1c7-b45e00c6b756/d329cdb2-3dbd-48f2-913e-b45e00c6b776/podcast.rss
-40,Podcastia Maceraları 1.0,1457178453,otarzmi,False,True,tr,,ok,0,0,,,2022-08-12T20:00,https://rss.buzzsprout.com/271147.rss
-41,Dr. Gulec Radio,1758149415,Podbee Media,False,True,tr,Podbean,ok,2,1,0.5,Vodafone (1),2026-11-26T18:19,https://feed.podbean.com/drgulec/feed.xml
-42,Psikopatika,1677982535,Podbee Media,False,True,tr,,ok,0,0,,,2026-05-11T17:56,https://feeds.megaphone.fm/PM4224862142
-43,Эхо Москвы,300172145,Feed Master by Umputun,False,False,ru-ru,,ok,0,0,,,2026-11-30T07:18,https://feedmaster.umputun.com/rss/echo-msk
-44,Uyku Hikayeleri,1496163806,Uyku Hikayeleri,False,True,tr,,ok,3,0,0.0,,2026-10-29T18:41,https://anchor.fm/s/12f8efc8/podcast/rss
-45,‌BPLUS بی‌پلاس پادکست فارسی خلاصه کتاب,1378125252,Ali Bandari,False,False,fa,Acast,ok,0,0,,,2026-11-29T09:47,https://feeds.acast.com/public/shows/65417dfc6143f1001280fb90
-46,KALT'ın Podcast'i,1446627089,KALT,False,True,tr,,ok,2,0,0.0,,2026-11-13T14:00,https://anchor.fm/s/7cd3910/podcast/rss
-47,凹凸电波,1455784513,凹凸电波,False,False,zh-cn,,ok,0,0,,,2026-11-23T15:00,http://www.ximalaya.com/album/19206382.xml
-48,Bildiğin Kadarıyla,1730014688,Karnaval,True,True,tr,Omny Studio,ok,7,0,0.0,,2026-11-26T10:28,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/9b190b9d-ed9d-428c-831f-b11100b55a63/55c0caf6-a34f-48d1-8151-b11100b80a4f/podcast.rss
-49,TED Talks Daily,160904630,TED,False,False,en,Acast,ok,0,0,,,2026-11-29T12:00,https://feeds.acast.com/public/shows/67587e77c705e441797aff96
-50,Nasıl Olunur,1458003492,Storytel,False,True,tr,,ok,0,0,,,2025-11-14T06:00,https://feeds.simplecast.com/TRRbx_5C
-51,Psikiyatri ve Duvarın Ardı,1491607990,Uzm. Dr. Cengiz Arca,False,True,tr,Spotify for Creators,ok,8,0,0.0,,2026-11-27T19:00,https://anchor.fm/s/1171687b8/podcast/rss
-52,mecbur muyum?,1825037195,Podbee Media,False,True,tr,Megaphone,ok,10,2,0.2,Bonus Cool (1); Vodafone (1),2026-11-30T06:00,https://feeds.megaphone.fm/mecburmuyum
-53,True Crime: Meçhule Giden Gemi,1557323525,Karnaval,True,True,tr,Omny Studio,ok,10,0,0.0,,2026-11-26T07:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/9d9f5547-907e-4fc5-b6f2-b4b2008d359c/ca884d2c-070c-4d6d-be4a-b4b2008d35af/podcast.rss
-54,Luke's ENGLISH Podcast - Learn British English with Luke Thompson,312059190,Luke Thompson,False,False,en,,ok,0,0,,,2026-11-20T11:29,https://feeds.acast.com/public/shows/62b0ada25c7ea10012f541cb
-55,Konuşulacak Çok Şey Var!,1594387960,Zeynep Hantik - Podcast BPT,False,True,tr,,ok,1,1,1.0,Terappin (1),2026-11-13T06:00,https://anchor.fm/s/1e8ed424/podcast/rss
-56,Ruşen Çakır,1663758146,Medyascope: Ruşen Çakır | Poddict,False,True,tr,Megaphone,ok,139,0,0.0,,2026-11-28T14:00,https://feeds.megaphone.fm/rusen-cakir
-57,Easy German: Learn German with native speakers | Deutsch lernen mit Muttersprachlern,1482297423,"Cari, Manuel und das Team von Easy German",False,False,de,,ok,0,0,,,2026-11-28T21:00,https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml
-58,Haddini Aşan Yaşam Rehberi,1732994227,Podbee Media,False,True,tr,,ok,0,0,,,2026-07-30T12:05,https://feeds.megaphone.fm/PM1235067202
-59,Portal ile Yansıma,1716990672,Podcast BPT,False,True,tr,,ok,2,2,1.0,Terappin (2),2026-10-26T17:44,https://anchor.fm/s/ec63611c/podcast/rss
-60,Bunu ben de yaparım,1481411433,Storytel,False,True,tr,,ok,0,0,,,2023-11-02T06:00,https://feeds.simplecast.com/3oknuZQy
-61,Bilinç Akışı Podcast,1756482382,Podcast BPT,False,True,tr,Spotify for Creators,ok,11,10,0.909,Terappin (10); Florentia Village (6); Gate Event Park (6),2026-11-26T05:00,https://anchor.fm/s/e6f08a34/podcast/rss
-62,Learning Easy English,1742967932,BBC,False,False,en,,ok,0,0,,,2026-11-27T12:27,https://podcasts.files.bbci.co.uk/p0hsrwv5.rss
-63,Yeni Haller,1499387598,Wand Media Network,False,True,tr,Spreaker,ok,1,0,0.0,,2026-11-27T20:35,https://www.spreaker.com/show/4233520/episodes/feed
-64,Kuran-ı Kerim Meali,1678001895,Diyanet Dijital,False,True,tr,,ok,0,0,,,2023-03-26T15:38,https://www.spreaker.com/show/5814754/episodes/feed
-65,Ben Okurum,1498214017,Storytel,False,True,tr,,ok,4,0,0.0,,2026-11-30T06:00,https://feeds.simplecast.com/AVZD8wGM
-66,Sesli Kitap Dünyası,1583460685,Sesli Kitap Dünyası,False,True,tr,Spotify for Creators,ok,1,0,0.0,,2026-11-24T19:59,https://anchor.fm/s/dd6c2ec8/podcast/rss
-67,جافکری | Jafekri,1532849701,Amirali Gh,False,False,fa,,ok,0,0,,,2026-11-22T11:30,https://feeds.acast.com/public/shows/66556d86a8e5c200126c6fac
-68,bunları sadece günlüğüm biliyordu,1812612773,Zeynep Hantik - Podcast BPT,False,True,tr,,ok,3,3,1.0,Florentia Village (3); Gate Event Park (3); Terappin (3),2026-11-10T06:00,https://anchor.fm/s/1047cabc8/podcast/rss
-69,Psikolog Gökhan Çınar’la Psikolojik Dayanıklılık Serisi,1824975713,Podcast BPT,False,True,tr,,ok,0,0,,,2026-08-16T18:00,https://anchor.fm/s/106f8b9dc/podcast/rss
-70,Haftalık Gündem Değerlendirmesi,1189834789,TeknoSeyir,False,True,tr,,ok,2,0,0.0,,2026-11-28T09:01,https://teknoseyir.com/feed/podcast
-71,У Холмов Есть Подкаст,1480163149,У Холмов Есть Подкаст,False,False,ru,,ok,0,0,,,2026-11-26T11:00,https://cloud.mave.digital/33489
-72,Почему мы еще живы,1568720773,libo/libo,False,False,ru-ru,Transistor,ok,0,0,,,2026-11-25T13:00,https://feeds.transistor.fm/e096750c-c57f-489d-8aee-e55a1e835d6e
-73,Aposto Altı Otuz,1488399831,Aposto Radyo,False,True,tr,Megaphone,ok,83,69,0.831,Koç Holding (5); İş Bankası (5); Axess (3); Burgan Bank ON Dijital (3); W Collection (2),2026-11-30T06:30,https://feeds.megaphone.fm/PFC3270786384
-74,The Mel Robbins Podcast,1646101002,Mel Robbins,False,False,en,Simplecast,ok,0,0,,,2026-11-30T08:05,https://feeds.simplecast.com/UCwaTX1J
-75,Diyojen,1515412585,"Castle Media | İsmail Türküsev, Turgut Uç",False,True,tr,,ok,0,0,,,2024-06-02T18:34,https://feeds.transistor.fm/diyojen
-76,Medyascope Podcast,1048450387,Poddict: Medyascope,False,True,tr,Megaphone,ok,127,2,0.016,İklim Haber (2),2026-11-28T17:00,https://feeds.megaphone.fm/medyascope
-77,Keyfimin Kahyaları,1575125670,Keyfimin Kahyaları,False,True,tr,Buzzsprout,ok,10,0,0.0,,2026-11-30T07:00,https://rss.buzzsprout.com/2286129.rss
-78,Learning English Conversations,262026989,BBC Radio,False,False,en,,ok,0,0,,,2026-11-24T12:56,https://podcasts.files.bbci.co.uk/p02pc9zn.rss
-79,GÖNÜL SADASI,1605775414,Sadettin Ökten - Kemal Sayar,False,True,,,fetch failed: HTTP 500,0,0,,,,https://www.erkamradyo.com/feed/17305
-80,anything goes with emma chamberlain,1458568923,emma chamberlain,False,False,en,,ok,0,0,,,2026-04-23T10:10,https://feeds.megaphone.fm/stupid-genius
-81,岩中花述,1582119137,GIADA,False,False,,,ok (no episodes),0,0,,,,https://feed.xyzfm.space/hwen8wf69c6g
-82,Kuran-ı Kerim,1675218306,Diyanet Dijital,False,True,tr,,ok,0,0,,,2022-12-15T16:41,https://www.spreaker.com/show/5743993/episodes/feed
-83,Yemekte Bile Yemek Konuşuyoruz,1732921810,"Nilay Örnek, Sinan Hamamsarılar",False,True,tr,Simplecast,ok,1,0,0.0,,2026-11-23T06:45,https://feeds.simplecast.com/leyT8Ibc
-84,Что случилось,1171712709,Медуза / Meduza,False,False,ru,,ok,0,0,,,2026-11-27T19:40,https://meduza.io/rss/podcasts/meduza-v-kurse
-85,Bay J,1463296820,Kral Müzik,False,True,tr,Podcastics,ok,49,0,0.0,,2026-11-27T20:00,https://feeds.podcastics.com/podcastics/podcasts/rss/860_907b5ebcaf8fbc8f1d1e59503cc3c2d6.rss
-86,Demode Podcast,1682364567,Demode Podcast,False,True,tr,Spotify for Creators,ok,1,0,0.0,,2026-11-27T04:17,https://anchor.fm/s/deb6dea4/podcast/rss
-87,Deep Sleep Sounds,1512016028,Slumber Studios,False,False,en,Simplecast,ok,0,0,,,2026-11-29T02:05,https://rss.pdrl.fm/38e80f/feeds.simplecast.com/iEtFYQyO
-88,霓达播客,1668626930,霓达播台NidaMedia,False,False,,,ok (no episodes),0,0,,,,https://feed.xyzfm.space/xlgejk3wbj8q
-89,Mitolojik İnciler,1531563666,Podcast BPT,False,True,tr,,ok,2,2,1.0,Evital (1); Terappin (1),2026-10-20T11:15,https://anchor.fm/s/35e15624/podcast/rss
-90,Тут такое дело,1552776590,Тут такое дело,False,False,ru,,ok,0,0,,,2026-11-24T13:27,https://cloud.mave.digital/33454
-91,Sen o kız değil misin?,1540690454,Podcast BPT,False,True,tr,Spotify for Creators,ok,2,1,0.5,Terappin (1),2026-11-27T18:00,https://anchor.fm/s/40253614/podcast/rss
-92,Hikayeden Adamlar,1733631884,"Ozan Bozkurt, Sercan Kurtulmuş",False,True,tr,,ok,0,0,,,2025-08-30T21:00,https://anchor.fm/s/925b3c1c/podcast/rss
-93,Uyku Masalları,6790475870,Uyku Masalları,False,True,tr,,ok,0,0,,,2026-07-14T01:16,https://www.spreaker.com/show/7177178/episodes/feed
-94,راوکست | Ravcast,1457325421,ravcast,False,False,fa,Acast,ok,0,0,,,2026-11-24T19:31,https://feeds.acast.com/public/shows/65d452168e81bc0017790e5b
-95,Sesli Kitap Emekçileri,1549490299,Şaban Demir,False,True,tr,,ok,3,0,0.0,,2026-11-18T19:13,https://anchor.fm/s/483d26e0/podcast/rss
-96,Aplalar,1896892474,Podbee Media,False,True,en,Megaphone,ok,8,0,0.0,,2026-11-25T06:00,https://feeds.megaphone.fm/PM4716162594
-97,Yagmur Doga Sesleri,1518309311,darknimbus,False,True,en-us,,ok,0,0,,,2020-06-13T01:25,https://feed.podcasts.com/rss_feed/0be37ff9d8c82d6280224b3fdcc68457
-98,Evrim Kuran,1504650468,Evrim Kuran,False,True,tr,SoundCloud,ok,1,0,0.0,,2026-11-27T11:12,https://feeds.soundcloud.com/users/soundcloud:users:799494199/sounds.rss
-99,Дневники Лоры Палны,1505527741,Терменвокс,False,False,ru,,ok,0,0,,,2026-11-24T06:00,https://cloud.mave.digital/70449
-100,La chronique de Pierre-Emmanuel Barré,1766755265,Radio Nova,False,False,fr,,ok,0,0,,,2026-11-29T21:58,https://feeds.audiomeans.fr/feed/2654307c-90d2-4394-a438-90c92ef369e9.xml
+1,Meksika Açmazı,1585156719,Karnaval,True,True,tr,Omny Studio,ok,7,0,0.0,,2026-12-03T06:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/bfc2b445-eb3b-4241-b228-ad950098be04/fa5fa5d2-e117-4161-8c59-ad95009915be/podcast.rss
+2,Ortamlarda Satılacak Bilgi,1549686147,Podcast BPT,False,True,tr,Spotify for Creators,ok,10,10,1.0,Terappin (3); Cambly (3); Selpak (1); Divanev (1); Listerine (1),2026-12-05T05:00,https://anchor.fm/s/44a38a74/podcast/rss
+3,Mesut Süre ile Rabarba,1215226167,Karnaval,True,True,tr,Omny Studio,ok,27,0,0.0,,2026-11-30T18:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/704b1c8d-de3e-4d26-8014-acdb0162a860/2040065e-8381-4a55-8971-acdb0162a86c/podcast.rss
+4,Merdiven Altı Terapi,1497612287,Deniz Dülgeroğlu,False,True,tr,Spotify for Creators,ok,10,10,1.0,Hiwell (7); Obilet (2); PratikDepo (1),2026-12-02T19:34,https://anchor.fm/s/136c3d5c/podcast/rss
+5,Barış Özcan ile 111 Hz,1574497387,Podbee Media,False,True,tr,Podbean,ok,11,0,0.0,,2026-12-07T06:00,https://feed.podbean.com/barisozcan111hz/feed.xml
+6,Kendine İyi Davran,1214693100,Beyhan Budak,False,True,tr,Spotify for Creators,ok,9,0,0.0,,2026-12-06T14:18,https://anchor.fm/s/11701bb1c/podcast/rss
+7,Karanlık Dosyalar,1628093166,Podbee Media,False,True,tr,Megaphone,ok,11,0,0.0,,2026-12-02T06:00,https://feeds.megaphone.fm/PM8841261106
+8,Fularsız Entellik,1471554610,Podbee Media,False,True,tr,Megaphone,ok,5,5,1.0,(unnamed) (3); Zürich Sigorta Grubu (1); Mercedes-AMG GT (1),2026-12-06T18:33,https://feeds.megaphone.fm/PM5261345791
+9,Hiçbir Şey Tesadüf Değil,1706127479,Podbee Media,False,True,tr,Podbean,ok,11,0,0.0,,2026-12-03T06:00,https://feed.podbean.com/hicbirseytesadufdegil/feed.xml
+10,Kafa Radyo Podcast,1549915444,Kafa Radyo,False,True,tr,SoundCloud,ok,540,0,0.0,,2026-12-07T14:02,https://feeds.soundcloud.com/users/soundcloud:users:544570506/sounds.rss
+11,Anlatanadam'la Aikido,1868371788,Karnaval,True,True,tr,Omny Studio,ok,10,0,0.0,,2026-12-01T07:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/6a61f94d-17a3-4068-8614-b3d000c5afe5/457a3b1d-ff0a-48de-b309-b3d000c5b421/podcast.rss
+12,6 Minute English,262026947,BBC Radio,False,False,en,,ok,0,0,,,2026-12-03T12:58,https://podcasts.files.bbci.co.uk/p02pc9tn.rss
+13,O Tarz Mı?,1332079636,otarzmi,False,True,tr,,ok,0,0,,,2025-12-06T21:00,https://rss.buzzsprout.com/794573.rss
+14,Aragaz - Metro FM,1083157766,Karnaval,True,True,tr,,ok,0,0,,,2021-05-31T10:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/f13cf1e3-b10c-4bd4-9a73-acda009e4ad9/d7b8283d-7b1c-4e3b-a7a0-acda009e4af0/podcast.rss
+15,Global News Podcast,135067274,BBC World Service,False,False,en,,ok,0,0,,,2026-12-07T08:21,https://podcasts.files.bbci.co.uk/p02nq0gn.rss
+16,Tarihte Acaib ve Garaib,1835433878,Podbee Media,False,True,tr,Megaphone,ok,11,1,0.091,Yapı Kredi World (1),2026-12-01T06:00,https://feeds.megaphone.fm/PM2572913684
+17,Anlatamadım,1605122329,Karnaval,True,True,tr,,ok,0,0,,,2025-12-31T20:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/00b2fedd-e33f-4b4f-bb4c-ae1c00c8b6dd/8425ddd8-cc1c-4924-b379-ae1c00c919f0/podcast.rss
+18,Ne Biliyor Us?,1751347889,Podcast BPT,False,True,tr,Buzzsprout,ok,5,0,0.0,,2026-12-04T06:00,https://rss.buzzsprout.com/2399610.rss
+19,Bir Aile Meselesi,1704825148,Bir Aile Meselesi,False,True,tr,RSS.com,ok,10,0,0.0,,2026-12-03T12:08,https://media.rss.com/biailemeselesi/feed.xml
+20,Aposto Altı Otuz,1488399831,Aposto Radyo,False,True,tr,Megaphone,ok,94,76,0.809,Koç Holding (5); İş Bankası (5); Axess (3); Burgan Bank ON Dijital (3); Coffee Department (2),2026-12-07T06:30,https://feeds.megaphone.fm/PFC3270786384
+21,Biraz Konuşabilir miyiz?,1532718489,Biraz Konusabilir miyiz?,False,True,tr,,ok,0,0,,,2025-03-13T06:00,https://anchor.fm/s/37c8ef88/podcast/rss
+22,Nereden Başlasam?,1492610430,Storytel,False,True,tr,Simplecast,ok,6,0,0.0,,2026-12-04T06:00,https://feeds.simplecast.com/xC_TUvmu
+23,All Ears English Podcast,751574016,Lindsay McMahon and Michelle Kaplan,False,False,en,Megaphone,ok,0,0,,,2026-12-07T09:00,https://feeds.megaphone.fm/allearsenglish
+24,Bu Mu Yani?,1474085607,BMY Medya,False,True,tr,Spotify for Creators,ok,9,8,0.889,Akbank (4); Build Your Store (2); Hiwell (2),2026-12-02T22:34,https://anchor.fm/s/4e883d8c/podcast/rss
+25,Burda Olan Burda Kalır,1493643223,Zafer Algöz Can Yılmaz,False,True,tr,,ok,0,0,,,2026-06-13T19:00,https://feeds.soundcloud.com/users/soundcloud:users:732708709/sounds.rss
+26,İnancın Yolculuğu,6800331124,Podbee Media,False,True,en,Megaphone,ok,11,0,0.0,,2026-12-04T06:00,https://feeds.megaphone.fm/PM6199782098
+27,Aklımda Kalanlar,1680144770,Aklımda Kalanlar,False,True,tr,,ok,4,0,0.0,,2026-11-22T16:39,https://anchor.fm/s/dda298dc/podcast/rss
+28,Varyete,1584852905,Varyete,False,True,tr,,ok,0,0,,,2025-08-26T07:00,https://anchor.fm/s/6aa4a3ac/podcast/rss
+29,声动早咖啡,1573189055,声动活泼,False,False,zh-cn,,ok,0,0,,,2026-12-07T02:00,https://www.ximalaya.com/album/51076156.xml
+30,Learning Easy English,1742967932,BBC,False,False,en,,ok,0,0,,,2026-12-04T12:43,https://podcasts.files.bbci.co.uk/p0hsrwv5.rss
+31,Alem FM,1469176033,Alem FM,False,True,tr,SoundCloud,ok,187,0,0.0,,2026-12-07T12:19,https://feeds.soundcloud.com/users/soundcloud:users:209435722/sounds.rss
+32,Terapist Koltuğu,1688381218,Merve Başibüyük,False,True,tr,,ok,5,0,0.0,,2026-11-29T13:00,https://anchor.fm/s/1047fb3f4/podcast/rss
+33,Yardım ve Yataklık,1877888665,Nil Alkazar,False,True,tr,,ok,9,0,0.0,,2026-12-07T11:04,https://anchor.fm/s/10f2d6a08/podcast/rss
+34,Kuran-ı Kerim Meali,1678001895,Diyanet Dijital,False,True,tr,,ok,0,0,,,2023-03-26T15:38,https://www.spreaker.com/show/5814754/episodes/feed
+35,KALT'ın Podcast'i,1446627089,KALT,False,True,tr,,ok,2,0,0.0,,2026-11-13T14:00,https://anchor.fm/s/7cd3910/podcast/rss
+36,Vaiz Fatma Bayram ile Sohbetler,1492721847,Fatma Bayram,False,True,tr,,ok,9,0,0.0,,2026-11-29T08:28,https://anchor.fm/s/11cc4ce4/podcast/rss
+37,Bilinç Akışı Podcast,1756482382,Podcast BPT,False,True,tr,Spotify for Creators,ok,13,12,0.923,Terappin (12); Florentia Village (6); Gate Event Park (6),2026-12-06T05:05,https://anchor.fm/s/e6f08a34/podcast/rss
+38,mecbur muyum?,1825037195,Podbee Media,False,True,tr,Megaphone,ok,11,2,0.182,Bonus Cool (1); Vodafone (1),2026-12-07T06:00,https://feeds.megaphone.fm/mecburmuyum
+39,Luke's ENGLISH Podcast - Learn British English with Luke Thompson,312059190,Luke Thompson,False,False,en,Acast,ok,0,0,,,2026-12-07T11:35,https://feeds.acast.com/public/shows/62b0ada25c7ea10012f541cb
+40,Geri Dönüyoruz,1620888410,"Socrates Dergi, Mahir Ünsal Eriş, Töre Sivrioğlu",False,True,tr,,ok,0,0,,,2025-07-21T15:46,https://feeds.transistor.fm/geri-donuyoruz
+41,Radyo Tiyatrosu,1529414646,NTVRadyo,False,True,tr,,ok,8,0,0.0,,2026-11-28T09:24,https://feeds.podcastics.com/podcastics/podcasts/rss/892_83aa7db2607199131fa6b5f648492d63.rss
+42,Yakın İlişkiler,1536928728,Podbee Media,False,True,tr,Podbean,ok,11,4,0.364,Molfix Tatlı Rüyalar (3); Hiwell (1),2026-12-06T06:00,https://feed.podbean.com/yakiniliskiler/feed.xml
+43,Radyo Tiyatrosu Dinle,1790143262,Radyo Tiyatrosu Dinle,False,True,tr,Spreaker,ok,77,0,0.0,,2026-12-07T12:00,https://www.spreaker.com/show/6482101/episodes/feed
+44,Горящий бензовоз,1605139620,"Вадим Елистратов, Иван Талачев",False,False,ru,,ok,0,0,,,2026-12-06T15:56,https://cloud.mave.digital/34720
+45,TED Talks Daily,160904630,TED,False,False,en,Acast,ok,0,0,,,2026-12-06T10:00,https://feeds.acast.com/public/shows/67587e77c705e441797aff96
+46,Uyku Masalları,6790475870,Uyku Masalları,False,True,tr,,ok,0,0,,,2026-07-14T01:16,https://www.spreaker.com/show/7177178/episodes/feed
+47,Yoldayız Geliyor Musun?,1388986371,Ece Targıt Günşiray,False,True,tr,,ok,3,3,1.0,Hiwell (2); Axess (1),2026-11-24T13:30,https://anchor.fm/s/6eb7e6ac/podcast/rss
+48,Живой Гвоздь,1616175210,Живой Гвоздь,False,False,ru,,ok,0,0,,,2026-12-06T01:12,https://cloud.mave.digital/41353
+49,Easy German: Learn German with native speakers | Deutsch lernen mit Muttersprachlern,1482297423,"Cari, Manuel und das Team von Easy German",False,False,de,,ok,0,0,,,2026-12-05T21:00,https://proxyfeed.svmaudio.com/feeds/easygerman/feed.xml
+50,Podcastia Maceraları 1.0,1457178453,otarzmi,False,True,tr,,ok,0,0,,,2022-08-12T20:00,https://rss.buzzsprout.com/271147.rss
+51,Keyfimin Kahyaları,1575125670,Keyfimin Kahyaları,False,True,tr,Buzzsprout,ok,11,0,0.0,,2026-12-07T07:00,https://rss.buzzsprout.com/2286129.rss
+52,Что случилось,1171712709,Медуза / Meduza,False,False,ru,,ok,0,0,,,2026-12-05T17:02,https://meduza.io/rss/podcasts/meduza-v-kurse
+53,Haddini Aşan Yaşam Rehberi,1732994227,Podbee Media,False,True,tr,,ok,0,0,,,2026-07-30T12:05,https://feeds.megaphone.fm/PM1235067202
+54,Nasıl Olunur,1458003492,Storytel,False,True,tr,,ok,0,0,,,2025-11-14T06:00,https://feeds.simplecast.com/TRRbx_5C
+55,جافکری | Jafekri,1532849701,Amirali Gh,False,False,fa,Acast,ok,0,0,,,2026-12-06T12:53,https://feeds.acast.com/public/shows/66556d86a8e5c200126c6fac
+56,Ezgi'nin İzleri - Çocuk Hikâyeleri,1742425224,Karnaval,True,True,tr,Omny Studio,ok,8,0,0.0,,2026-12-04T07:46,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/6356c72f-8dde-4bdb-b1c7-b45e00c6b756/d329cdb2-3dbd-48f2-913e-b45e00c6b776/podcast.rss
+57,پادکست رخ,1564548541,Rokh Podcast,False,False,fa,Acast,ok,0,0,,,2026-12-05T04:29,https://feeds.acast.com/public/shows/65e095ffbec0f30016047f7e
+58,凹凸电波,1455784513,凹凸电波,False,False,zh-cn,,ok,0,0,,,2026-12-07T15:00,http://www.ximalaya.com/album/19206382.xml
+59,Psikopatika,1677982535,Podbee Media,False,True,tr,,ok,0,0,,,2026-05-11T17:56,https://feeds.megaphone.fm/PM4224862142
+60,Dr. Gulec Radio,1758149415,Podbee Media,False,True,tr,,ok,2,1,0.5,Vodafone (1),2026-11-26T18:19,https://feed.podbean.com/drgulec/feed.xml
+61,Çükündür Podcast,1609873781,Serdar Nalçakar,False,True,tr,Spotify for Creators,ok,8,0,0.0,,2026-12-01T09:00,https://anchor.fm/s/834088b8/podcast/rss
+62,Portal ile Yansıma,1716990672,Podcast BPT,False,True,tr,Spotify for Creators,ok,3,3,1.0,Terappin (3),2026-11-30T19:33,https://anchor.fm/s/ec63611c/podcast/rss
+63,Thinking in English,1535401964,Thomas Wilkinson,False,False,en,Megaphone,ok,0,0,,,2026-12-07T06:00,https://rss.pdrl.fm/699122/feeds.megaphone.fm/ARML8307714981
+64,Psikiyatri ve Duvarın Ardı,1491607990,Uzm. Dr. Cengiz Arca,False,True,tr,Spotify for Creators,ok,9,0,0.0,,2026-12-02T19:06,https://anchor.fm/s/1171687b8/podcast/rss
+65,Ben Okurum,1498214017,Storytel,False,True,tr,Simplecast,ok,5,0,0.0,,2026-11-30T06:00,https://feeds.simplecast.com/AVZD8wGM
+66,Эхо Москвы,300172145,Feed Master by Umputun,False,False,ru-ru,,ok,0,0,,,2026-12-07T15:34,https://feedmaster.umputun.com/rss/echo-msk
+67,Bildiğin Kadarıyla,1730014688,Karnaval,True,True,tr,Omny Studio,ok,8,0,0.0,,2026-11-30T17:20,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/9b190b9d-ed9d-428c-831f-b11100b55a63/55c0caf6-a34f-48d1-8151-b11100b80a4f/podcast.rss
+68,Ruşen Çakır,1663758146,Medyascope: Ruşen Çakır | Poddict,False,True,tr,Megaphone,ok,153,0,0.0,,2026-12-07T09:59,https://feeds.megaphone.fm/rusen-cakir
+69,Uyku Hikayeleri,1496163806,Uyku Hikayeleri,False,True,tr,Spotify for Creators,ok,4,0,0.0,,2026-11-30T19:10,https://anchor.fm/s/12f8efc8/podcast/rss
+70,Konuşulacak Çok Şey Var!,1594387960,Zeynep Hantik - Podcast BPT,False,True,tr,,ok,1,1,1.0,Terappin (1),2026-11-13T06:00,https://anchor.fm/s/1e8ed424/podcast/rss
+71,İngilizce Öğrenme Hızlandırıcı,1702420061,Language Learning Accelerator,False,True,tr,,ok,0,0,,,2024-06-11T10:00,https://feeds.captivate.fm/ingilizce-ogrenme-hizlandirici-tr-tr-to-en-us/
+72,Farklı Düşün,1572640234,"Mert Bulan, Seyfeddin Başsaraç",False,True,tr,Simplecast,ok,2,0,0.0,,2026-12-06T08:00,https://feeds.simplecast.com/npDtqJd7
+73,Sesli Kitap Dünyası,1583460685,Sesli Kitap Dünyası,False,True,tr,,ok,1,0,0.0,,2026-11-24T19:59,https://anchor.fm/s/dd6c2ec8/podcast/rss
+74,The Daily,1200361736,The New York Times,False,False,en,Simplecast,ok,0,0,,,2026-12-07T13:45,https://feeds.simplecast.com/Sl5CSM3S
+75,Haftalık Gündem Değerlendirmesi,1189834789,TeknoSeyir,False,True,tr,,ok,3,0,0.0,,2026-12-05T09:01,https://teknoseyir.com/feed/podcast
+76,Deniz Göktaş'a Ayıracak Vaktim Yok,1509957917,Podbee Media,False,True,tr,,ok,0,0,,,2022-10-03T18:00,https://feeds.megaphone.fm/PM4809294968
+77,Yagmur Doga Sesleri,1518309311,darknimbus,False,True,en-us,,ok,0,0,,,2020-06-13T01:25,https://feed.podcasts.com/rss_feed/0be37ff9d8c82d6280224b3fdcc68457
+78,Bama Güme,6833724365,Bama Güme,False,True,tr,Spotify for Creators,ok,1,0,0.0,,2026-12-02T07:00,https://anchor.fm/s/119dc0504/podcast/rss
+79,The Mel Robbins Podcast,1646101002,Mel Robbins,False,False,en,Simplecast,ok,0,0,,,2026-12-07T08:05,https://feeds.simplecast.com/UCwaTX1J
+80,Bay J,1463296820,Kral Müzik,False,True,tr,Podcastics,ok,54,0,0.0,,2026-12-04T20:00,https://feeds.podcastics.com/podcastics/podcasts/rss/860_907b5ebcaf8fbc8f1d1e59503cc3c2d6.rss
+81,True Crime: Meçhule Giden Gemi,1557323525,Karnaval,True,True,tr,Omny Studio,ok,11,0,0.0,,2026-12-03T07:00,https://www.omnycontent.com/d/playlist/5af088d6-01f8-4b3d-b372-acb600f45df6/9d9f5547-907e-4fc5-b6f2-b4b2008d359c/ca884d2c-070c-4d6d-be4a-b4b2008d35af/podcast.rss
+82,Deep Sleep Sounds,1512016028,Slumber Studios,False,False,en,Simplecast,ok,0,0,,,2026-12-06T02:05,https://rss.pdrl.fm/38e80f/feeds.simplecast.com/iEtFYQyO
+83,Kuran-ı Kerim,1675218306,Diyanet Dijital,False,True,tr,,ok,0,0,,,2022-12-15T16:41,https://www.spreaker.com/show/5743993/episodes/feed
+84,‌BPLUS بی‌پلاس پادکست فارسی خلاصه کتاب,1378125252,Ali Bandari,False,False,fa,,ok,0,0,,,2026-11-29T09:47,https://feeds.acast.com/public/shows/65417dfc6143f1001280fb90
+85,Bunu ben de yaparım,1481411433,Storytel,False,True,tr,,ok,0,0,,,2023-11-02T06:00,https://feeds.simplecast.com/3oknuZQy
+86,Сергей Стиллавин и его друзья,1207571791,"Радио ""Маяк""",False,False,ru,,ok,0,0,,,2026-12-07T11:24,https://cloud.mave.digital/39176
+87,霓达播客,1668626930,霓达播台NidaMedia,False,False,,,ok (no episodes),0,0,,,,https://feed.xyzfm.space/xlgejk3wbj8q
+88,PES,1640900721,Pınar Fidan - Seda Yüz,False,True,tr,,ok,0,0,,,2024-06-20T19:00,https://anchor.fm/s/afd4e52c/podcast/rss
+89,GÖNÜL SADASI,1605775414,Sadettin Ökten - Kemal Sayar,False,True,,,fetch failed: HTTP 500,0,0,,,,https://www.erkamradyo.com/feed/17305
+90,Yeni Haller,1499387598,Wand Media Network,False,True,tr,Spreaker,ok,2,0,0.0,,2026-12-03T16:09,https://www.spreaker.com/show/4233520/episodes/feed
+91,این نقطه,1607369690,Hosein Aura,False,False,fa,Podbean,ok,0,0,,,2026-12-06T19:52,https://feed.podbean.com/hoseinaura/feed.xml
+92,bunları sadece günlüğüm biliyordu,1812612773,Zeynep Hantik - Podcast BPT,False,True,tr,,ok,3,3,1.0,Florentia Village (3); Gate Event Park (3); Terappin (3),2026-11-10T06:00,https://anchor.fm/s/1047cabc8/podcast/rss
+93,Kendime Kulak Verdim,1828184517,Klinik Psikolog Buket Karadaş,False,True,tr,,ok,0,0,,,2026-11-17T14:00,https://anchor.fm/s/1049974ec/podcast/rss
+94,Listening Time: English Practice,1556878879,Sonoro |  Conner Pe,False,False,es,Simplecast,ok,0,0,,,2026-12-07T14:00,https://feeds.simplecast.com/obaHfEr1
+95,Biz Ne Yaşadık Ya!,1892704276,Biz Ne Yaşadık Ya!,False,True,tr,Spotify for Creators,ok,1,0,0.0,,2026-12-03T18:00,https://anchor.fm/s/10ec7879c/podcast/rss
+96,Aplalar,1896892474,Podbee Media,False,True,en,Megaphone,ok,9,0,0.0,,2026-12-02T06:00,https://feeds.megaphone.fm/PM4716162594
+97,Завтракаст (Zavtracast),1068329384,Завтракаст (Zavtracast),False,False,ru,Acast,ok,0,0,,,2026-12-06T22:30,https://feeds.podcastmirror.com/zavtracast
+98,Mitolojik İnciler,1531563666,Podcast BPT,False,True,tr,,ok,2,2,1.0,Evital (1); Terappin (1),2026-10-20T11:15,https://anchor.fm/s/35e15624/podcast/rss
+99,IELTS Speaking for Success,1488201401,Podcourses,False,False,en,Megaphone,ok,0,0,,,2026-12-07T00:00,https://feeds.megaphone.fm/TPG4197403620
+100,Радио-Т,256504435,"Umputun, Bobuk, Gray, Ksenks, Alek.sys",False,False,ru,,ok,0,0,,,2026-12-05T20:29,https://feeds.feedburner.com/Radio-t
